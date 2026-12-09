@@ -1,0 +1,212 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isOwner(uid) {
+      return isSignedIn() && request.auth.uid == uid;
+    }
+
+    function validUsername(name) {
+      return name is string
+          && name.size() >= 3
+          && name.size() <= 15
+          && name.matches('^[a-z0-9_]+$');
+    }
+
+    // 260 is still far above any real typing-test record (~220 sustained,
+    // low 300s for a single short word burst) so no legitimate score is
+    // at risk.
+    function validWPM(wpm) {
+      return wpm is number && wpm > 0 && wpm < 260;
+    }
+
+    function validAccuracy(acc) {
+      return acc is number && acc >= 0 && acc <= 100;
+    }
+
+    function meetsAccuracyGate(acc) {
+      return acc >= 50;
+    }
+
+    // Plain-text country names only (matches the app's own country picker).
+    function validCountry(country) {
+      return country is string
+          && country.size() <= 60
+          && country.matches('^[A-Za-z .,\'-]*$');
+    }
+
+    function validCorrectKeystrokes(ck) {
+      return ck is number && ck >= 0 && ck < 100000;
+    }
+
+    function validKeystrokeCount(ksc) {
+      return ksc is number && ksc >= 0 && ksc < 200000;
+    }
+
+    function validElapsedMs(ms) {
+      return ms is number && ms >= 1000 && ms <= 7200000;
+    }
+
+    function wpmConsistentWithKS(wpm, ck, elapsedMs) {
+      return ck * 240000 >= wpm * elapsedMs * 13
+          && ck * 240000 <= wpm * elapsedMs * 27;
+    }
+
+    function accConsistentWithKS(acc, ck, ksc) {
+      return ksc >= ck
+          && ck * 2000 >= acc * ksc * 17
+          && ck * 2000 <= acc * ksc * 23;
+    }
+
+    function elapsedConsistentWithDuration(elapsedMs, durSecs) {
+      return elapsedMs >= durSecs * 950
+          && elapsedMs <= durSecs * 1000 + 4000;
+    }
+
+    // ── /users/{userId} ──────────────────────────────────────────
+    match /users/{userId} {
+      allow read: if true;
+
+      allow create: if isOwner(userId)
+          && request.resource.data.keys().hasOnly(['name', 'country', 'uid', 'created'])
+          && request.resource.data.uid == userId
+          && validUsername(request.resource.data.name)
+          && validCountry(request.resource.data.country)
+          && request.resource.data.created is number;
+
+      allow update: if isOwner(userId)
+          && request.resource.data.keys().hasOnly(['name', 'country', 'uid', 'created'])
+          && request.resource.data.name    == resource.data.name
+          && request.resource.data.uid     == resource.data.uid
+          && request.resource.data.created == resource.data.created
+          && validCountry(request.resource.data.country);
+
+      allow delete: if false;
+    }
+
+    // ── /premium/{uid}  — PREMIUM SUBSCRIPTION STATUS ────────────
+    // Written ONLY by the Cloud Function that receives Paddle's verified
+    // webhook (the Admin SDK bypasses these rules). A signed-in user can
+    // read their OWN record so the site can unlock Hard mode, Code mode and
+    // the backgrounds; nobody can read anyone else's, and no client can
+    // ever create, change or delete a premium record.
+    match /premium/{uid} {
+      allow read: if isOwner(uid);
+      allow write: if false;
+    }
+
+    // ── /typing_test_scores/{docId}  — TIME mode leaderboard + profile bests ──
+    // docId = `${uid}_${testDuration}`; one best score per user per duration
+    // (10, 15, 30, 60). The profile page reads these same documents.
+    match /typing_test_scores/{docId} {
+      allow read: if true;
+
+      allow create, update: if isSignedIn()
+          && docId == request.auth.uid + '_' + string(request.resource.data.testDuration)
+          && request.resource.data.keys().hasOnly([
+               'name', 'wpm', 'accuracy', 'testDuration', 'country', 'uid', 'time',
+               'correctKeystrokes', 'keystrokeCount', 'elapsedMs'])
+          && request.resource.data.uid      == request.auth.uid
+          && validUsername(request.resource.data.name)
+          && validWPM(request.resource.data.wpm)
+          && validAccuracy(request.resource.data.accuracy)
+          && meetsAccuracyGate(request.resource.data.accuracy)
+          && request.resource.data.testDuration in [10, 15, 30, 60]
+          && validCountry(request.resource.data.country)
+          && request.resource.data.time is number
+          && validCorrectKeystrokes(request.resource.data.correctKeystrokes)
+          && validKeystrokeCount(request.resource.data.keystrokeCount)
+          && validElapsedMs(request.resource.data.elapsedMs)
+          && elapsedConsistentWithDuration(request.resource.data.elapsedMs, request.resource.data.testDuration)
+          && wpmConsistentWithKS(
+               request.resource.data.wpm,
+               request.resource.data.correctKeystrokes,
+               request.resource.data.elapsedMs)
+          && accConsistentWithKS(
+               request.resource.data.accuracy,
+               request.resource.data.correctKeystrokes,
+               request.resource.data.keystrokeCount)
+          && (resource == null || request.resource.data.wpm > resource.data.wpm);
+
+      allow delete: if false;
+    }
+
+    // ── /typing_word_scores/{docId}  — WORDS mode leaderboard + profile bests ──
+    // docId = `${uid}_${wordCount}` (10, 25, 50, 100). No fixed duration in
+    // words mode, so wpm/accuracy are tied to the keystroke data via
+    // wpmConsistentWithKS + accConsistentWithKS.
+    match /typing_word_scores/{docId} {
+      allow read: if true;
+
+      allow create, update: if isSignedIn()
+          && docId == request.auth.uid + '_' + string(request.resource.data.wordCount)
+          && request.resource.data.keys().hasOnly([
+               'name', 'wpm', 'accuracy', 'wordCount', 'country', 'uid', 'time',
+               'correctKeystrokes', 'keystrokeCount', 'elapsedMs'])
+          && request.resource.data.uid       == request.auth.uid
+          && validUsername(request.resource.data.name)
+          && validWPM(request.resource.data.wpm)
+          && validAccuracy(request.resource.data.accuracy)
+          && meetsAccuracyGate(request.resource.data.accuracy)
+          && request.resource.data.wordCount in [10, 25, 50, 100]
+          && validCountry(request.resource.data.country)
+          && request.resource.data.time is number
+          && validCorrectKeystrokes(request.resource.data.correctKeystrokes)
+          && validKeystrokeCount(request.resource.data.keystrokeCount)
+          && validElapsedMs(request.resource.data.elapsedMs)
+          && wpmConsistentWithKS(
+               request.resource.data.wpm,
+               request.resource.data.correctKeystrokes,
+               request.resource.data.elapsedMs)
+          && accConsistentWithKS(
+               request.resource.data.accuracy,
+               request.resource.data.correctKeystrokes,
+               request.resource.data.keystrokeCount)
+          && (resource == null || request.resource.data.wpm > resource.data.wpm);
+
+      allow delete: if false;
+    }
+
+    // ── /leaderboard/{docId} ─────────────────────────────────────
+    match /leaderboard/{docId} {
+      allow read: if true;
+
+      allow create, update: if isOwner(docId)
+          && request.resource.data.keys().hasOnly([
+               'name', 'topWPM', 'country', 'uid', 'updated',
+               'correctKeystrokes', 'keystrokeCount', 'elapsedMs'])
+          && request.resource.data.uid == request.auth.uid
+          && validUsername(request.resource.data.name)
+          && validWPM(request.resource.data.topWPM)
+          && meetsAccuracyGate(
+               request.resource.data.keystrokeCount > 0
+               ? request.resource.data.correctKeystrokes * 100 / request.resource.data.keystrokeCount
+               : 0)
+          && validCountry(request.resource.data.country)
+          && request.resource.data.updated is number
+          && validCorrectKeystrokes(request.resource.data.correctKeystrokes)
+          && validKeystrokeCount(request.resource.data.keystrokeCount)
+          && validElapsedMs(request.resource.data.elapsedMs)
+          && wpmConsistentWithKS(
+               request.resource.data.topWPM,
+               request.resource.data.correctKeystrokes,
+               request.resource.data.elapsedMs)
+          && request.resource.data.keystrokeCount >= request.resource.data.correctKeystrokes
+          && (resource == null || request.resource.data.topWPM > resource.data.topWPM);
+
+      allow delete: if false;
+    }
+
+    // Anything not matched above (including the removed user_scores,
+    // elon_scores and sunday_championship collections, and the server-only
+    // paddle_events log used for webhook de-duplication) is denied.
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+  }
+}
