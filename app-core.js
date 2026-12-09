@@ -28,16 +28,20 @@ let config = {
         function initDifficultyButtons() {
             const diffButtons = document.querySelectorAll('.diff-btn');
 
+            function selectDifficulty(btn) {
+                // Remove active from all
+                diffButtons.forEach(b => b.classList.remove('active'));
+                // Activate clicked
+                btn.classList.add('active');
+
+                config.difficulty = btn.dataset.difficulty;
+                saveConfig();
+                resetTest();
+            }
+
             diffButtons.forEach(btn => {
                 btn.addEventListener('click', () => {
-                    // Remove active from all
-                    diffButtons.forEach(b => b.classList.remove('active'));
-                    // Activate clicked
-                    btn.classList.add('active');
-
-                    config.difficulty = btn.dataset.difficulty;
-                    saveConfig();
-                    resetTest();
+                    selectDifficulty(btn);
                 });
             });
 
@@ -95,6 +99,79 @@ let config = {
         let keystrokeTimestamps = [];
         let caret = document.createElement('div');
         let typedWords = [];
+        // ── Word ratings shared by the result screen and the Typing Review replay ──
+        // Speed ratings come from a word's own WPM; the rest describe how the word was typed.
+        const RT_MOVES = {
+            brilliant:  { name: 'Brilliant',  sym: '!!', color: '#1baca6', info: '300+ WPM' },
+            great:      { name: 'Great',      sym: '!',  color: '#5c8bb0', info: '200+ WPM' },
+            best:       { name: 'Best',       sym: '★',  color: '#98bc4b', info: '100+ WPM' },
+            excellent:  { name: 'Excellent',  sym: '👍', color: '#7fbf5a', info: '50+ WPM' },
+            good:       { name: 'Good',       sym: '✓',  color: '#96af8b', info: '25–49 WPM' },
+            book:       { name: 'Book',       sym: '📖', color: '#a88865', info: '0–24 WPM' },
+            inaccuracy: { name: 'Inaccuracy', sym: '?!', color: '#f7c631', info: 'correct word + extra letters' },
+            mistake:    { name: 'Mistake',    sym: '?',  color: '#e58f2a', info: 'space pressed before the word was finished' },
+            miss:       { name: 'Miss',       sym: '✕',  color: '#ff7b7b', info: 'space pressed on an empty word' },
+            blunder:    { name: 'Blunder',    sym: '??', color: '#ca3431', info: 'wrong letters' }
+        };
+        const RT_MOVE_ORDER = ['brilliant', 'great', 'best', 'excellent', 'good', 'book', 'inaccuracy', 'mistake', 'miss', 'blunder'];
+        function rtRankForWpm(v) {
+            return v >= 300 ? 'brilliant' : v >= 200 ? 'great' : v >= 100 ? 'best' : v >= 50 ? 'excellent' : v >= 25 ? 'good' : 'book';
+        }
+        function rtWordWpm(r) {
+            return Math.round((r.w.length + (r.sp ? 1 : 0)) / 5 / (Math.max(r.e - r.a, 60) / 60000));
+        }
+        function rtClassifyWord(r) {
+            var w = r.w, t = r.t;
+            if (t.length === 0) return { k: 'miss', wpm: 0 };
+            if (t === w) { var v = rtWordWpm(r); return { k: rtRankForWpm(v), wpm: v }; }
+            if (t.length > w.length && t.slice(0, w.length) === w) return { k: 'inaccuracy', wpm: rtWordWpm(r) };
+            if (t.length < w.length && t === w.slice(0, t.length)) return { k: 'mistake', wpm: rtWordWpm(r) };
+            return { k: 'blunder', wpm: rtWordWpm(r) };
+        }
+        window.RT_MOVES = RT_MOVES; window.RT_MOVE_ORDER = RT_MOVE_ORDER; window.rtClassifyWord = rtClassifyWord;
+        // Draws the "how many Brilliant / Great / … / Blunder words" strip on the result screen (no Premium needed).
+        function rtRenderMoveSummary() {
+            var box = document.getElementById('move-summary');
+            if (!box) return;
+            box.textContent = '';
+            var log = (window._rtReview && window._rtReview.log) || [];
+            if (log.length < 2) { box.style.display = 'none'; return; }
+            var counts = {};
+            log.forEach(function (r) { var k = rtClassifyWord(r).k; counts[k] = (counts[k] || 0) + 1; });
+            // Show only the 3 ratings that happened most in this run (ties: better rating first), in rating order.
+            var top = RT_MOVE_ORDER.filter(function (k) { return counts[k] > 0; })
+                .sort(function (x, y) { return counts[y] - counts[x] || RT_MOVE_ORDER.indexOf(x) - RT_MOVE_ORDER.indexOf(y); })
+                .slice(0, 3);
+            RT_MOVE_ORDER.filter(function (k) { return top.indexOf(k) >= 0; }).forEach(function (k) {
+                var m = RT_MOVES[k], n = counts[k] || 0;
+                var chip = document.createElement('div');
+                chip.className = 'mv' + (n ? '' : ' mv-zero');
+                chip.title = m.name + ' — ' + m.info;
+                var ic = document.createElement('i'); ic.textContent = m.sym; ic.style.background = m.color;
+                var nm = document.createElement('em'); nm.textContent = m.name;
+                var ct = document.createElement('b'); ct.textContent = String(n);
+                chip.appendChild(ic); chip.appendChild(nm); chip.appendChild(ct);
+                box.appendChild(chip);
+            });
+            box.style.display = '';
+        }
+
+        // ── Typing Review: one record per finished word (target, typed text, start/end time) ──
+        let _rvLog = [];
+        let _rvT0 = 0;
+        function _rvClose(i, bySpace) {
+            if (config.mode === 'zen' || _rvLog[i] || i < 0 || i >= 2000 || !words[i]) return;
+            var wo = typedWords[i], t = '';
+            if (wo) {
+                for (var k = 0; k < wo.letters.length; k++) { if (wo.letters[k] === undefined) break; t += wo.letters[k]; }
+                t += wo.extra.join('');
+            }
+            // A word the timer cut off half-way is not reviewed; an empty word is only a "Miss" when space was pressed.
+            // A fully typed word (e.g. the last word, which ends the test the moment its final letter is typed) counts even when it has mistakes.
+            if (!bySpace && t !== words[i] && t.length < words[i].length) return;
+            var now = Date.now(), prev = _rvLog[i - 1];
+            _rvLog[i] = { w: words[i], t: t, a: prev ? prev.e : (_rvT0 || now), e: now, sp: !!bySpace };
+        }
         let missedChars = 0;
         let earlySpaces = 0;   // spaces pressed before word was complete — NOT a separate "error char"
         let spaces = 0;
@@ -1271,6 +1348,7 @@ if (!testActive && !testEnded && e.key.length === 1) {
 
             totalKeystrokes++;
             keystrokeTimestamps.push(now);
+            if (!_rvT0) _rvT0 = now;
 
             if (key === ' ') {
                 const wordLen = words[currentWordIndex].length;
@@ -1474,6 +1552,7 @@ if (!testActive && !testEnded && e.key.length === 1) {
 
             totalKeystrokes++;
             keystrokeTimestamps.push(now);
+            if (!_rvT0) _rvT0 = now;
 
             if (key === ' ') {
                 const wordLen = words[currentWordIndex].length;
@@ -1537,6 +1616,7 @@ if (!testActive && !testEnded && e.key.length === 1) {
 
         function moveToNextWord() {
             spaces++;
+            _rvClose(currentWordIndex, true);
             // Zen: make sure a next (empty) word already exists before the
             // boundary check below — otherwise the very first space press
             // would find words.length still at 1 and fall into the
@@ -1697,6 +1777,10 @@ if (!testActive && !testEnded && e.key.length === 1) {
             testActive = false;
             testEnded  = true;   // ← lock out the "start on keypress" path until resetTest() clears this
             input.blur();
+            _rvClose(currentWordIndex, false);
+            window._rtReview = { mode: config.mode, log: _rvLog.filter(Boolean) };
+            _rvRefreshButton();
+            rtRenderMoveSummary();
             var zenBtnEnd = document.getElementById('zen-finish-btn');
             if (zenBtnEnd) zenBtnEnd.classList.remove('show');
 
@@ -1756,7 +1840,17 @@ if (!testActive && !testEnded && e.key.length === 1) {
             }
             // === NEW RESULT POPULATION + COUNT-UP + DYNAMIC TIP ===
             const wpmEl = document.getElementById('wpm');
-            wpmEl.innerHTML = `<span class="stat-label">YOUR SPEED</span><span class="stat-value" id="wpm-value">0</span>`;
+            // Overall rating of the whole test (same speed bands as the word ratings), shown above the WPM number.
+            const _rk = RT_MOVES[rtRankForWpm(wpm)];
+            wpmEl.textContent = '';
+            const _rkRow = document.createElement('span'); _rkRow.className = 'speed-rank';
+            const _rkIc = document.createElement('i'); _rkIc.textContent = _rk.sym; _rkIc.style.background = _rk.color;
+            const _rkNm = document.createElement('b'); _rkNm.textContent = _rk.name; _rkNm.style.color = _rk.color;
+            _rkRow.appendChild(_rkIc); _rkRow.appendChild(_rkNm);
+            const _rkLine = document.createElement('span'); _rkLine.className = 'speed-rank-line';
+            const _rkLab = document.createElement('span'); _rkLab.className = 'stat-label'; _rkLab.textContent = 'WPM';
+            const _rkVal = document.createElement('span'); _rkVal.className = 'stat-value'; _rkVal.id = 'wpm-value'; _rkVal.textContent = '0';
+            wpmEl.appendChild(_rkRow); wpmEl.appendChild(_rkLine); wpmEl.appendChild(_rkLab); wpmEl.appendChild(_rkVal);
 
             const rawEl = document.getElementById('raw');
             rawEl.innerHTML = `<span class="stat-label">RAW</span><span class="stat-value" id="raw-value">0</span>`;
@@ -1774,7 +1868,7 @@ if (!testActive && !testEnded && e.key.length === 1) {
             else if (accuracy >= 97) tipText = "Near-perfect accuracy — precision like a laser!";
             else if (consistency >= 92) tipText = "Incredible rhythm! Your fingers are on fire.";
             else if (wpm >= 60) tipText = "Great momentum! You're on track for supersonic speeds.";
-            document.getElementById('tip-text').textContent = tipText;
+            var _tp = document.getElementById('tip-text'); if (_tp) _tp.textContent = tipText;
 
             // === Build per-second chart data (PERF: O(n) two-pointer, replaces O(n²) filter loops) ===
             // Wrapped defensively: this must never be able to block the results
@@ -2328,6 +2422,53 @@ if (!testActive && !testEnded && e.key.length === 1) {
             })();
         }
 
+        // ── Typing Review button: 1 free review per day, then Premium ──
+        function _rvToday() { var d = new Date(); return d.getFullYear() + '-' + (d.getMonth() + 1) + '-' + d.getDate(); }
+        function _rvUsedToday() { try { return localStorage.getItem('rt_review_day') === _rvToday(); } catch (e) { return false; } }
+        function _rvRefreshButton() {
+            var b = document.getElementById('review-btn');
+            if (!b) return;
+            var n = window._rtReview && window._rtReview.log ? window._rtReview.log.length : 0;
+            b.style.display = n >= 2 ? '' : 'none';
+            var prem = window.rtIsPremium && window.rtIsPremium();
+            var em = b.querySelector('em');
+            if (em) em.textContent = prem ? 'PRO' : (_rvUsedToday() ? '🔒' : '1 FREE');
+        }
+        window.addEventListener('rt-premium-changed', _rvRefreshButton);
+        function _rvLoad() {
+            if (window._rtReviewOpen) return Promise.resolve();
+            if (window._rvLoading) return window._rvLoading;
+            window._rvLoading = new Promise(function (res, rej) {
+                var s = document.createElement('script');
+                s.src = '/typing-review.js?v=2';
+                s.async = true;
+                s.onload = res;
+                s.onerror = function () { window._rvLoading = null; rej(new Error('load')); };
+                document.head.appendChild(s);
+            });
+            return window._rvLoading;
+        }
+        function _rvOpen() {
+            return _rvLoad().then(function () { return window._rtReviewOpen(window._rtReview); })
+                .catch(function () { alert('Could not load the typing review. Please check your connection and try again.'); return false; });
+        }
+        (function () {
+            var b = document.getElementById('review-btn');
+            if (!b) return;
+            b.addEventListener('click', function () {
+                if (!window._rtReview || !window._rtReview.log || window._rtReview.log.length < 2) return;
+                if (!_rvUsedToday()) {
+                    // today's free review
+                    _rvOpen().then(function (ok) {
+                        if (ok) { try { localStorage.setItem('rt_review_day', _rvToday()); } catch (e) {} _rvRefreshButton(); }
+                    });
+                    return;
+                }
+                // free review already used today -> needs a server-verified Premium account
+                if (typeof window.rtRequirePremium !== 'function') return;
+                window.rtRequirePremium('review').then(function (ok) { if (ok) _rvOpen(); });
+            });
+        })();
         function resetTest() {
             // ── Live WPM: stop updater, hide circle ──
             if (window._liveWpmInterval) { clearInterval(window._liveWpmInterval); window._liveWpmInterval = null; }
@@ -2373,6 +2514,9 @@ if (!testActive && !testEnded && e.key.length === 1) {
             missedChars = 0;
             earlySpaces = 0;
             typedWords = [];
+            _rvLog = [];
+            _rvT0 = 0;
+            window._rtReview = null;
             spaces = 0;
             correctSpaces = 0;
             correctTimestamps = [];
