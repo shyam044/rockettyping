@@ -1,0 +1,907 @@
+{
+ "chunk": 1,
+ "limit": 100,
+ "count": 100,
+ "problems": [
+  {
+   "id": 1,
+   "title": "Print Hello World",
+   "file": "print-hello-world-program.html",
+   "difficulty": "Easy",
+   "topic": "Basics",
+   "languages": 13,
+   "methods": 38
+  },
+  {
+   "id": 2,
+   "title": "Basic Arithmetic Operations",
+   "file": "basic-arithmetic-operations.html",
+   "difficulty": "Easy",
+   "topic": "Math",
+   "languages": 13,
+   "methods": 16
+  },
+  {
+   "id": 3,
+   "title": "Concatenate Two Strings",
+   "file": "concatenate-two-strings.html",
+   "difficulty": "Easy",
+   "topic": "Strings",
+   "languages": 13,
+   "methods": 17
+  },
+  {
+   "id": 4,
+   "title": "Repeat a Word N Times",
+   "file": "repeat-a-word-n-times.html",
+   "difficulty": "Easy",
+   "topic": "Strings",
+   "languages": 13,
+   "methods": 16
+  },
+  {
+   "id": 5,
+   "title": "Find the Length of a String",
+   "file": "find-length-of-a-string.html",
+   "difficulty": "Easy",
+   "topic": "Strings",
+   "languages": 13,
+   "methods": 15
+  },
+  {
+   "id": 6,
+   "title": "Print the First Character of a String",
+   "file": "print-first-character-of-a-string.html",
+   "difficulty": "Easy",
+   "topic": "Strings",
+   "languages": 13,
+   "methods": 15
+  },
+  {
+   "id": 7,
+   "title": "Remove the Last Character of a String",
+   "file": "remove-last-character-of-a-string.html",
+   "difficulty": "Easy",
+   "topic": "Strings",
+   "languages": 13,
+   "methods": 15
+  },
+  {
+   "id": 8,
+   "title": "Add Two Numbers Given as Strings",
+   "file": "add-two-numbers-given-as-strings.html",
+   "difficulty": "Easy",
+   "topic": "Math",
+   "languages": 13,
+   "methods": 16
+  },
+  {
+   "id": 9,
+   "title": "Compare Two Numbers",
+   "file": "compare-two-numbers.html",
+   "difficulty": "Easy",
+   "topic": "Conditions",
+   "languages": 13,
+   "methods": 15
+  },
+  {
+   "id": 10,
+   "title": "Job Application Eligibility Check",
+   "file": "job-application-eligibility-check.html",
+   "difficulty": "Easy",
+   "topic": "Conditions",
+   "languages": 13,
+   "methods": 15
+  },
+  {
+   "id": 11,
+   "title": "Print N Numbers",
+   "file": "print-numbers-from-1-to-n.html",
+   "difficulty": "Easy",
+   "topic": "Loops",
+   "languages": 13,
+   "methods": 15
+  },
+  {
+   "id": 12,
+   "title": "Alternate Letters From Second Character",
+   "file": "alternate-characters-of-a-string.html",
+   "difficulty": "Easy",
+   "topic": "Strings",
+   "languages": 13,
+   "methods": 15
+  },
+  {
+   "id": 13,
+   "title": "Check If Input Is a Digit",
+   "file": "check-if-string-is-a-digit.html",
+   "difficulty": "Easy",
+   "topic": "Strings",
+   "languages": 13,
+   "methods": 15
+  },
+  {
+   "id": 14,
+   "title": "Remove Non-Alphabetic Characters",
+   "file": "remove-non-alphabetic-characters.html",
+   "difficulty": "Easy",
+   "topic": "Strings",
+   "languages": 13,
+   "methods": 15
+  },
+  {
+   "id": 15,
+   "title": "Replace Comma With 'and'",
+   "file": "replace-comma-with-and.html",
+   "difficulty": "Easy",
+   "topic": "Strings",
+   "languages": 13,
+   "methods": 15
+  },
+  {
+   "id": 16,
+   "title": "Check If Input Is a Website",
+   "file": "check-if-string-is-a-website.html",
+   "difficulty": "Easy",
+   "topic": "Strings",
+   "languages": 13,
+   "methods": 15
+  },
+  {
+   "id": 17,
+   "title": "Format Two Words",
+   "file": "uppercase-and-lowercase-two-words.html",
+   "difficulty": "Easy",
+   "topic": "Strings",
+   "languages": 13,
+   "methods": 15
+  },
+  {
+   "id": 18,
+   "title": "ASCII Value And Character Conversion",
+   "file": "ascii-value-and-character-conversion.html",
+   "difficulty": "Easy",
+   "topic": "Strings",
+   "languages": 13,
+   "methods": 15
+  },
+  {
+   "id": 19,
+   "title": "Prime Numbers Up To N",
+   "file": "print-prime-numbers-up-to-n.html",
+   "difficulty": "Medium",
+   "topic": "Math",
+   "languages": 13,
+   "methods": 15
+  },
+  {
+   "id": 20,
+   "title": "Increment Second List Element",
+   "file": "increment-second-element-of-a-list.html",
+   "difficulty": "Easy",
+   "topic": "Lists",
+   "languages": 13,
+   "methods": 15
+  },
+  {
+   "id": 21,
+   "title": "Swap Two Numbers",
+   "file": "swap-two-numbers.html",
+   "difficulty": "Easy",
+   "topic": "Basics",
+   "languages": 13,
+   "methods": 15
+  },
+  {
+   "id": 22,
+   "title": "Area of a Rectangle",
+   "file": "area-of-a-rectangle.html",
+   "difficulty": "Easy",
+   "topic": "Math",
+   "languages": 13,
+   "methods": 15
+  },
+  {
+   "id": 23,
+   "title": "Area of a Circle",
+   "file": "area-of-a-circle.html",
+   "difficulty": "Easy",
+   "topic": "Math",
+   "languages": 13,
+   "methods": 15
+  },
+  {
+   "id": 24,
+   "title": "Simple Interest",
+   "file": "simple-interest.html",
+   "difficulty": "Easy",
+   "topic": "Math",
+   "languages": 13,
+   "methods": 15
+  },
+  {
+   "id": 25,
+   "title": "Celsius to Fahrenheit",
+   "file": "celsius-to-fahrenheit.html",
+   "difficulty": "Easy",
+   "topic": "Math",
+   "languages": 13,
+   "methods": 15
+  },
+  {
+   "id": 26,
+   "title": "Quotient and Remainder",
+   "file": "quotient-and-remainder.html",
+   "difficulty": "Easy",
+   "topic": "Math",
+   "languages": 13,
+   "methods": 15
+  },
+  {
+   "id": 27,
+   "title": "Power of a Number",
+   "file": "power-of-a-number.html",
+   "difficulty": "Easy",
+   "topic": "Math",
+   "languages": 13,
+   "methods": 15
+  },
+  {
+   "id": 28,
+   "title": "Average of Three Numbers",
+   "file": "average-of-three-numbers.html",
+   "difficulty": "Easy",
+   "topic": "Math",
+   "languages": 13,
+   "methods": 15
+  },
+  {
+   "id": 29,
+   "title": "Square and Cube of a Number",
+   "file": "square-and-cube.html",
+   "difficulty": "Easy",
+   "topic": "Math",
+   "languages": 13,
+   "methods": 15
+  },
+  {
+   "id": 30,
+   "title": "Convert Minutes to Hours and Minutes",
+   "file": "minutes-to-hours-and-minutes.html",
+   "difficulty": "Easy",
+   "topic": "Math",
+   "languages": 13,
+   "methods": 15
+  },
+  {
+   "id": 31,
+   "title": "Even or Odd",
+   "file": "even-or-odd.html",
+   "difficulty": "Easy",
+   "topic": "Conditions",
+   "languages": 13,
+   "methods": 15
+  },
+  {
+   "id": 32,
+   "title": "Positive, Negative or Zero",
+   "file": "positive-negative-or-zero.html",
+   "difficulty": "Easy",
+   "topic": "Conditions",
+   "languages": 13,
+   "methods": 15
+  },
+  {
+   "id": 33,
+   "title": "Largest of Three Numbers",
+   "file": "largest-of-three-numbers.html",
+   "difficulty": "Easy",
+   "topic": "Conditions",
+   "languages": 13,
+   "methods": 15
+  },
+  {
+   "id": 34,
+   "title": "Leap Year Check",
+   "file": "leap-year-check.html",
+   "difficulty": "Easy",
+   "topic": "Conditions",
+   "languages": 13,
+   "methods": 15
+  },
+  {
+   "id": 35,
+   "title": "Grade from Marks",
+   "file": "grade-from-marks.html",
+   "difficulty": "Easy",
+   "topic": "Conditions",
+   "languages": 13,
+   "methods": 15
+  },
+  {
+   "id": 36,
+   "title": "Divisibility by 3 and 5",
+   "file": "divisible-by-3-and-5.html",
+   "difficulty": "Easy",
+   "topic": "Conditions",
+   "languages": 13,
+   "methods": 15
+  },
+  {
+   "id": 37,
+   "title": "Vowel or Consonant",
+   "file": "vowel-or-consonant.html",
+   "difficulty": "Easy",
+   "topic": "Conditions",
+   "languages": 13,
+   "methods": 15
+  },
+  {
+   "id": 38,
+   "title": "Valid Triangle Check",
+   "file": "valid-triangle-check.html",
+   "difficulty": "Easy",
+   "topic": "Conditions",
+   "languages": 13,
+   "methods": 15
+  },
+  {
+   "id": 39,
+   "title": "Day Name from Number",
+   "file": "day-name-from-number.html",
+   "difficulty": "Easy",
+   "topic": "Conditions",
+   "languages": 13,
+   "methods": 15
+  },
+  {
+   "id": 40,
+   "title": "Simple Calculator",
+   "file": "simple-calculator.html",
+   "difficulty": "Easy",
+   "topic": "Conditions",
+   "languages": 13,
+   "methods": 15
+  },
+  {
+   "id": 41,
+   "title": "Days in a Month",
+   "file": "days-in-a-month.html",
+   "difficulty": "Easy",
+   "topic": "Conditions",
+   "languages": 13,
+   "methods": 15
+  },
+  {
+   "id": 42,
+   "title": "Nature of Quadratic Roots",
+   "file": "quadratic-roots-nature.html",
+   "difficulty": "Easy",
+   "topic": "Conditions",
+   "languages": 13,
+   "methods": 15
+  },
+  {
+   "id": 43,
+   "title": "Sum of 1 to N",
+   "file": "sum-of-1-to-n.html",
+   "difficulty": "Easy",
+   "topic": "Loops",
+   "languages": 13,
+   "methods": 15
+  },
+  {
+   "id": 44,
+   "title": "Multiplication Table",
+   "file": "multiplication-table.html",
+   "difficulty": "Easy",
+   "topic": "Loops",
+   "languages": 13,
+   "methods": 15
+  },
+  {
+   "id": 45,
+   "title": "Factorial of a Number",
+   "file": "factorial-of-a-number.html",
+   "difficulty": "Easy",
+   "topic": "Loops",
+   "languages": 13,
+   "methods": 15
+  },
+  {
+   "id": 46,
+   "title": "Even Numbers Up To N",
+   "file": "even-numbers-up-to-n.html",
+   "difficulty": "Easy",
+   "topic": "Loops",
+   "languages": 13,
+   "methods": 15
+  },
+  {
+   "id": 47,
+   "title": "Sum of Digits",
+   "file": "sum-of-digits.html",
+   "difficulty": "Easy",
+   "topic": "Loops",
+   "languages": 13,
+   "methods": 15
+  },
+  {
+   "id": 48,
+   "title": "Count Digits in a Number",
+   "file": "count-digits-in-a-number.html",
+   "difficulty": "Easy",
+   "topic": "Loops",
+   "languages": 13,
+   "methods": 15
+  },
+  {
+   "id": 49,
+   "title": "Reverse a Number",
+   "file": "reverse-a-number.html",
+   "difficulty": "Easy",
+   "topic": "Loops",
+   "languages": 13,
+   "methods": 15
+  },
+  {
+   "id": 50,
+   "title": "Palindrome Number",
+   "file": "palindrome-number.html",
+   "difficulty": "Easy",
+   "topic": "Loops",
+   "languages": 13,
+   "methods": 15
+  },
+  {
+   "id": 51,
+   "title": "Fibonacci Series",
+   "file": "fibonacci-series.html",
+   "difficulty": "Easy",
+   "topic": "Loops",
+   "languages": 13,
+   "methods": 15
+  },
+  {
+   "id": 52,
+   "title": "Count Factors of a Number",
+   "file": "count-factors-of-a-number.html",
+   "difficulty": "Easy",
+   "topic": "Loops",
+   "languages": 13,
+   "methods": 15
+  },
+  {
+   "id": 53,
+   "title": "Check Prime Number",
+   "file": "check-prime-number.html",
+   "difficulty": "Easy",
+   "topic": "Loops",
+   "languages": 13,
+   "methods": 15
+  },
+  {
+   "id": 54,
+   "title": "GCD of Two Numbers",
+   "file": "gcd-of-two-numbers.html",
+   "difficulty": "Medium",
+   "topic": "Loops",
+   "languages": 13,
+   "methods": 15
+  },
+  {
+   "id": 55,
+   "title": "LCM of Two Numbers",
+   "file": "lcm-of-two-numbers.html",
+   "difficulty": "Medium",
+   "topic": "Loops",
+   "languages": 13,
+   "methods": 15
+  },
+  {
+   "id": 56,
+   "title": "Armstrong Number",
+   "file": "armstrong-number.html",
+   "difficulty": "Medium",
+   "topic": "Loops",
+   "languages": 13,
+   "methods": 15
+  },
+  {
+   "id": 57,
+   "title": "FizzBuzz",
+   "file": "fizzbuzz.html",
+   "difficulty": "Easy",
+   "topic": "Loops",
+   "languages": 13,
+   "methods": 15
+  },
+  {
+   "id": 58,
+   "title": "Perfect Number",
+   "file": "perfect-number.html",
+   "difficulty": "Medium",
+   "topic": "Loops",
+   "languages": 13,
+   "methods": 15
+  },
+  {
+   "id": 59,
+   "title": "Decimal to Binary",
+   "file": "decimal-to-binary.html",
+   "difficulty": "Medium",
+   "topic": "Loops",
+   "languages": 13,
+   "methods": 15
+  },
+  {
+   "id": 60,
+   "title": "Binary to Decimal",
+   "file": "binary-to-decimal.html",
+   "difficulty": "Medium",
+   "topic": "Loops",
+   "languages": 13,
+   "methods": 15
+  },
+  {
+   "id": 61,
+   "title": "Right Triangle Star Pattern",
+   "file": "right-triangle-star-pattern.html",
+   "difficulty": "Easy",
+   "topic": "Patterns",
+   "languages": 13,
+   "methods": 15
+  },
+  {
+   "id": 62,
+   "title": "Inverted Star Triangle",
+   "file": "inverted-star-triangle.html",
+   "difficulty": "Easy",
+   "topic": "Patterns",
+   "languages": 13,
+   "methods": 15
+  },
+  {
+   "id": 63,
+   "title": "Star Pyramid Pattern",
+   "file": "star-pyramid-pattern.html",
+   "difficulty": "Easy",
+   "topic": "Patterns",
+   "languages": 13,
+   "methods": 15
+  },
+  {
+   "id": 64,
+   "title": "Number Triangle Pattern",
+   "file": "number-triangle-pattern.html",
+   "difficulty": "Easy",
+   "topic": "Patterns",
+   "languages": 13,
+   "methods": 15
+  },
+  {
+   "id": 65,
+   "title": "Reverse a String",
+   "file": "reverse-a-string.html",
+   "difficulty": "Easy",
+   "topic": "Strings",
+   "languages": 13,
+   "methods": 15
+  },
+  {
+   "id": 66,
+   "title": "Palindrome String",
+   "file": "palindrome-string.html",
+   "difficulty": "Easy",
+   "topic": "Strings",
+   "languages": 13,
+   "methods": 15
+  },
+  {
+   "id": 67,
+   "title": "Count Vowels in a String",
+   "file": "count-vowels-in-a-string.html",
+   "difficulty": "Easy",
+   "topic": "Strings",
+   "languages": 13,
+   "methods": 15
+  },
+  {
+   "id": 68,
+   "title": "Count Words in a Sentence",
+   "file": "count-words-in-a-sentence.html",
+   "difficulty": "Easy",
+   "topic": "Strings",
+   "languages": 13,
+   "methods": 16
+  },
+  {
+   "id": 69,
+   "title": "Swap Case of a String",
+   "file": "swap-case-of-a-string.html",
+   "difficulty": "Easy",
+   "topic": "Strings",
+   "languages": 13,
+   "methods": 15
+  },
+  {
+   "id": 70,
+   "title": "Count Character Occurrences",
+   "file": "count-character-occurrences.html",
+   "difficulty": "Easy",
+   "topic": "Strings",
+   "languages": 13,
+   "methods": 15
+  },
+  {
+   "id": 71,
+   "title": "Capitalize Each Word",
+   "file": "capitalize-each-word.html",
+   "difficulty": "Easy",
+   "topic": "Strings",
+   "languages": 13,
+   "methods": 15
+  },
+  {
+   "id": 72,
+   "title": "Check Anagram",
+   "file": "check-anagram.html",
+   "difficulty": "Medium",
+   "topic": "Strings",
+   "languages": 13,
+   "methods": 15
+  },
+  {
+   "id": 73,
+   "title": "Remove Spaces from a String",
+   "file": "remove-spaces-from-a-string.html",
+   "difficulty": "Easy",
+   "topic": "Strings",
+   "languages": 13,
+   "methods": 15
+  },
+  {
+   "id": 74,
+   "title": "Longest Word in a Sentence",
+   "file": "longest-word-in-a-sentence.html",
+   "difficulty": "Medium",
+   "topic": "Strings",
+   "languages": 13,
+   "methods": 15
+  },
+  {
+   "id": 75,
+   "title": "Remove Duplicate Characters",
+   "file": "remove-duplicate-characters.html",
+   "difficulty": "Medium",
+   "topic": "Strings",
+   "languages": 13,
+   "methods": 15
+  },
+  {
+   "id": 76,
+   "title": "First Non-Repeating Character",
+   "file": "first-non-repeating-character.html",
+   "difficulty": "Medium",
+   "topic": "Strings",
+   "languages": 13,
+   "methods": 15
+  },
+  {
+   "id": 77,
+   "title": "Sum of List Elements",
+   "file": "sum-of-list-elements.html",
+   "difficulty": "Easy",
+   "topic": "Lists",
+   "languages": 13,
+   "methods": 15
+  },
+  {
+   "id": 78,
+   "title": "Largest Element in a List",
+   "file": "largest-element-in-a-list.html",
+   "difficulty": "Easy",
+   "topic": "Lists",
+   "languages": 13,
+   "methods": 15
+  },
+  {
+   "id": 79,
+   "title": "Smallest Element in a List",
+   "file": "smallest-element-in-a-list.html",
+   "difficulty": "Easy",
+   "topic": "Lists",
+   "languages": 13,
+   "methods": 15
+  },
+  {
+   "id": 80,
+   "title": "Reverse a List",
+   "file": "reverse-a-list.html",
+   "difficulty": "Easy",
+   "topic": "Lists",
+   "languages": 13,
+   "methods": 15
+  },
+  {
+   "id": 81,
+   "title": "Sort a List",
+   "file": "sort-a-list.html",
+   "difficulty": "Easy",
+   "topic": "Lists",
+   "languages": 13,
+   "methods": 15
+  },
+  {
+   "id": 82,
+   "title": "Second Largest Element",
+   "file": "second-largest-element.html",
+   "difficulty": "Medium",
+   "topic": "Lists",
+   "languages": 13,
+   "methods": 15
+  },
+  {
+   "id": 83,
+   "title": "Count Even and Odd Numbers",
+   "file": "count-even-and-odd-numbers.html",
+   "difficulty": "Easy",
+   "topic": "Lists",
+   "languages": 13,
+   "methods": 15
+  },
+  {
+   "id": 84,
+   "title": "Remove Duplicates from a List",
+   "file": "remove-duplicates-from-a-list.html",
+   "difficulty": "Medium",
+   "topic": "Lists",
+   "languages": 13,
+   "methods": 15
+  },
+  {
+   "id": 85,
+   "title": "Search an Element in a List",
+   "file": "search-element-in-a-list.html",
+   "difficulty": "Easy",
+   "topic": "Lists",
+   "languages": 13,
+   "methods": 15
+  },
+  {
+   "id": 86,
+   "title": "Frequency of List Elements",
+   "file": "frequency-of-list-elements.html",
+   "difficulty": "Medium",
+   "topic": "Lists",
+   "languages": 13,
+   "methods": 15
+  },
+  {
+   "id": 87,
+   "title": "Merge Two Sorted Lists",
+   "file": "merge-two-sorted-lists.html",
+   "difficulty": "Medium",
+   "topic": "Lists",
+   "languages": 13,
+   "methods": 15
+  },
+  {
+   "id": 88,
+   "title": "Rotate a List Left by K",
+   "file": "rotate-list-left-by-k.html",
+   "difficulty": "Medium",
+   "topic": "Lists",
+   "languages": 13,
+   "methods": 15
+  },
+  {
+   "id": 89,
+   "title": "Find the Missing Number",
+   "file": "find-the-missing-number.html",
+   "difficulty": "Medium",
+   "topic": "Lists",
+   "languages": 13,
+   "methods": 15
+  },
+  {
+   "id": 90,
+   "title": "Pair with a Given Sum",
+   "file": "pair-with-given-sum.html",
+   "difficulty": "Medium",
+   "topic": "Lists",
+   "languages": 13,
+   "methods": 15
+  },
+  {
+   "id": 91,
+   "title": "Matrix Addition",
+   "file": "matrix-addition.html",
+   "difficulty": "Medium",
+   "topic": "Matrix",
+   "languages": 13,
+   "methods": 15
+  },
+  {
+   "id": 92,
+   "title": "Transpose of a Matrix",
+   "file": "transpose-of-a-matrix.html",
+   "difficulty": "Medium",
+   "topic": "Matrix",
+   "languages": 13,
+   "methods": 15
+  },
+  {
+   "id": 93,
+   "title": "Matrix Diagonal Sum",
+   "file": "matrix-diagonal-sum.html",
+   "difficulty": "Medium",
+   "topic": "Matrix",
+   "languages": 13,
+   "methods": 15
+  },
+  {
+   "id": 94,
+   "title": "Bubble Sort",
+   "file": "bubble-sort.html",
+   "difficulty": "Medium",
+   "topic": "Algorithms",
+   "languages": 13,
+   "methods": 15
+  },
+  {
+   "id": 95,
+   "title": "Binary Search",
+   "file": "binary-search.html",
+   "difficulty": "Medium",
+   "topic": "Algorithms",
+   "languages": 13,
+   "methods": 15
+  },
+  {
+   "id": 96,
+   "title": "Power Using Recursion",
+   "file": "power-using-recursion.html",
+   "difficulty": "Medium",
+   "topic": "Recursion",
+   "languages": 13,
+   "methods": 15
+  },
+  {
+   "id": 97,
+   "title": "Word Frequency Counter",
+   "file": "word-frequency-counter.html",
+   "difficulty": "Medium",
+   "topic": "Dictionary",
+   "languages": 13,
+   "methods": 15
+  },
+  {
+   "id": 98,
+   "title": "Roman Numeral to Integer",
+   "file": "roman-numeral-to-integer.html",
+   "difficulty": "Medium",
+   "topic": "Strings",
+   "languages": 13,
+   "methods": 15
+  },
+  {
+   "id": 99,
+   "title": "Valid Parentheses",
+   "file": "valid-parentheses.html",
+   "difficulty": "Medium",
+   "topic": "Stack",
+   "languages": 13,
+   "methods": 15
+  },
+  {
+   "id": 100,
+   "title": "Pascal's Triangle",
+   "file": "pascals-triangle.html",
+   "difficulty": "Medium",
+   "topic": "Algorithms",
+   "languages": 13,
+   "methods": 15
+  }
+ ]
+}
