@@ -1,0 +1,11 @@
+# Files that must NEVER be published as public website files on Vercel (backend, config, docs).
+functions
+coding/security
+firestore.rules
+firebase.json
+.firebaserc
+.firebase
+firebase-debug.log
+.env
+.env.*
+node_modules

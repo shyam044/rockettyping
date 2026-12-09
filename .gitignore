@@ -1,0 +1,14 @@
+# Secrets and local files: never commit these
+.env
+.env.*
+**/.env
+**/.env.*
+*.pem
+*.key
+service-account*.json
+*-firebase-adminsdk-*.json
+node_modules/
+.firebase/
+firebase-debug.log
+*.log
+.DS_Store
