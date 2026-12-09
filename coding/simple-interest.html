@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Simple Interest in Python, Java, C++ &amp; More | Rocket Typing</title>
+<meta name="description" content="Calculate simple interest from principal, rate and time and print 2 decimals in 13 languages - Python, Java, C++, JavaScript, Go and more.">
+<meta name="keywords" content="simple interest, simple interest in python, simple interest in java, simple interest in c++, simple interest program in c, simple interest in javascript, simple interest formula code, interest calculator">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<link rel="canonical" href="https://www.rockettyping.com/coding/simple-interest">
+<meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Simple Interest in Python, Java, C++ &amp; More | Rocket Typing">
+<meta property="og:description" content="Calculate simple interest from principal, rate and time and print 2 decimals in 13 languages - Python, Java, C++, JavaScript, Go and more.">
+<meta property="og:url" content="https://www.rockettyping.com/coding/simple-interest">
+<meta property="og:image" content="https://www.rockettyping.com/images/og-banner.webp">
+<meta property="og:site_name" content="Rocket Typing">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Simple Interest in Python, Java, C++ &amp; More | Rocket Typing">
+<meta name="twitter:description" content="Calculate simple interest from principal, rate and time and print 2 decimals in 13 languages - Python, Java, C++, JavaScript, Go and more.">
+<meta name="twitter:image" content="https://www.rockettyping.com/images/og-banner.webp">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Simple Interest — Typing Practice in 13 Languages",
+  "description": "Calculate simple interest from principal, rate and time and print 2 decimals in 13 languages - Python, Java, C++, JavaScript, Go and more.",
+  "educationalLevel": "Beginner",
+  "learningResourceType": "Typing exercise",
+  "teaches": "Simple Interest in 13 programming languages",
+  "inLanguage": "en",
+  "isAccessibleForFree": false,
+  "isPartOf": {
+    "@type": "Course",
+    "name": "Coding Practice with Typing Speed Test",
+    "url": "https://www.rockettyping.com/coding/"
+  },
+  "provider": {
+    "@type": "Organization",
+    "name": "Rocket Typing",
+    "sameAs": "https://www.rockettyping.com"
+  },
+  "url": "https://www.rockettyping.com/coding/simple-interest"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is the formula for simple interest?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Simple interest = (Principal * Rate * Time) / 100, with the rate in percent per year and the time in years."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why does integer division give a wrong answer?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "In C, C++, Java and others, dividing two integers drops the fraction. Divide by 100.0 or convert one value to a decimal type first."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I print exactly two decimals?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Use a format such as f\"{x:.2f}\" in Python, printf(\"%.2f\") in C and Java, or toFixed(2) in JavaScript."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.rockettyping.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Coding Practice",
+      "item": "https://www.rockettyping.com/coding/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Simple Interest",
+      "item": "https://www.rockettyping.com/coding/simple-interest"
+    }
+  ]
+}
+</script>
+<link rel="icon" type="image/png" sizes="32x32" href="../images/favicon-32.webp">
+<link rel="icon" type="image/png" sizes="16x16" href="../images/favicon-16.webp">
+<link rel="apple-touch-icon" href="../images/logo-192.webp">
+<meta name="theme-color" content="#0a0a23">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link id="font-css" rel="stylesheet" media="print" href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;500;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;500;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap"></noscript>
+<link rel="stylesheet" href="coding.css?v=5">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-136SVFZRDF"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-136SVFZRDF');</script>
+<script type="text/javascript" async="async" data-noptimize="1" data-cfasync="false" src="//scripts.scriptwrapper.com/tags/31b6b722-d3b7-49a8-acd3-2264f19c9dc5.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#seo-content">Skip to the article</a>
+<nav class="nav" aria-label="Main">
+  <a href="/" class="nav-logo"><span class="rocket" aria-hidden="true">🚀</span>Rocket<span>Typing</span></a>
+  <div class="nav-links">
+    <a href="/" class="nav-btn">⌨️ Typing Test</a>
+    <a href="./#dashboard" class="nav-btn">Dashboard</a>
+    <a href="./#problems" class="nav-btn active">Problems</a>
+    <a href="./#profile" class="nav-btn">Profile</a>
+  </div>
+</nav>
+
+<div id="app">
+  <div id="view-workspace" class="view active">
+    <!-- Left: problem description -->
+    <div class="workspace-sidebar">
+      <div class="sidebar-tabs" role="tablist">
+        <button type="button" class="sidebar-tab active" role="tab" aria-selected="true" data-tab="desc">Description</button>
+        <button type="button" class="sidebar-tab" role="tab" aria-selected="false" data-tab="notes">Notes</button>
+        <button type="button" class="sidebar-tab" role="tab" aria-selected="false" data-tab="hint">Hint</button>
+      </div>
+      <div class="sidebar-content" id="sidebar-desc">
+<div class="prob-meta"><h1>#24 Simple Interest</h1><span class="badge easy">Easy</span><span class="meta-pill">🏷 Math</span><span class="meta-pill prem-pill">🔒 Premium</span><button type="button" class="bm-btn" id="bm-btn">🔖 Bookmark</button></div><div class="prob-section"><h2>Problem Statement</h2><div class="prob-text">You are given the <b>principal</b> <code>P</code>, the yearly <b>rate</b> <code>R</code> (in percent) and the <b>time</b> <code>T</code> (in years), all as integers. Print the simple interest:<br><br><code>interest = P * R * T / 100</code><br><br>Print the result with <b>exactly 2 decimal places</b>.</div></div><div class="prob-section"><h2>Input Format</h2><div class="prob-text">Three integers on three separate lines.<br>• First line: principal <code>P</code><br>• Second line: rate <code>R</code><br>• Third line: time <code>T</code></div></div><div class="prob-section"><h2>Output Format</h2><div class="prob-text">One number: the simple interest with exactly 2 decimal places.</div></div><div class="prob-section"><h2>Constraints</h2><div class="prob-text">• 1 ≤ P ≤ 100,000<br>• 1 ≤ R ≤ 100<br>• 1 ≤ T ≤ 50</div></div><div class="prob-section"><h2>Sample Input</h2><div class="io-box">1000
+5
+2</div></div><div class="prob-section"><h2>Sample Output</h2><div class="io-box">100.00</div></div><div class="prob-section"><h2>Explanation</h2><div class="prob-text">1000 * 5 * 2 / 100 = 100, printed as 100.00.</div></div>
+      </div>
+      <div class="sidebar-content" id="sidebar-notes" hidden>
+        <textarea id="notes-area" class="notes-area" maxlength="5000" aria-label="Your notes" placeholder="Write your personal notes for this problem…"></textarea>
+      </div>
+      <div class="sidebar-content" id="sidebar-hint" hidden>
+        <div class="hint-box">Divide by <code>100</code> as a decimal number so the fraction is kept, then format with 2 decimals.</div>
+      </div>
+      <div class="prob-nav">
+        <a id="nav-prev" href="./" hidden>← Prev</a>
+        <span id="nav-pos"></span>
+        <a id="nav-next" href="./" hidden>Next →</a>
+      </div>
+    </div>
+
+    <!-- Right: typing practice -->
+    <div class="workspace-main">
+      <div class="editor-toolbar" id="toolbar" hidden>
+        <div id="toolbar-controls" hidden>
+          <select class="lang-select" id="lang-select" aria-label="Programming language"></select>
+          <select class="lang-select method-select" id="method-select" aria-label="Solution method" hidden></select>
+          <button type="button" class="editor-btn" id="reset-btn" title="Back to the walkthrough">↺ Reset</button>
+          <span class="meta-line" id="meta-line"></span>
+        </div>
+        <div class="toolbar-spacer"></div>
+        <span class="wpm-live" id="wpm-live" aria-live="off">0 WPM</span>
+        <span class="timer-display" id="timer">00:00</span>
+      </div>
+
+      <div class="stage">
+        <!-- checking subscription -->
+        <div class="gate" id="gate-checking" hidden>
+          <div class="gate-card" role="status"><div class="gate-spin"></div><p>Checking your subscription…</p></div>
+        </div>
+
+        <!-- locked (problems 2+ without Premium) -->
+        <div class="gate" id="gate-locked" >
+          <div class="gate-card">
+            <div class="lock" aria-hidden="true">🔒</div>
+            <h2>Problem #24 is a Premium problem</h2>
+            <p>Problem #1 is free to try. Subscribe to unlock all 100 coding problems — every language, every solution, with line-by-line walkthroughs.</p>
+            <ul>
+              <li>✅ 100 problems in concept order</li>
+              <li>✅ 13 languages · 1,500+ solutions</li>
+              <li>✅ WPM, accuracy, consistency &amp; graph for every run</li>
+            </ul>
+            <div><button type="button" class="btn-gold" id="upgrade-btn">🚀 Subscribe to unlock</button></div>
+            <p class="small" id="gate-note">Already subscribed? <a class="seo-link" href="/">Log in on the main page</a> and come back.</p>
+          </div>
+        </div>
+
+        <!-- practice -->
+        <div id="practice" hidden>
+          <div class="pv-wrap" id="preview-wrap">
+            <div class="pv-body" id="preview-body" aria-label="Walkthrough">Loading…</div>
+            <div class="pv-actions">
+              <button type="button" class="btn-gold" id="start-btn">⌨️ Start typing</button>
+              <span class="pv-hint">Read the walkthrough, then start. Press <kbd>Enter</kbd> to begin.</span>
+            </div>
+          </div>
+          <div class="tp-wrap" id="typing-wrap" hidden>
+            <div class="tp-box" id="tp-box">
+              <div class="tp-bar-wrap"><div class="tp-bar" id="tp-bar"></div></div>
+              <div class="tp-text" id="tp-text" aria-label="Code to type"></div>
+              <textarea id="tp-input" class="tp-input" aria-label="Type the code shown" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" inputmode="text" enterkeyhint="enter"></textarea>
+              <div class="tp-focus-hint">Tap or click here and start typing</div>
+            </div>
+            <div class="tp-bottom">
+              <span class="tp-help">Indentation and blank lines are filled in for you. Wrong key? The cursor waits for the right one. <kbd>Esc</kbd> restarts.</span>
+              <button type="button" class="editor-btn" id="tp-restart">↻ Restart</button>
+              <button type="button" class="editor-btn" id="tp-new">☰ Walkthrough</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div><!-- #app -->
+
+<main class="seo-content" id="seo-content">
+  <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="./">Coding Practice</a> / Simple Interest</nav>
+
+  <h2>About this problem: Simple Interest</h2>
+  <p>Simple interest is calculated on the original amount only, using the formula <code>P * R * T / 100</code>, where P is the principal, R the yearly rate in percent and T the time in years. It turns a school formula straight into code.</p><p>The interesting part is the division by 100. Dividing integers can silently drop decimals in some languages, so the program converts to a decimal type before dividing and prints exactly two decimal places.</p>
+  <div class="seo-facts">
+    <span class="badge easy">Easy</span>
+    <span class="meta-pill">🏷 Math</span>
+    <span class="meta-pill">13 languages</span>
+    <span class="meta-pill">15 reference solutions</span>
+  </div>
+  <div class="lang-chips"><span class="meta-pill">Python</span><span class="meta-pill">JavaScript</span><span class="meta-pill">Java</span><span class="meta-pill">C++</span><span class="meta-pill">C</span><span class="meta-pill">TypeScript</span><span class="meta-pill">Go</span><span class="meta-pill">Rust</span><span class="meta-pill">Kotlin</span><span class="meta-pill">Swift</span><span class="meta-pill">PHP</span><span class="meta-pill">C#</span><span class="meta-pill">Ruby</span></div>
+
+  <h2>Simple Interest — solutions in 13 languages</h2>
+<details class="seo-lang" open>
+<summary><h3>Simple Interest in Python — 3 solutions</h3></summary>
+<h4>f-string</h4>
+<pre><code class="language-python">p = int(input())
+r = int(input())
+t = int(input())
+interest = p * r * t / 100
+print(f&quot;{interest:.2f}&quot;)</code></pre>
+<ol class="seo-explain"><li>Reads the principal.</li><li>Reads the rate.</li><li>Reads the time.</li><li>Applies the simple interest formula.</li><li>Prints the interest with exactly 2 decimals.</li></ol>
+<p class="seo-more">+ 2 more Python solutions to type with a Premium account.</p>
+</details>
+<details class="seo-lang">
+<summary><h3>Simple Interest in JavaScript — 1 solution</h3></summary>
+<h4>f-string</h4>
+<pre><code class="language-javascript">const parts = require(&quot;fs&quot;).readFileSync(0, &quot;utf8&quot;).split(/\s+/);
+const p = parseInt(parts[0]);
+const r = parseInt(parts[1]);
+const t = parseInt(parts[2]);
+const interest = p * r * t / 100.0;
+console.log(interest.toFixed(2));</code></pre>
+<ol class="seo-explain"><li>Reads all input and splits it into tokens.</li><li>Reads the principal.</li><li>Reads the rate.</li><li>Reads the time.</li><li>Multiplies principal, rate and time, then divides by 100 as a decimal.</li><li>Prints the interest with exactly 2 decimals.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Simple Interest in Java — 1 solution</h3></summary>
+<h4>f-string</h4>
+<pre><code class="language-java">import java.util.Scanner;
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int p = sc.nextInt();
+        int r = sc.nextInt();
+        int t = sc.nextInt();
+        double interest = (double) p * (double) r * (double) t / 100.0;
+        System.out.printf(&quot;%.2f%n&quot;, interest);
+    }
+}</code></pre>
+<ol class="seo-explain"><li>Imports a class from Java&#x27;s standard library.</li><li>Every Java program lives inside a class.</li><li>main is where the program starts running.</li><li>Creates a Scanner that reads standard input.</li><li>Reads the principal.</li><li>Reads the rate.</li><li>Reads the time.</li><li>Multiplies principal, rate and time, then divides by 100 as a decimal.</li><li>Prints the interest with exactly 2 decimals.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Simple Interest in C++ — 1 solution</h3></summary>
+<h4>f-string</h4>
+<pre><code class="language-cpp">#include &lt;iostream&gt;
+#include &lt;iomanip&gt;
+using namespace std;
+int main() {
+    int p, r, t;
+    cin &gt;&gt; p &gt;&gt; r &gt;&gt; t;
+    double interest = (double) p * (double) r * (double) t / 100.0;
+    cout &lt;&lt; fixed &lt;&lt; setprecision(2) &lt;&lt; interest &lt;&lt; endl;
+    return 0;
+}</code></pre>
+<ol class="seo-explain"><li>Includes a standard C++ header.</li><li>Includes the header for output formatting.</li><li>Lets us write cin/cout without the std:: prefix.</li><li>main is where the program starts running.</li><li>Declares the integers.</li><li>Reads the numbers.</li><li>Multiplies principal, rate and time, then divides by 100 as a decimal.</li><li>Prints the interest with exactly 2 decimals.</li><li>Tells the operating system the program finished successfully.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Simple Interest in C — 1 solution</h3></summary>
+<h4>f-string</h4>
+<pre><code class="language-c">#include &lt;stdio.h&gt;
+int main() {
+    int p, r, t;
+    scanf(&quot;%d %d %d&quot;, &amp;p, &amp;r, &amp;t);
+    double interest = (double) p * (double) r * (double) t / 100.0;
+    printf(&quot;%.2f\n&quot;, interest);
+    return 0;
+}</code></pre>
+<ol class="seo-explain"><li>Includes a standard C header.</li><li>main is where the program starts running.</li><li>Declares the integers.</li><li>Reads the numbers.</li><li>Multiplies principal, rate and time, then divides by 100 as a decimal.</li><li>Prints the interest with exactly 2 decimals.</li><li>Tells the operating system the program finished successfully.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Simple Interest in TypeScript — 1 solution</h3></summary>
+<h4>f-string</h4>
+<pre><code class="language-typescript">const parts: string[] = require(&quot;fs&quot;).readFileSync(0, &quot;utf8&quot;).split(/\s+/);
+const p: number = parseInt(parts[0]);
+const r: number = parseInt(parts[1]);
+const t: number = parseInt(parts[2]);
+const interest: number = p * r * t / 100.0;
+console.log(interest.toFixed(2));</code></pre>
+<ol class="seo-explain"><li>Reads all input and splits it into an array of tokens.</li><li>Reads the principal.</li><li>Reads the rate.</li><li>Reads the time.</li><li>Multiplies principal, rate and time, then divides by 100 as a decimal.</li><li>Prints the interest with exactly 2 decimals.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Simple Interest in Go — 1 solution</h3></summary>
+<h4>f-string</h4>
+<pre><code class="language-go">package main
+import &quot;fmt&quot;
+func main() {
+    var p, r, t int
+    fmt.Scan(&amp;p, &amp;r, &amp;t)
+    interest := float64(p) * float64(r) * float64(t) / 100.0
+    fmt.Printf(&quot;%.2f\n&quot;, interest)
+}</code></pre>
+<ol class="seo-explain"><li>Every Go program starts in package main.</li><li>Imports a standard-library package.</li><li>main is where the program starts running.</li><li>Declares the integers.</li><li>Reads the numbers.</li><li>Multiplies principal, rate and time, then divides by 100 as a decimal.</li><li>Prints the interest with exactly 2 decimals.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Simple Interest in Rust — 1 solution</h3></summary>
+<h4>f-string</h4>
+<pre><code class="language-rust">use std::io::{self, Read};
+fn main() {
+    let mut text = String::new();
+    io::stdin().read_to_string(&amp;mut text).unwrap();
+    let mut it = text.split_whitespace();
+    let p: i64 = it.next().unwrap().parse().unwrap();
+    let r: i64 = it.next().unwrap().parse().unwrap();
+    let t: i64 = it.next().unwrap().parse().unwrap();
+    let interest = p as f64 * r as f64 * t as f64 / 100.0;
+    println!(&quot;{:.2}&quot;, interest);
+}</code></pre>
+<ol class="seo-explain"><li>Brings the input/output tools into scope.</li><li>main is where the program starts running.</li><li>Creates an empty String to hold the input.</li><li>Reads everything from standard input.</li><li>Splits the input into whitespace-separated tokens.</li><li>Reads the principal.</li><li>Reads the rate.</li><li>Reads the time.</li><li>Multiplies principal, rate and time, then divides by 100 as a decimal.</li><li>Prints the interest with exactly 2 decimals.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Simple Interest in Kotlin — 1 solution</h3></summary>
+<h4>f-string</h4>
+<pre><code class="language-kotlin">fun main() {
+    val p = readLine()!!.trim().toInt()
+    val r = readLine()!!.trim().toInt()
+    val t = readLine()!!.trim().toInt()
+    val interest = p.toDouble() * r.toDouble() * t.toDouble() / 100.0
+    println(&quot;%.2f&quot;.format(interest))
+}</code></pre>
+<ol class="seo-explain"><li>main is where the program starts running.</li><li>Reads the principal.</li><li>Reads the rate.</li><li>Reads the time.</li><li>Multiplies principal, rate and time, then divides by 100 as a decimal.</li><li>Prints the interest with exactly 2 decimals.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Simple Interest in Swift — 1 solution</h3></summary>
+<h4>f-string</h4>
+<pre><code class="language-swift">import Foundation
+let p = Int(readLine()!)!
+let r = Int(readLine()!)!
+let t = Int(readLine()!)!
+let interest = Double(p) * Double(r) * Double(t) / 100.0
+print(String(format: &quot;%.2f&quot;, interest))</code></pre>
+<ol class="seo-explain"><li>Imports the Foundation framework for string formatting.</li><li>Reads the principal.</li><li>Reads the rate.</li><li>Reads the time.</li><li>Multiplies principal, rate and time, then divides by 100 as a decimal.</li><li>Prints the interest with exactly 2 decimals.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Simple Interest in PHP — 1 solution</h3></summary>
+<h4>f-string</h4>
+<pre><code class="language-php">&lt;?php
+$p = (int) trim(fgets(STDIN));
+$r = (int) trim(fgets(STDIN));
+$t = (int) trim(fgets(STDIN));
+$interest = $p * $r * $t / 100.0;
+printf(&quot;%.2f\n&quot;, $interest);</code></pre>
+<ol class="seo-explain"><li>Opens PHP mode.</li><li>Reads the principal.</li><li>Reads the rate.</li><li>Reads the time.</li><li>Multiplies principal, rate and time, then divides by 100 as a decimal.</li><li>Prints the interest with exactly 2 decimals.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Simple Interest in C# — 1 solution</h3></summary>
+<h4>f-string</h4>
+<pre><code class="language-csharp">using System;
+using System.Globalization;
+class Program {
+    static void Main() {
+        int p = int.Parse(Console.ReadLine());
+        int r = int.Parse(Console.ReadLine());
+        int t = int.Parse(Console.ReadLine());
+        double interest = (double) p * (double) r * (double) t / 100.0;
+        Console.WriteLine(interest.ToString(&quot;F2&quot;, CultureInfo.InvariantCulture));
+    }
+}</code></pre>
+<ol class="seo-explain"><li>Imports the System namespace (Console, Math, ...).</li><li>Imports culture settings so numbers print with a dot.</li><li>Every C# program lives inside a class.</li><li>Main is where the program starts running.</li><li>Reads the principal.</li><li>Reads the rate.</li><li>Reads the time.</li><li>Multiplies principal, rate and time, then divides by 100 as a decimal.</li><li>Prints the interest with exactly 2 decimals.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Simple Interest in Ruby — 1 solution</h3></summary>
+<h4>f-string</h4>
+<pre><code class="language-ruby">p = gets.to_i
+r = gets.to_i
+t = gets.to_i
+interest = p.to_f * r.to_f * t.to_f / 100.0
+puts format(&quot;%.2f&quot;, interest)</code></pre>
+<ol class="seo-explain"><li>Reads the principal.</li><li>Reads the rate.</li><li>Reads the time.</li><li>Multiplies principal, rate and time, then divides by 100 as a decimal.</li><li>Prints the interest with exactly 2 decimals.</li></ol>
+</details>
+
+  <h2>How to practise this problem</h2>
+  <p>Rocket Typing turns every coding problem into typing practice. Pick your language and method above the editor, read the line-by-line walkthrough, then type the solution. Nothing is compiled or run — when you finish, you get your <b>WPM, raw speed, accuracy and consistency</b> plus the rocket graph, just like the main typing test.</p>
+
+  <h2>Frequently asked questions</h2>
+  <div class="seo-faq-q">What is the formula for simple interest?</div><p>Simple interest = (Principal * Rate * Time) / 100, with the rate in percent per year and the time in years.</p><div class="seo-faq-q">Why does integer division give a wrong answer?</div><p>In C, C++, Java and others, dividing two integers drops the fraction. Divide by 100.0 or convert one value to a decimal type first.</p><div class="seo-faq-q">How do I print exactly two decimals?</div><p>Use a format such as f&quot;{x:.2f}&quot; in Python, printf(&quot;%.2f&quot;) in C and Java, or toFixed(2) in JavaScript.</p>
+
+  <h2>More coding problems</h2>
+  <ul class="related-list"><li><a href="area-of-a-circle.html">#23 Area of a Circle</a><span class="badge easy">Easy</span></li><li><a href="celsius-to-fahrenheit.html">#25 Celsius to Fahrenheit</a><span class="badge easy">Easy</span></li><li><a href="basic-arithmetic-operations.html">#2 Basic Arithmetic Operations</a><span class="badge easy">Easy</span></li><li><a href="add-two-numbers-given-as-strings.html">#8 Add Two Numbers Given as Strings</a><span class="badge easy">Easy</span></li><li><a href="print-prime-numbers-up-to-n.html">#19 Prime Numbers Up To N</a><span class="badge medium">Medium</span></li><li><a href="area-of-a-rectangle.html">#22 Area of a Rectangle</a><span class="badge easy">Easy</span></li></ul>
+  <p><a class="seo-btn" href="./#problems">All coding problems →</a></p>
+</main>
+
+<!-- ══ RESULT (same look as the main typing test) ══ -->
+<div class="result-overlay" id="result-overlay" hidden>
+  <div id="result" role="dialog" aria-modal="true" aria-label="Your typing result">
+    <button type="button" class="result-x" id="r-close" aria-label="Close result">✕</button>
+    <div class="result-layout">
+      <div class="result-stats-panel">
+        <div class="main-stat" id="r-wpm"></div>
+        <div class="stat" id="r-raw"></div>
+        <div class="stat" id="r-acc"></div>
+        <div class="stat" id="r-cons"></div>
+      </div>
+      <div class="result-chart-panel">
+        <div class="tip-box"><strong>MISSION TIP:</strong> <span id="tip-text"></span></div>
+        <canvas id="rocket-chart" role="img" aria-label="Graph of your WPM, raw speed and burst speed per second"></canvas>
+        <div class="chart-tooltip" id="chart-tooltip" hidden>
+          <div class="tt-sec" id="ctt-sec"></div>
+          <div class="tt-row"><span class="tt-dot" style="background:#ff2244"></span>errors <b id="ctt-errors" style="color:#ff2244"></b></div>
+          <div class="tt-row"><span class="tt-dot" style="background:#ffd700"></span>wpm <b id="ctt-wpm" style="color:#ffd700"></b></div>
+          <div class="tt-row"><span class="tt-dot" style="background:#00e6cc"></span>raw <b id="ctt-raw" style="color:#00e6cc"></b></div>
+          <div class="tt-row"><span class="tt-dot" style="background:#ff9900"></span>burst <b id="ctt-burst" style="color:#ff9900"></b></div>
+        </div>
+      </div>
+    </div>
+    <div class="result-bottom-row">
+      <div class="result-meta-box"><div class="rmb-label">TEST TYPE</div><div class="rmb-value" id="r-type">code</div><div class="rmb-sub" id="r-sub"></div></div>
+      <div class="result-buttons">
+        <button type="button" class="btn-gold" id="r-retry">RETRY</button>
+        <a class="btn-ghost" id="r-next" href="./" hidden>NEXT PROBLEM →</a>
+        <a class="btn-ghost" href="./#problems">ALL PROBLEMS</a>
+      </div>
+      <div class="result-meta-group">
+        <div class="result-meta-box"><div class="rmb-label">TIME</div><div class="rmb-value" id="r-time">00:00</div></div>
+        <div class="result-meta-box"><div class="rmb-label">ERRORS</div><div class="rmb-value" id="r-errors">0</div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script type="application/json" id="rp-data">{"id": 24, "title": "Simple Interest", "file": "simple-interest.html", "difficulty": "Easy", "topic": "Math", "sol": "sol/024.json?v=4"}</script>
+<script defer src="coding-core.js?v=4"></script>
+<script defer src="code-typing.js?v=5"></script>
+</body>
+</html>

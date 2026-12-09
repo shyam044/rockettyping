@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Right Triangle Star Pattern in Python, Java, C++ &amp; More | Rocket Typing</title>
+<meta name="description" content="Printing a right triangle of stars is the classic first pattern problem. Type it in 13 languages and track your WPM, accuracy and consistency.">
+<meta name="keywords" content="right triangle star pattern, right triangle star pattern in python, star pattern in java, star pattern in c++, print stars triangle, nested loops practice, pattern programs for beginners">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<link rel="canonical" href="https://www.rockettyping.com/coding/right-triangle-star-pattern">
+<meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Right Triangle Star Pattern in Python, Java, C++ &amp; More | Rocket Typing">
+<meta property="og:description" content="Printing a right triangle of stars is the classic first pattern problem. Type it in 13 languages and track your WPM, accuracy and consistency.">
+<meta property="og:url" content="https://www.rockettyping.com/coding/right-triangle-star-pattern">
+<meta property="og:image" content="https://www.rockettyping.com/images/og-banner.webp">
+<meta property="og:site_name" content="Rocket Typing">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Right Triangle Star Pattern in Python, Java, C++ &amp; More | Rocket Typing">
+<meta name="twitter:description" content="Printing a right triangle of stars is the classic first pattern problem. Type it in 13 languages and track your WPM, accuracy and consistency.">
+<meta name="twitter:image" content="https://www.rockettyping.com/images/og-banner.webp">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Right Triangle Star Pattern — Typing Practice in 13 Languages",
+  "description": "Printing a right triangle of stars is the classic first pattern problem. Type it in 13 languages and track your WPM, accuracy and consistency.",
+  "educationalLevel": "Beginner",
+  "learningResourceType": "Typing exercise",
+  "teaches": "Right Triangle Star Pattern in 13 programming languages",
+  "inLanguage": "en",
+  "isAccessibleForFree": false,
+  "isPartOf": {
+    "@type": "Course",
+    "name": "Coding Practice with Typing Speed Test",
+    "url": "https://www.rockettyping.com/coding/"
+  },
+  "provider": {
+    "@type": "Organization",
+    "name": "Rocket Typing",
+    "sameAs": "https://www.rockettyping.com"
+  },
+  "url": "https://www.rockettyping.com/coding/right-triangle-star-pattern"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How do you print a star triangle in Python?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Loop i from 1 to n and print \"*\" * i. Python lets you repeat a string by multiplying it with an integer."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why do patterns use nested loops?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The outer loop picks the row and the inner loop prints that row's characters one by one. Languages without string repeat, like C, need this form."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I avoid trailing spaces in a pattern?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Print only the stars and no separator, then end the line. Spaces between items are the usual cause of trailing whitespace."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.rockettyping.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Coding Practice",
+      "item": "https://www.rockettyping.com/coding/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Right Triangle Star Pattern",
+      "item": "https://www.rockettyping.com/coding/right-triangle-star-pattern"
+    }
+  ]
+}
+</script>
+<link rel="icon" type="image/png" sizes="32x32" href="../images/favicon-32.webp">
+<link rel="icon" type="image/png" sizes="16x16" href="../images/favicon-16.webp">
+<link rel="apple-touch-icon" href="../images/logo-192.webp">
+<meta name="theme-color" content="#0a0a23">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link id="font-css" rel="stylesheet" media="print" href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;500;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;500;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap"></noscript>
+<link rel="stylesheet" href="coding.css?v=5">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-136SVFZRDF"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-136SVFZRDF');</script>
+<script type="text/javascript" async="async" data-noptimize="1" data-cfasync="false" src="//scripts.scriptwrapper.com/tags/31b6b722-d3b7-49a8-acd3-2264f19c9dc5.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#seo-content">Skip to the article</a>
+<nav class="nav" aria-label="Main">
+  <a href="/" class="nav-logo"><span class="rocket" aria-hidden="true">🚀</span>Rocket<span>Typing</span></a>
+  <div class="nav-links">
+    <a href="/" class="nav-btn">⌨️ Typing Test</a>
+    <a href="./#dashboard" class="nav-btn">Dashboard</a>
+    <a href="./#problems" class="nav-btn active">Problems</a>
+    <a href="./#profile" class="nav-btn">Profile</a>
+  </div>
+</nav>
+
+<div id="app">
+  <div id="view-workspace" class="view active">
+    <!-- Left: problem description -->
+    <div class="workspace-sidebar">
+      <div class="sidebar-tabs" role="tablist">
+        <button type="button" class="sidebar-tab active" role="tab" aria-selected="true" data-tab="desc">Description</button>
+        <button type="button" class="sidebar-tab" role="tab" aria-selected="false" data-tab="notes">Notes</button>
+        <button type="button" class="sidebar-tab" role="tab" aria-selected="false" data-tab="hint">Hint</button>
+      </div>
+      <div class="sidebar-content" id="sidebar-desc">
+<div class="prob-meta"><h1>#61 Right Triangle Star Pattern</h1><span class="badge easy">Easy</span><span class="meta-pill">🏷 Patterns</span><span class="meta-pill prem-pill">🔒 Premium</span><button type="button" class="bm-btn" id="bm-btn">🔖 Bookmark</button></div><div class="prob-section"><h2>Problem Statement</h2><div class="prob-text">Given an integer <code>n</code>, print a right-angled triangle made of stars (<code>*</code>).<br><br>The triangle has <code>n</code> rows. Row <code>i</code> contains exactly <code>i</code> stars. Stars are not separated by spaces, and no line has trailing spaces.<br><br>For <code>n = 3</code> the output is:<div class="io-box">*
+**
+***</div></div></div><div class="prob-section"><h2>Input Format</h2><div class="prob-text">• A single integer <code>n</code></div></div><div class="prob-section"><h2>Output Format</h2><div class="prob-text">• <code>n</code> lines; line <code>i</code> holds <code>i</code> stars</div></div><div class="prob-section"><h2>Constraints</h2><div class="prob-text">• 1 ≤ n ≤ 20</div></div><div class="prob-section"><h2>Sample Input</h2><div class="io-box">5</div></div><div class="prob-section"><h2>Sample Output</h2><div class="io-box">*
+**
+***
+****
+*****</div></div><div class="prob-section"><h2>Explanation</h2><div class="prob-text">With n = 5 there are 5 rows, and row i has i stars: 1, 2, 3, 4, 5.</div></div>
+      </div>
+      <div class="sidebar-content" id="sidebar-notes" hidden>
+        <textarea id="notes-area" class="notes-area" maxlength="5000" aria-label="Your notes" placeholder="Write your personal notes for this problem…"></textarea>
+      </div>
+      <div class="sidebar-content" id="sidebar-hint" hidden>
+        <div class="hint-box">Use a loop for the rows; in each row print the star character <code>i</code> times.</div>
+      </div>
+      <div class="prob-nav">
+        <a id="nav-prev" href="./" hidden>← Prev</a>
+        <span id="nav-pos"></span>
+        <a id="nav-next" href="./" hidden>Next →</a>
+      </div>
+    </div>
+
+    <!-- Right: typing practice -->
+    <div class="workspace-main">
+      <div class="editor-toolbar" id="toolbar" hidden>
+        <div id="toolbar-controls" hidden>
+          <select class="lang-select" id="lang-select" aria-label="Programming language"></select>
+          <select class="lang-select method-select" id="method-select" aria-label="Solution method" hidden></select>
+          <button type="button" class="editor-btn" id="reset-btn" title="Back to the walkthrough">↺ Reset</button>
+          <span class="meta-line" id="meta-line"></span>
+        </div>
+        <div class="toolbar-spacer"></div>
+        <span class="wpm-live" id="wpm-live" aria-live="off">0 WPM</span>
+        <span class="timer-display" id="timer">00:00</span>
+      </div>
+
+      <div class="stage">
+        <!-- checking subscription -->
+        <div class="gate" id="gate-checking" hidden>
+          <div class="gate-card" role="status"><div class="gate-spin"></div><p>Checking your subscription…</p></div>
+        </div>
+
+        <!-- locked (problems 2+ without Premium) -->
+        <div class="gate" id="gate-locked" >
+          <div class="gate-card">
+            <div class="lock" aria-hidden="true">🔒</div>
+            <h2>Problem #61 is a Premium problem</h2>
+            <p>Problem #1 is free to try. Subscribe to unlock all 100 coding problems — every language, every solution, with line-by-line walkthroughs.</p>
+            <ul>
+              <li>✅ 100 problems in concept order</li>
+              <li>✅ 13 languages · 1,500+ solutions</li>
+              <li>✅ WPM, accuracy, consistency &amp; graph for every run</li>
+            </ul>
+            <div><button type="button" class="btn-gold" id="upgrade-btn">🚀 Subscribe to unlock</button></div>
+            <p class="small" id="gate-note">Already subscribed? <a class="seo-link" href="/">Log in on the main page</a> and come back.</p>
+          </div>
+        </div>
+
+        <!-- practice -->
+        <div id="practice" hidden>
+          <div class="pv-wrap" id="preview-wrap">
+            <div class="pv-body" id="preview-body" aria-label="Walkthrough">Loading…</div>
+            <div class="pv-actions">
+              <button type="button" class="btn-gold" id="start-btn">⌨️ Start typing</button>
+              <span class="pv-hint">Read the walkthrough, then start. Press <kbd>Enter</kbd> to begin.</span>
+            </div>
+          </div>
+          <div class="tp-wrap" id="typing-wrap" hidden>
+            <div class="tp-box" id="tp-box">
+              <div class="tp-bar-wrap"><div class="tp-bar" id="tp-bar"></div></div>
+              <div class="tp-text" id="tp-text" aria-label="Code to type"></div>
+              <textarea id="tp-input" class="tp-input" aria-label="Type the code shown" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" inputmode="text" enterkeyhint="enter"></textarea>
+              <div class="tp-focus-hint">Tap or click here and start typing</div>
+            </div>
+            <div class="tp-bottom">
+              <span class="tp-help">Indentation and blank lines are filled in for you. Wrong key? The cursor waits for the right one. <kbd>Esc</kbd> restarts.</span>
+              <button type="button" class="editor-btn" id="tp-restart">↻ Restart</button>
+              <button type="button" class="editor-btn" id="tp-new">☰ Walkthrough</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div><!-- #app -->
+
+<main class="seo-content" id="seo-content">
+  <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="./">Coding Practice</a> / Right Triangle Star Pattern</nav>
+
+  <h2>About this problem: Right Triangle Star Pattern</h2>
+  <p>Printing a right triangle of stars is the classic first pattern problem. Row <code>i</code> has <code>i</code> stars, so the number of stars grows by one on every line. It teaches how an outer loop controls the rows while an inner loop (or string repetition) controls the columns.</p><p>Pattern problems build the loop intuition you need for grids, tables and nested data. Once you can see the relationship between the row number and what to print, harder patterns become much easier.</p>
+  <div class="seo-facts">
+    <span class="badge easy">Easy</span>
+    <span class="meta-pill">🏷 Patterns</span>
+    <span class="meta-pill">13 languages</span>
+    <span class="meta-pill">15 reference solutions</span>
+  </div>
+  <div class="lang-chips"><span class="meta-pill">Python</span><span class="meta-pill">JavaScript</span><span class="meta-pill">Java</span><span class="meta-pill">C++</span><span class="meta-pill">C</span><span class="meta-pill">TypeScript</span><span class="meta-pill">Go</span><span class="meta-pill">Rust</span><span class="meta-pill">Kotlin</span><span class="meta-pill">Swift</span><span class="meta-pill">PHP</span><span class="meta-pill">C#</span><span class="meta-pill">Ruby</span></div>
+
+  <h2>Right Triangle Star Pattern — solutions in 13 languages</h2>
+<details class="seo-lang" open>
+<summary><h3>Right Triangle Star Pattern in Python — 3 solutions</h3></summary>
+<h4>Repeat string</h4>
+<pre><code class="language-python">n = int(input())
+for i in range(1, n + 1):
+    print(&quot;*&quot; * i)</code></pre>
+<ol class="seo-explain"><li>Reads the number of rows.</li><li>Loops i from 1 to n, one pass per row.</li><li>Prints i stars by repeating the string.</li></ol>
+<p class="seo-more">+ 2 more Python solutions to type with a Premium account.</p>
+</details>
+<details class="seo-lang">
+<summary><h3>Right Triangle Star Pattern in JavaScript — 1 solution</h3></summary>
+<h4>Repeat string</h4>
+<pre><code class="language-javascript">const n = parseInt(require(&quot;fs&quot;).readFileSync(0, &quot;utf8&quot;));
+for (let i = 1; i &lt;= n; i++) {
+    console.log(&quot;*&quot;.repeat(i));
+}</code></pre>
+<ol class="seo-explain"><li>Reads and parses n.</li><li>Loops over the rows.</li><li>Prints i stars.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Right Triangle Star Pattern in Java — 1 solution</h3></summary>
+<h4>Nested loops</h4>
+<pre><code class="language-java">import java.util.Scanner;
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        for (int i = 1; i &lt;= n; i++) {
+            StringBuilder row = new StringBuilder();
+            for (int j = 0; j &lt; i; j++) {
+                row.append(&quot;*&quot;);
+            }
+            System.out.println(row);
+        }
+    }
+}</code></pre>
+<ol class="seo-explain"><li>Imports Scanner.</li><li>Every Java program lives inside a class.</li><li>main is where the program starts running.</li><li>Creates a Scanner that reads standard input.</li><li>Reads n.</li><li>Loops over the rows.</li><li>Builds the row text.</li><li>Repeats i times.</li><li>Adds one star.</li><li>Prints the row.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Right Triangle Star Pattern in C++ — 1 solution</h3></summary>
+<h4>Nested loops</h4>
+<pre><code class="language-cpp">#include &lt;iostream&gt;
+using namespace std;
+int main() {
+    int n;
+    cin &gt;&gt; n;
+    for (int i = 1; i &lt;= n; i++) {
+        for (int j = 0; j &lt; i; j++) {
+            cout &lt;&lt; &quot;*&quot;;
+        }
+        cout &lt;&lt; endl;
+    }
+    return 0;
+}</code></pre>
+<ol class="seo-explain"><li>Includes a standard C++ header.</li><li>Lets us write cin/cout without std::.</li><li>main is where the program starts running.</li><li>Declares n.</li><li>Reads n.</li><li>Loops over the rows.</li><li>Repeats i times.</li><li>Prints one star.</li><li>Ends the row.</li><li>Tells the operating system the program finished successfully.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Right Triangle Star Pattern in C — 1 solution</h3></summary>
+<h4>Nested loops</h4>
+<pre><code class="language-c">#include &lt;stdio.h&gt;
+int main() {
+    int n;
+    scanf(&quot;%d&quot;, &amp;n);
+    for (int i = 1; i &lt;= n; i++) {
+        for (int j = 0; j &lt; i; j++) {
+            printf(&quot;*&quot;);
+        }
+        printf(&quot;\n&quot;);
+    }
+    return 0;
+}</code></pre>
+<ol class="seo-explain"><li>Includes a standard C header.</li><li>main is where the program starts running.</li><li>Declares n.</li><li>Reads n.</li><li>Loops over the rows.</li><li>Repeats i times.</li><li>Prints one star.</li><li>Ends the row.</li><li>Tells the operating system the program finished successfully.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Right Triangle Star Pattern in TypeScript — 1 solution</h3></summary>
+<h4>Repeat string</h4>
+<pre><code class="language-typescript">const n: number = parseInt(require(&quot;fs&quot;).readFileSync(0, &quot;utf8&quot;));
+for (let i: number = 1; i &lt;= n; i++) {
+    console.log(&quot;*&quot;.repeat(i));
+}</code></pre>
+<ol class="seo-explain"><li>Reads and parses n.</li><li>Loops over the rows.</li><li>Prints i stars.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Right Triangle Star Pattern in Go — 1 solution</h3></summary>
+<h4>Nested loops</h4>
+<pre><code class="language-go">package main
+import &quot;fmt&quot;
+func main() {
+    var n int
+    fmt.Scan(&amp;n)
+    for i := 1; i &lt;= n; i++ {
+        for j := 0; j &lt; i; j++ {
+            fmt.Print(&quot;*&quot;)
+        }
+        fmt.Println()
+    }
+}</code></pre>
+<ol class="seo-explain"><li>Every Go program starts in package main.</li><li>Imports a standard-library package.</li><li>main is where the program starts running.</li><li>Declares n.</li><li>Reads n.</li><li>Loops over the rows.</li><li>Repeats i times.</li><li>Prints one star.</li><li>Ends the row.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Right Triangle Star Pattern in Rust — 1 solution</h3></summary>
+<h4>Repeat string</h4>
+<pre><code class="language-rust">use std::io::{self, Read};
+fn main() {
+    let mut text = String::new();
+    io::stdin().read_to_string(&amp;mut text).unwrap();
+    let n: usize = text.trim().parse().unwrap();
+    for i in 1..=n {
+        println!(&quot;{}&quot;, &quot;*&quot;.repeat(i));
+    }
+}</code></pre>
+<ol class="seo-explain"><li>Brings the input/output tools into scope.</li><li>main is where the program starts running.</li><li>Creates an empty String for the input.</li><li>Reads everything from standard input.</li><li>Parses n.</li><li>Loops over the rows.</li><li>Prints i stars.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Right Triangle Star Pattern in Kotlin — 1 solution</h3></summary>
+<h4>Repeat string</h4>
+<pre><code class="language-kotlin">fun main() {
+    val n = readLine()!!.trim().toInt()
+    for (i in 1..n) {
+        println(&quot;*&quot;.repeat(i))
+    }
+}</code></pre>
+<ol class="seo-explain"><li>main is where the program starts running.</li><li>Reads n.</li><li>Loops over the rows.</li><li>Prints i stars.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Right Triangle Star Pattern in Swift — 1 solution</h3></summary>
+<h4>Repeat string</h4>
+<pre><code class="language-swift">let n = Int(readLine()!)!
+for i in 1...n {
+    print(String(repeating: &quot;*&quot;, count: i))
+}</code></pre>
+<ol class="seo-explain"><li>Reads n.</li><li>Loops over the rows.</li><li>Prints i stars.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Right Triangle Star Pattern in PHP — 1 solution</h3></summary>
+<h4>str_repeat</h4>
+<pre><code class="language-php">&lt;?php
+$n = (int) trim(fgets(STDIN));
+for ($i = 1; $i &lt;= $n; $i++) {
+    echo str_repeat(&quot;*&quot;, $i), &quot;\n&quot;;
+}</code></pre>
+<ol class="seo-explain"><li>Opens PHP mode.</li><li>Reads n.</li><li>Loops over the rows.</li><li>Prints i stars.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Right Triangle Star Pattern in C# — 1 solution</h3></summary>
+<h4>Repeat string</h4>
+<pre><code class="language-csharp">using System;
+class Program {
+    static void Main() {
+        int n = int.Parse(Console.ReadLine());
+        for (int i = 1; i &lt;= n; i++) {
+            Console.WriteLine(new string(&#x27;*&#x27;, i));
+        }
+    }
+}</code></pre>
+<ol class="seo-explain"><li>Imports the System namespace.</li><li>Every C# program lives inside a class.</li><li>Main is where the program starts running.</li><li>Reads n.</li><li>Loops over the rows.</li><li>Prints i stars.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Right Triangle Star Pattern in Ruby — 1 solution</h3></summary>
+<h4>String multiply</h4>
+<pre><code class="language-ruby">n = gets.to_i
+(1..n).each do |i|
+  puts &quot;*&quot; * i
+end</code></pre>
+<ol class="seo-explain"><li>Reads n.</li><li>Loops over the rows.</li><li>Prints i stars.</li></ol>
+</details>
+
+  <h2>How to practise this problem</h2>
+  <p>Rocket Typing turns every coding problem into typing practice. Pick your language and method above the editor, read the line-by-line walkthrough, then type the solution. Nothing is compiled or run — when you finish, you get your <b>WPM, raw speed, accuracy and consistency</b> plus the rocket graph, just like the main typing test.</p>
+
+  <h2>Frequently asked questions</h2>
+  <div class="seo-faq-q">How do you print a star triangle in Python?</div><p>Loop i from 1 to n and print &quot;*&quot; * i. Python lets you repeat a string by multiplying it with an integer.</p><div class="seo-faq-q">Why do patterns use nested loops?</div><p>The outer loop picks the row and the inner loop prints that row&#x27;s characters one by one. Languages without string repeat, like C, need this form.</p><div class="seo-faq-q">How do I avoid trailing spaces in a pattern?</div><p>Print only the stars and no separator, then end the line. Spaces between items are the usual cause of trailing whitespace.</p>
+
+  <h2>More coding problems</h2>
+  <ul class="related-list"><li><a href="binary-to-decimal.html">#60 Binary to Decimal</a><span class="badge medium">Medium</span></li><li><a href="inverted-star-triangle.html">#62 Inverted Star Triangle</a><span class="badge easy">Easy</span></li><li><a href="star-pyramid-pattern.html">#63 Star Pyramid Pattern</a><span class="badge easy">Easy</span></li><li><a href="number-triangle-pattern.html">#64 Number Triangle Pattern</a><span class="badge easy">Easy</span></li></ul>
+  <p><a class="seo-btn" href="./#problems">All coding problems →</a></p>
+</main>
+
+<!-- ══ RESULT (same look as the main typing test) ══ -->
+<div class="result-overlay" id="result-overlay" hidden>
+  <div id="result" role="dialog" aria-modal="true" aria-label="Your typing result">
+    <button type="button" class="result-x" id="r-close" aria-label="Close result">✕</button>
+    <div class="result-layout">
+      <div class="result-stats-panel">
+        <div class="main-stat" id="r-wpm"></div>
+        <div class="stat" id="r-raw"></div>
+        <div class="stat" id="r-acc"></div>
+        <div class="stat" id="r-cons"></div>
+      </div>
+      <div class="result-chart-panel">
+        <div class="tip-box"><strong>MISSION TIP:</strong> <span id="tip-text"></span></div>
+        <canvas id="rocket-chart" role="img" aria-label="Graph of your WPM, raw speed and burst speed per second"></canvas>
+        <div class="chart-tooltip" id="chart-tooltip" hidden>
+          <div class="tt-sec" id="ctt-sec"></div>
+          <div class="tt-row"><span class="tt-dot" style="background:#ff2244"></span>errors <b id="ctt-errors" style="color:#ff2244"></b></div>
+          <div class="tt-row"><span class="tt-dot" style="background:#ffd700"></span>wpm <b id="ctt-wpm" style="color:#ffd700"></b></div>
+          <div class="tt-row"><span class="tt-dot" style="background:#00e6cc"></span>raw <b id="ctt-raw" style="color:#00e6cc"></b></div>
+          <div class="tt-row"><span class="tt-dot" style="background:#ff9900"></span>burst <b id="ctt-burst" style="color:#ff9900"></b></div>
+        </div>
+      </div>
+    </div>
+    <div class="result-bottom-row">
+      <div class="result-meta-box"><div class="rmb-label">TEST TYPE</div><div class="rmb-value" id="r-type">code</div><div class="rmb-sub" id="r-sub"></div></div>
+      <div class="result-buttons">
+        <button type="button" class="btn-gold" id="r-retry">RETRY</button>
+        <a class="btn-ghost" id="r-next" href="./" hidden>NEXT PROBLEM →</a>
+        <a class="btn-ghost" href="./#problems">ALL PROBLEMS</a>
+      </div>
+      <div class="result-meta-group">
+        <div class="result-meta-box"><div class="rmb-label">TIME</div><div class="rmb-value" id="r-time">00:00</div></div>
+        <div class="result-meta-box"><div class="rmb-label">ERRORS</div><div class="rmb-value" id="r-errors">0</div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script type="application/json" id="rp-data">{"id": 61, "title": "Right Triangle Star Pattern", "file": "right-triangle-star-pattern.html", "difficulty": "Easy", "topic": "Patterns", "sol": "sol/061.json?v=4"}</script>
+<script defer src="coding-core.js?v=4"></script>
+<script defer src="code-typing.js?v=5"></script>
+</body>
+</html>

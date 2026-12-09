@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Leap Year Check in Python, Java, C++ &amp; More | Rocket Typing</title>
+<meta name="description" content="Read a year and decide whether it is a leap year. Type it in 13 languages and track your WPM, accuracy and consistency.">
+<meta name="keywords" content="leap year check, leap year program in python, leap year program in java, leap year in c++, check leap year javascript, leap year condition, divisible by 4 100 400">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<link rel="canonical" href="https://www.rockettyping.com/coding/leap-year-check">
+<meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Leap Year Check in Python, Java, C++ &amp; More | Rocket Typing">
+<meta property="og:description" content="Read a year and decide whether it is a leap year. Type it in 13 languages and track your WPM, accuracy and consistency.">
+<meta property="og:url" content="https://www.rockettyping.com/coding/leap-year-check">
+<meta property="og:image" content="https://www.rockettyping.com/images/og-banner.webp">
+<meta property="og:site_name" content="Rocket Typing">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Leap Year Check in Python, Java, C++ &amp; More | Rocket Typing">
+<meta name="twitter:description" content="Read a year and decide whether it is a leap year. Type it in 13 languages and track your WPM, accuracy and consistency.">
+<meta name="twitter:image" content="https://www.rockettyping.com/images/og-banner.webp">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Leap Year Check — Typing Practice in 13 Languages",
+  "description": "Read a year and decide whether it is a leap year. Type it in 13 languages and track your WPM, accuracy and consistency.",
+  "educationalLevel": "Beginner",
+  "learningResourceType": "Typing exercise",
+  "teaches": "Leap Year Check in 13 programming languages",
+  "inLanguage": "en",
+  "isAccessibleForFree": false,
+  "isPartOf": {
+    "@type": "Course",
+    "name": "Coding Practice with Typing Speed Test",
+    "url": "https://www.rockettyping.com/coding/"
+  },
+  "provider": {
+    "@type": "Organization",
+    "name": "Rocket Typing",
+    "sameAs": "https://www.rockettyping.com"
+  },
+  "url": "https://www.rockettyping.com/coding/leap-year-check"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is the rule for a leap year?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A year is a leap year if it is divisible by 4, unless it is divisible by 100, in which case it must also be divisible by 400."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why is 1900 not a leap year but 2000 is?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Both are divisible by 100, but only 2000 is divisible by 400. Century years must pass the 400 test."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I test divisibility in code?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Use the remainder operator: year % 4 == 0 is true when year divides evenly by 4."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.rockettyping.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Coding Practice",
+      "item": "https://www.rockettyping.com/coding/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Leap Year Check",
+      "item": "https://www.rockettyping.com/coding/leap-year-check"
+    }
+  ]
+}
+</script>
+<link rel="icon" type="image/png" sizes="32x32" href="../images/favicon-32.webp">
+<link rel="icon" type="image/png" sizes="16x16" href="../images/favicon-16.webp">
+<link rel="apple-touch-icon" href="../images/logo-192.webp">
+<meta name="theme-color" content="#0a0a23">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link id="font-css" rel="stylesheet" media="print" href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;500;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;500;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap"></noscript>
+<link rel="stylesheet" href="coding.css?v=5">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-136SVFZRDF"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-136SVFZRDF');</script>
+<script type="text/javascript" async="async" data-noptimize="1" data-cfasync="false" src="//scripts.scriptwrapper.com/tags/31b6b722-d3b7-49a8-acd3-2264f19c9dc5.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#seo-content">Skip to the article</a>
+<nav class="nav" aria-label="Main">
+  <a href="/" class="nav-logo"><span class="rocket" aria-hidden="true">🚀</span>Rocket<span>Typing</span></a>
+  <div class="nav-links">
+    <a href="/" class="nav-btn">⌨️ Typing Test</a>
+    <a href="./#dashboard" class="nav-btn">Dashboard</a>
+    <a href="./#problems" class="nav-btn active">Problems</a>
+    <a href="./#profile" class="nav-btn">Profile</a>
+  </div>
+</nav>
+
+<div id="app">
+  <div id="view-workspace" class="view active">
+    <!-- Left: problem description -->
+    <div class="workspace-sidebar">
+      <div class="sidebar-tabs" role="tablist">
+        <button type="button" class="sidebar-tab active" role="tab" aria-selected="true" data-tab="desc">Description</button>
+        <button type="button" class="sidebar-tab" role="tab" aria-selected="false" data-tab="notes">Notes</button>
+        <button type="button" class="sidebar-tab" role="tab" aria-selected="false" data-tab="hint">Hint</button>
+      </div>
+      <div class="sidebar-content" id="sidebar-desc">
+<div class="prob-meta"><h1>#34 Leap Year Check</h1><span class="badge easy">Easy</span><span class="meta-pill">🏷 Conditions</span><span class="meta-pill prem-pill">🔒 Premium</span><button type="button" class="bm-btn" id="bm-btn">🔖 Bookmark</button></div><div class="prob-section"><h2>Problem Statement</h2><div class="prob-text">You are given a year. Print <code>Leap Year</code> if it is a leap year, otherwise print <code>Not a Leap Year</code>.<br><br>A year is a leap year when:<br><br>- It is <b>divisible by 4</b>, and<br>- If it is a century (divisible by 100), it must also be <b>divisible by 400</b>.</div></div><div class="prob-section"><h2>Input Format</h2><div class="prob-text">A single integer <code>year</code>.</div></div><div class="prob-section"><h2>Output Format</h2><div class="prob-text">Print <code>Leap Year</code> or <code>Not a Leap Year</code>.</div></div><div class="prob-section"><h2>Constraints</h2><div class="prob-text">• 1 ≤ year ≤ 9999</div></div><div class="prob-section"><h2>Sample Input</h2><div class="io-box">2024</div></div><div class="prob-section"><h2>Sample Output</h2><div class="io-box">Leap Year</div></div><div class="prob-section"><h2>Explanation</h2><div class="prob-text">2024 is divisible by 4 and not by 100, so it is a leap year.</div></div>
+      </div>
+      <div class="sidebar-content" id="sidebar-notes" hidden>
+        <textarea id="notes-area" class="notes-area" maxlength="5000" aria-label="Your notes" placeholder="Write your personal notes for this problem…"></textarea>
+      </div>
+      <div class="sidebar-content" id="sidebar-hint" hidden>
+        <div class="hint-box">Check <code>year % 4 == 0</code>, then handle the century exception with <code>year % 100</code> and <code>year % 400</code>.</div>
+      </div>
+      <div class="prob-nav">
+        <a id="nav-prev" href="./" hidden>← Prev</a>
+        <span id="nav-pos"></span>
+        <a id="nav-next" href="./" hidden>Next →</a>
+      </div>
+    </div>
+
+    <!-- Right: typing practice -->
+    <div class="workspace-main">
+      <div class="editor-toolbar" id="toolbar" hidden>
+        <div id="toolbar-controls" hidden>
+          <select class="lang-select" id="lang-select" aria-label="Programming language"></select>
+          <select class="lang-select method-select" id="method-select" aria-label="Solution method" hidden></select>
+          <button type="button" class="editor-btn" id="reset-btn" title="Back to the walkthrough">↺ Reset</button>
+          <span class="meta-line" id="meta-line"></span>
+        </div>
+        <div class="toolbar-spacer"></div>
+        <span class="wpm-live" id="wpm-live" aria-live="off">0 WPM</span>
+        <span class="timer-display" id="timer">00:00</span>
+      </div>
+
+      <div class="stage">
+        <!-- checking subscription -->
+        <div class="gate" id="gate-checking" hidden>
+          <div class="gate-card" role="status"><div class="gate-spin"></div><p>Checking your subscription…</p></div>
+        </div>
+
+        <!-- locked (problems 2+ without Premium) -->
+        <div class="gate" id="gate-locked" >
+          <div class="gate-card">
+            <div class="lock" aria-hidden="true">🔒</div>
+            <h2>Problem #34 is a Premium problem</h2>
+            <p>Problem #1 is free to try. Subscribe to unlock all 100 coding problems — every language, every solution, with line-by-line walkthroughs.</p>
+            <ul>
+              <li>✅ 100 problems in concept order</li>
+              <li>✅ 13 languages · 1,500+ solutions</li>
+              <li>✅ WPM, accuracy, consistency &amp; graph for every run</li>
+            </ul>
+            <div><button type="button" class="btn-gold" id="upgrade-btn">🚀 Subscribe to unlock</button></div>
+            <p class="small" id="gate-note">Already subscribed? <a class="seo-link" href="/">Log in on the main page</a> and come back.</p>
+          </div>
+        </div>
+
+        <!-- practice -->
+        <div id="practice" hidden>
+          <div class="pv-wrap" id="preview-wrap">
+            <div class="pv-body" id="preview-body" aria-label="Walkthrough">Loading…</div>
+            <div class="pv-actions">
+              <button type="button" class="btn-gold" id="start-btn">⌨️ Start typing</button>
+              <span class="pv-hint">Read the walkthrough, then start. Press <kbd>Enter</kbd> to begin.</span>
+            </div>
+          </div>
+          <div class="tp-wrap" id="typing-wrap" hidden>
+            <div class="tp-box" id="tp-box">
+              <div class="tp-bar-wrap"><div class="tp-bar" id="tp-bar"></div></div>
+              <div class="tp-text" id="tp-text" aria-label="Code to type"></div>
+              <textarea id="tp-input" class="tp-input" aria-label="Type the code shown" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" inputmode="text" enterkeyhint="enter"></textarea>
+              <div class="tp-focus-hint">Tap or click here and start typing</div>
+            </div>
+            <div class="tp-bottom">
+              <span class="tp-help">Indentation and blank lines are filled in for you. Wrong key? The cursor waits for the right one. <kbd>Esc</kbd> restarts.</span>
+              <button type="button" class="editor-btn" id="tp-restart">↻ Restart</button>
+              <button type="button" class="editor-btn" id="tp-new">☰ Walkthrough</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div><!-- #app -->
+
+<main class="seo-content" id="seo-content">
+  <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="./">Coding Practice</a> / Leap Year Check</nav>
+
+  <h2>About this problem: Leap Year Check</h2>
+  <p>Read a year and decide whether it is a leap year. A year is a leap year if it is divisible by 4, except for century years, which must be divisible by 400 instead. That makes 2000 a leap year but 1900 not.</p><p>This problem teaches you to combine conditions with <code>and</code> / <code>or</code> (<code>&amp;&amp;</code> / <code>||</code>) and to use the modulo operator <code>%</code> to test divisibility. Leap year logic is a classic example of rules with exceptions.</p>
+  <div class="seo-facts">
+    <span class="badge easy">Easy</span>
+    <span class="meta-pill">🏷 Conditions</span>
+    <span class="meta-pill">13 languages</span>
+    <span class="meta-pill">15 reference solutions</span>
+  </div>
+  <div class="lang-chips"><span class="meta-pill">Python</span><span class="meta-pill">JavaScript</span><span class="meta-pill">Java</span><span class="meta-pill">C++</span><span class="meta-pill">C</span><span class="meta-pill">TypeScript</span><span class="meta-pill">Go</span><span class="meta-pill">Rust</span><span class="meta-pill">Kotlin</span><span class="meta-pill">Swift</span><span class="meta-pill">PHP</span><span class="meta-pill">C#</span><span class="meta-pill">Ruby</span></div>
+
+  <h2>Leap Year Check — solutions in 13 languages</h2>
+<details class="seo-lang" open>
+<summary><h3>Leap Year Check in Python — 3 solutions</h3></summary>
+<h4>Combined condition</h4>
+<pre><code class="language-python">year = int(input())
+if year % 4 == 0 and (year % 100 != 0 or year % 400 == 0):
+    print(&quot;Leap Year&quot;)
+else:
+    print(&quot;Not a Leap Year&quot;)</code></pre>
+<ol class="seo-explain"><li>Reads the year as an integer.</li><li>A leap year is divisible by 4, and if it is a century it must also be divisible by 400.</li><li>Prints the leap year message.</li><li>Every other year is not a leap year.</li><li>Prints the other message.</li></ol>
+<p class="seo-more">+ 2 more Python solutions to type with a Premium account.</p>
+</details>
+<details class="seo-lang">
+<summary><h3>Leap Year Check in JavaScript — 1 solution</h3></summary>
+<h4>Combined condition</h4>
+<pre><code class="language-javascript">const year = parseInt(require(&quot;fs&quot;).readFileSync(0, &quot;utf8&quot;).trim());
+if (year % 4 === 0 &amp;&amp; (year % 100 !== 0 || year % 400 === 0)) {
+    console.log(&quot;Leap Year&quot;);
+} else {
+    console.log(&quot;Not a Leap Year&quot;);
+}</code></pre>
+<ol class="seo-explain"><li>Reads the input and converts it to an integer.</li><li>Divisible by 4, and centuries only if divisible by 400.</li><li>Prints the leap year message.</li><li>Otherwise it is a normal year.</li><li>Prints the other message.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Leap Year Check in Java — 1 solution</h3></summary>
+<h4>Combined condition</h4>
+<pre><code class="language-java">import java.util.Scanner;
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int year = sc.nextInt();
+        if (year % 4 == 0 &amp;&amp; (year % 100 != 0 || year % 400 == 0)) {
+            System.out.println(&quot;Leap Year&quot;);
+        } else {
+            System.out.println(&quot;Not a Leap Year&quot;);
+        }
+    }
+}</code></pre>
+<ol class="seo-explain"><li>Imports Scanner from Java&#x27;s standard library.</li><li>Every Java program lives inside a class.</li><li>main is where the program starts running.</li><li>Creates a Scanner that reads standard input.</li><li>Reads the year.</li><li>Divisible by 4, and centuries only if divisible by 400.</li><li>Prints the leap year message.</li><li>Otherwise it is a normal year.</li><li>Prints the other message.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Leap Year Check in C++ — 1 solution</h3></summary>
+<h4>Combined condition</h4>
+<pre><code class="language-cpp">#include &lt;iostream&gt;
+using namespace std;
+int main() {
+    int year;
+    cin &gt;&gt; year;
+    if (year % 4 == 0 &amp;&amp; (year % 100 != 0 || year % 400 == 0)) {
+        cout &lt;&lt; &quot;Leap Year&quot; &lt;&lt; endl;
+    } else {
+        cout &lt;&lt; &quot;Not a Leap Year&quot; &lt;&lt; endl;
+    }
+    return 0;
+}</code></pre>
+<ol class="seo-explain"><li>Includes a standard C++ header.</li><li>Lets us write cin/cout without the std:: prefix.</li><li>main is where the program starts running.</li><li>Declares an integer for the year.</li><li>Reads the year.</li><li>Divisible by 4, and centuries only if divisible by 400.</li><li>Prints the leap year message.</li><li>Otherwise it is a normal year.</li><li>Prints the other message.</li><li>Tells the operating system the program finished successfully.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Leap Year Check in C — 1 solution</h3></summary>
+<h4>Combined condition</h4>
+<pre><code class="language-c">#include &lt;stdio.h&gt;
+int main() {
+    int year;
+    scanf(&quot;%d&quot;, &amp;year);
+    if (year % 4 == 0 &amp;&amp; (year % 100 != 0 || year % 400 == 0)) {
+        printf(&quot;Leap Year\n&quot;);
+    } else {
+        printf(&quot;Not a Leap Year\n&quot;);
+    }
+    return 0;
+}</code></pre>
+<ol class="seo-explain"><li>Includes a standard C header.</li><li>main is where the program starts running.</li><li>Declares an integer for the year.</li><li>Reads the year.</li><li>Divisible by 4, and centuries only if divisible by 400.</li><li>Prints the leap year message.</li><li>Otherwise it is a normal year.</li><li>Prints the other message.</li><li>Tells the operating system the program finished successfully.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Leap Year Check in TypeScript — 1 solution</h3></summary>
+<h4>Combined condition</h4>
+<pre><code class="language-typescript">const year: number = parseInt(require(&quot;fs&quot;).readFileSync(0, &quot;utf8&quot;).trim());
+if (year % 4 === 0 &amp;&amp; (year % 100 !== 0 || year % 400 === 0)) {
+    console.log(&quot;Leap Year&quot;);
+} else {
+    console.log(&quot;Not a Leap Year&quot;);
+}</code></pre>
+<ol class="seo-explain"><li>Reads the input and converts it to a number.</li><li>Divisible by 4, and centuries only if divisible by 400.</li><li>Prints the leap year message.</li><li>Otherwise it is a normal year.</li><li>Prints the other message.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Leap Year Check in Go — 1 solution</h3></summary>
+<h4>Combined condition</h4>
+<pre><code class="language-go">package main
+import &quot;fmt&quot;
+func main() {
+    var year int
+    fmt.Scan(&amp;year)
+    if year%4 == 0 &amp;&amp; (year%100 != 0 || year%400 == 0) {
+        fmt.Println(&quot;Leap Year&quot;)
+    } else {
+        fmt.Println(&quot;Not a Leap Year&quot;)
+    }
+}</code></pre>
+<ol class="seo-explain"><li>Every Go program starts in package main.</li><li>Imports the formatting package.</li><li>main is where the program starts running.</li><li>Declares an integer for the year.</li><li>Reads the year.</li><li>Divisible by 4, and centuries only if divisible by 400.</li><li>Prints the leap year message.</li><li>Otherwise it is a normal year.</li><li>Prints the other message.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Leap Year Check in Rust — 1 solution</h3></summary>
+<h4>Combined condition</h4>
+<pre><code class="language-rust">use std::io::{self, Read};
+fn main() {
+    let mut text = String::new();
+    io::stdin().read_to_string(&amp;mut text).unwrap();
+    let year: i32 = text.trim().parse().unwrap();
+    if year % 4 == 0 &amp;&amp; (year % 100 != 0 || year % 400 == 0) {
+        println!(&quot;Leap Year&quot;);
+    } else {
+        println!(&quot;Not a Leap Year&quot;);
+    }
+}</code></pre>
+<ol class="seo-explain"><li>Brings the input tools into scope.</li><li>main is where the program starts running.</li><li>Creates an empty String to hold the input.</li><li>Reads everything from standard input.</li><li>Parses the year as an integer.</li><li>Divisible by 4, and centuries only if divisible by 400.</li><li>Prints the leap year message.</li><li>Otherwise it is a normal year.</li><li>Prints the other message.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Leap Year Check in Kotlin — 1 solution</h3></summary>
+<h4>Combined condition</h4>
+<pre><code class="language-kotlin">fun main() {
+    val year = readLine()!!.trim().toInt()
+    if (year % 4 == 0 &amp;&amp; (year % 100 != 0 || year % 400 == 0)) {
+        println(&quot;Leap Year&quot;)
+    } else {
+        println(&quot;Not a Leap Year&quot;)
+    }
+}</code></pre>
+<ol class="seo-explain"><li>main is where the program starts running.</li><li>Reads the year as an integer.</li><li>Divisible by 4, and centuries only if divisible by 400.</li><li>Prints the leap year message.</li><li>Otherwise it is a normal year.</li><li>Prints the other message.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Leap Year Check in Swift — 1 solution</h3></summary>
+<h4>Combined condition</h4>
+<pre><code class="language-swift">let year = Int(readLine()!)!
+if year % 4 == 0 &amp;&amp; (year % 100 != 0 || year % 400 == 0) {
+    print(&quot;Leap Year&quot;)
+} else {
+    print(&quot;Not a Leap Year&quot;)
+}</code></pre>
+<ol class="seo-explain"><li>Reads the year as an integer.</li><li>Divisible by 4, and centuries only if divisible by 400.</li><li>Prints the leap year message.</li><li>Otherwise it is a normal year.</li><li>Prints the other message.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Leap Year Check in PHP — 1 solution</h3></summary>
+<h4>Combined condition</h4>
+<pre><code class="language-php">&lt;?php
+$year = (int) trim(fgets(STDIN));
+if ($year % 4 == 0 &amp;&amp; ($year % 100 != 0 || $year % 400 == 0)) {
+    echo &quot;Leap Year\n&quot;;
+} else {
+    echo &quot;Not a Leap Year\n&quot;;
+}</code></pre>
+<ol class="seo-explain"><li>Opens PHP mode.</li><li>Reads the year as an integer.</li><li>Divisible by 4, and centuries only if divisible by 400.</li><li>Prints the leap year message.</li><li>Otherwise it is a normal year.</li><li>Prints the other message.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Leap Year Check in C# — 1 solution</h3></summary>
+<h4>Combined condition</h4>
+<pre><code class="language-csharp">using System;
+class Program {
+    static void Main() {
+        int year = int.Parse(Console.ReadLine());
+        if (year % 4 == 0 &amp;&amp; (year % 100 != 0 || year % 400 == 0)) {
+            Console.WriteLine(&quot;Leap Year&quot;);
+        } else {
+            Console.WriteLine(&quot;Not a Leap Year&quot;);
+        }
+    }
+}</code></pre>
+<ol class="seo-explain"><li>Imports the System namespace.</li><li>Every C# program lives inside a class.</li><li>Main is where the program starts running.</li><li>Reads the year as an integer.</li><li>Divisible by 4, and centuries only if divisible by 400.</li><li>Prints the leap year message.</li><li>Otherwise it is a normal year.</li><li>Prints the other message.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Leap Year Check in Ruby — 1 solution</h3></summary>
+<h4>Combined condition</h4>
+<pre><code class="language-ruby">year = gets.to_i
+if year % 4 == 0 &amp;&amp; (year % 100 != 0 || year % 400 == 0)
+  puts &quot;Leap Year&quot;
+else
+  puts &quot;Not a Leap Year&quot;
+end</code></pre>
+<ol class="seo-explain"><li>Reads the year as an integer.</li><li>Divisible by 4, and centuries only if divisible by 400.</li><li>Prints the leap year message.</li><li>Otherwise it is a normal year.</li><li>Prints the other message.</li></ol>
+</details>
+
+  <h2>How to practise this problem</h2>
+  <p>Rocket Typing turns every coding problem into typing practice. Pick your language and method above the editor, read the line-by-line walkthrough, then type the solution. Nothing is compiled or run — when you finish, you get your <b>WPM, raw speed, accuracy and consistency</b> plus the rocket graph, just like the main typing test.</p>
+
+  <h2>Frequently asked questions</h2>
+  <div class="seo-faq-q">What is the rule for a leap year?</div><p>A year is a leap year if it is divisible by 4, unless it is divisible by 100, in which case it must also be divisible by 400.</p><div class="seo-faq-q">Why is 1900 not a leap year but 2000 is?</div><p>Both are divisible by 100, but only 2000 is divisible by 400. Century years must pass the 400 test.</p><div class="seo-faq-q">How do I test divisibility in code?</div><p>Use the remainder operator: year % 4 == 0 is true when year divides evenly by 4.</p>
+
+  <h2>More coding problems</h2>
+  <ul class="related-list"><li><a href="largest-of-three-numbers.html">#33 Largest of Three Numbers</a><span class="badge easy">Easy</span></li><li><a href="grade-from-marks.html">#35 Grade from Marks</a><span class="badge easy">Easy</span></li><li><a href="compare-two-numbers.html">#9 Compare Two Numbers</a><span class="badge easy">Easy</span></li><li><a href="job-application-eligibility-check.html">#10 Job Application Eligibility Check</a><span class="badge easy">Easy</span></li><li><a href="even-or-odd.html">#31 Even or Odd</a><span class="badge easy">Easy</span></li><li><a href="positive-negative-or-zero.html">#32 Positive, Negative or Zero</a><span class="badge easy">Easy</span></li></ul>
+  <p><a class="seo-btn" href="./#problems">All coding problems →</a></p>
+</main>
+
+<!-- ══ RESULT (same look as the main typing test) ══ -->
+<div class="result-overlay" id="result-overlay" hidden>
+  <div id="result" role="dialog" aria-modal="true" aria-label="Your typing result">
+    <button type="button" class="result-x" id="r-close" aria-label="Close result">✕</button>
+    <div class="result-layout">
+      <div class="result-stats-panel">
+        <div class="main-stat" id="r-wpm"></div>
+        <div class="stat" id="r-raw"></div>
+        <div class="stat" id="r-acc"></div>
+        <div class="stat" id="r-cons"></div>
+      </div>
+      <div class="result-chart-panel">
+        <div class="tip-box"><strong>MISSION TIP:</strong> <span id="tip-text"></span></div>
+        <canvas id="rocket-chart" role="img" aria-label="Graph of your WPM, raw speed and burst speed per second"></canvas>
+        <div class="chart-tooltip" id="chart-tooltip" hidden>
+          <div class="tt-sec" id="ctt-sec"></div>
+          <div class="tt-row"><span class="tt-dot" style="background:#ff2244"></span>errors <b id="ctt-errors" style="color:#ff2244"></b></div>
+          <div class="tt-row"><span class="tt-dot" style="background:#ffd700"></span>wpm <b id="ctt-wpm" style="color:#ffd700"></b></div>
+          <div class="tt-row"><span class="tt-dot" style="background:#00e6cc"></span>raw <b id="ctt-raw" style="color:#00e6cc"></b></div>
+          <div class="tt-row"><span class="tt-dot" style="background:#ff9900"></span>burst <b id="ctt-burst" style="color:#ff9900"></b></div>
+        </div>
+      </div>
+    </div>
+    <div class="result-bottom-row">
+      <div class="result-meta-box"><div class="rmb-label">TEST TYPE</div><div class="rmb-value" id="r-type">code</div><div class="rmb-sub" id="r-sub"></div></div>
+      <div class="result-buttons">
+        <button type="button" class="btn-gold" id="r-retry">RETRY</button>
+        <a class="btn-ghost" id="r-next" href="./" hidden>NEXT PROBLEM →</a>
+        <a class="btn-ghost" href="./#problems">ALL PROBLEMS</a>
+      </div>
+      <div class="result-meta-group">
+        <div class="result-meta-box"><div class="rmb-label">TIME</div><div class="rmb-value" id="r-time">00:00</div></div>
+        <div class="result-meta-box"><div class="rmb-label">ERRORS</div><div class="rmb-value" id="r-errors">0</div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script type="application/json" id="rp-data">{"id": 34, "title": "Leap Year Check", "file": "leap-year-check.html", "difficulty": "Easy", "topic": "Conditions", "sol": "sol/034.json?v=4"}</script>
+<script defer src="coding-core.js?v=4"></script>
+<script defer src="code-typing.js?v=5"></script>
+</body>
+</html>

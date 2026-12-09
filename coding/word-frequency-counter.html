@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Word Frequency Counter in Python, Java, C++ &amp; More | Rocket Typing</title>
+<meta name="description" content="Word Frequency Counter: type the solution in 13 languages — Python, Java, C++, JavaScript, Go and more — and track your WPM, accuracy and consistency.">
+<meta name="keywords" content="word frequency counter, count word frequency in python, word count dictionary java, word frequency c++ map, hashmap word count, count occurrences of each word, dictionary practice problems">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<link rel="canonical" href="https://www.rockettyping.com/coding/word-frequency-counter">
+<meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Word Frequency Counter in Python, Java, C++ &amp; More | Rocket Typing">
+<meta property="og:description" content="Word Frequency Counter: type the solution in 13 languages — Python, Java, C++, JavaScript, Go and more — and track your WPM, accuracy and consistency.">
+<meta property="og:url" content="https://www.rockettyping.com/coding/word-frequency-counter">
+<meta property="og:image" content="https://www.rockettyping.com/images/og-banner.webp">
+<meta property="og:site_name" content="Rocket Typing">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Word Frequency Counter in Python, Java, C++ &amp; More | Rocket Typing">
+<meta name="twitter:description" content="Word Frequency Counter: type the solution in 13 languages — Python, Java, C++, JavaScript, Go and more — and track your WPM, accuracy and consistency.">
+<meta name="twitter:image" content="https://www.rockettyping.com/images/og-banner.webp">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Word Frequency Counter — Typing Practice in 13 Languages",
+  "description": "Word Frequency Counter: type the solution in 13 languages — Python, Java, C++, JavaScript, Go and more — and track your WPM, accuracy and consistency.",
+  "educationalLevel": "Intermediate",
+  "learningResourceType": "Typing exercise",
+  "teaches": "Word Frequency Counter in 13 programming languages",
+  "inLanguage": "en",
+  "isAccessibleForFree": false,
+  "isPartOf": {
+    "@type": "Course",
+    "name": "Coding Practice with Typing Speed Test",
+    "url": "https://www.rockettyping.com/coding/"
+  },
+  "provider": {
+    "@type": "Organization",
+    "name": "Rocket Typing",
+    "sameAs": "https://www.rockettyping.com"
+  },
+  "url": "https://www.rockettyping.com/coding/word-frequency-counter"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How do you count word frequency in Python?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Split the line into words and keep a dictionary: freq[w] = freq.get(w, 0) + 1 for each word. collections.Counter does the same counting in one call."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I print the words in alphabetical order?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sort the dictionary keys before printing, for example sorted(freq) in Python, or use a sorted map like TreeMap in Java or map in C++."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why use a dictionary instead of a list?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A dictionary finds the entry for a word in about constant time, so you do not have to scan a list for every word you read."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.rockettyping.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Coding Practice",
+      "item": "https://www.rockettyping.com/coding/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Word Frequency Counter",
+      "item": "https://www.rockettyping.com/coding/word-frequency-counter"
+    }
+  ]
+}
+</script>
+<link rel="icon" type="image/png" sizes="32x32" href="../images/favicon-32.webp">
+<link rel="icon" type="image/png" sizes="16x16" href="../images/favicon-16.webp">
+<link rel="apple-touch-icon" href="../images/logo-192.webp">
+<meta name="theme-color" content="#0a0a23">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link id="font-css" rel="stylesheet" media="print" href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;500;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;500;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap"></noscript>
+<link rel="stylesheet" href="coding.css?v=5">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-136SVFZRDF"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-136SVFZRDF');</script>
+<script type="text/javascript" async="async" data-noptimize="1" data-cfasync="false" src="//scripts.scriptwrapper.com/tags/31b6b722-d3b7-49a8-acd3-2264f19c9dc5.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#seo-content">Skip to the article</a>
+<nav class="nav" aria-label="Main">
+  <a href="/" class="nav-logo"><span class="rocket" aria-hidden="true">🚀</span>Rocket<span>Typing</span></a>
+  <div class="nav-links">
+    <a href="/" class="nav-btn">⌨️ Typing Test</a>
+    <a href="./#dashboard" class="nav-btn">Dashboard</a>
+    <a href="./#problems" class="nav-btn active">Problems</a>
+    <a href="./#profile" class="nav-btn">Profile</a>
+  </div>
+</nav>
+
+<div id="app">
+  <div id="view-workspace" class="view active">
+    <!-- Left: problem description -->
+    <div class="workspace-sidebar">
+      <div class="sidebar-tabs" role="tablist">
+        <button type="button" class="sidebar-tab active" role="tab" aria-selected="true" data-tab="desc">Description</button>
+        <button type="button" class="sidebar-tab" role="tab" aria-selected="false" data-tab="notes">Notes</button>
+        <button type="button" class="sidebar-tab" role="tab" aria-selected="false" data-tab="hint">Hint</button>
+      </div>
+      <div class="sidebar-content" id="sidebar-desc">
+<div class="prob-meta"><h1>#97 Word Frequency Counter</h1><span class="badge medium">Medium</span><span class="meta-pill">🏷 Dictionary</span><span class="meta-pill prem-pill">🔒 Premium</span><button type="button" class="bm-btn" id="bm-btn">🔖 Bookmark</button></div><div class="prob-section"><h2>Problem Statement</h2><div class="prob-text">You are given one line of lowercase words separated by single spaces. Count how many times each <b>distinct word</b> appears using a dictionary (map). Print each distinct word in <b>alphabetical order</b>, one per line, in the format <code>word: count</code>.</div></div><div class="prob-section"><h2>Input Format</h2><div class="prob-text">A single line of lowercase words separated by single spaces.</div></div><div class="prob-section"><h2>Output Format</h2><div class="prob-text">One line per distinct word, in alphabetical order, formatted as <code>word: count</code>.</div></div><div class="prob-section"><h2>Constraints</h2><div class="prob-text">• 1 ≤ number of words ≤ 50<br>• Each word has 1 to 15 lowercase letters</div></div><div class="prob-section"><h2>Sample Input</h2><div class="io-box">apple banana apple cherry banana banana</div></div><div class="prob-section"><h2>Sample Output</h2><div class="io-box">apple: 2
+banana: 3
+cherry: 1</div></div><div class="prob-section"><h2>Explanation</h2><div class="prob-text"><code>apple</code> appears twice, <code>banana</code> three times and <code>cherry</code> once. After sorting the words alphabetically the counts are printed in that order.</div></div>
+      </div>
+      <div class="sidebar-content" id="sidebar-notes" hidden>
+        <textarea id="notes-area" class="notes-area" maxlength="5000" aria-label="Your notes" placeholder="Write your personal notes for this problem…"></textarea>
+      </div>
+      <div class="sidebar-content" id="sidebar-hint" hidden>
+        <div class="hint-box">Use a dictionary: for each word add 1 to its count, then loop over the sorted keys to print.</div>
+      </div>
+      <div class="prob-nav">
+        <a id="nav-prev" href="./" hidden>← Prev</a>
+        <span id="nav-pos"></span>
+        <a id="nav-next" href="./" hidden>Next →</a>
+      </div>
+    </div>
+
+    <!-- Right: typing practice -->
+    <div class="workspace-main">
+      <div class="editor-toolbar" id="toolbar" hidden>
+        <div id="toolbar-controls" hidden>
+          <select class="lang-select" id="lang-select" aria-label="Programming language"></select>
+          <select class="lang-select method-select" id="method-select" aria-label="Solution method" hidden></select>
+          <button type="button" class="editor-btn" id="reset-btn" title="Back to the walkthrough">↺ Reset</button>
+          <span class="meta-line" id="meta-line"></span>
+        </div>
+        <div class="toolbar-spacer"></div>
+        <span class="wpm-live" id="wpm-live" aria-live="off">0 WPM</span>
+        <span class="timer-display" id="timer">00:00</span>
+      </div>
+
+      <div class="stage">
+        <!-- checking subscription -->
+        <div class="gate" id="gate-checking" hidden>
+          <div class="gate-card" role="status"><div class="gate-spin"></div><p>Checking your subscription…</p></div>
+        </div>
+
+        <!-- locked (problems 2+ without Premium) -->
+        <div class="gate" id="gate-locked" >
+          <div class="gate-card">
+            <div class="lock" aria-hidden="true">🔒</div>
+            <h2>Problem #97 is a Premium problem</h2>
+            <p>Problem #1 is free to try. Subscribe to unlock all 100 coding problems — every language, every solution, with line-by-line walkthroughs.</p>
+            <ul>
+              <li>✅ 100 problems in concept order</li>
+              <li>✅ 13 languages · 1,500+ solutions</li>
+              <li>✅ WPM, accuracy, consistency &amp; graph for every run</li>
+            </ul>
+            <div><button type="button" class="btn-gold" id="upgrade-btn">🚀 Subscribe to unlock</button></div>
+            <p class="small" id="gate-note">Already subscribed? <a class="seo-link" href="/">Log in on the main page</a> and come back.</p>
+          </div>
+        </div>
+
+        <!-- practice -->
+        <div id="practice" hidden>
+          <div class="pv-wrap" id="preview-wrap">
+            <div class="pv-body" id="preview-body" aria-label="Walkthrough">Loading…</div>
+            <div class="pv-actions">
+              <button type="button" class="btn-gold" id="start-btn">⌨️ Start typing</button>
+              <span class="pv-hint">Read the walkthrough, then start. Press <kbd>Enter</kbd> to begin.</span>
+            </div>
+          </div>
+          <div class="tp-wrap" id="typing-wrap" hidden>
+            <div class="tp-box" id="tp-box">
+              <div class="tp-bar-wrap"><div class="tp-bar" id="tp-bar"></div></div>
+              <div class="tp-text" id="tp-text" aria-label="Code to type"></div>
+              <textarea id="tp-input" class="tp-input" aria-label="Type the code shown" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" inputmode="text" enterkeyhint="enter"></textarea>
+              <div class="tp-focus-hint">Tap or click here and start typing</div>
+            </div>
+            <div class="tp-bottom">
+              <span class="tp-help">Indentation and blank lines are filled in for you. Wrong key? The cursor waits for the right one. <kbd>Esc</kbd> restarts.</span>
+              <button type="button" class="editor-btn" id="tp-restart">↻ Restart</button>
+              <button type="button" class="editor-btn" id="tp-new">☰ Walkthrough</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div><!-- #app -->
+
+<main class="seo-content" id="seo-content">
+  <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="./">Coding Practice</a> / Word Frequency Counter</nav>
+
+  <h2>About this problem: Word Frequency Counter</h2>
+  <p>A word frequency counter counts how many times each distinct word appears in a line of text. The natural tool is a dictionary (hash map) that maps every word to its running count.</p><p>For each word you either create an entry with count 1 or add 1 to the existing one. Printing the keys in alphabetical order then needs a sort, or a map type that keeps its keys sorted such as <code>TreeMap</code> in Java or <code>std::map</code> in C++.</p>
+  <div class="seo-facts">
+    <span class="badge medium">Medium</span>
+    <span class="meta-pill">🏷 Dictionary</span>
+    <span class="meta-pill">13 languages</span>
+    <span class="meta-pill">15 reference solutions</span>
+  </div>
+  <div class="lang-chips"><span class="meta-pill">Python</span><span class="meta-pill">JavaScript</span><span class="meta-pill">Java</span><span class="meta-pill">C++</span><span class="meta-pill">C</span><span class="meta-pill">TypeScript</span><span class="meta-pill">Go</span><span class="meta-pill">Rust</span><span class="meta-pill">Kotlin</span><span class="meta-pill">Swift</span><span class="meta-pill">PHP</span><span class="meta-pill">C#</span><span class="meta-pill">Ruby</span></div>
+
+  <h2>Word Frequency Counter — solutions in 13 languages</h2>
+<details class="seo-lang" open>
+<summary><h3>Word Frequency Counter in Python — 3 solutions</h3></summary>
+<h4>Dictionary with get</h4>
+<pre><code class="language-python">words = input().split()
+freq = {}
+for w in words:
+    freq[w] = freq.get(w, 0) + 1
+for w in sorted(freq):
+    print(w + &quot;: &quot; + str(freq[w]))</code></pre>
+<ol class="seo-explain"><li>Read the line and split it into words.</li><li>Dictionary that maps each word to its count.</li><li>Visit every word.</li><li>Add one to its count, starting from 0 if new.</li><li>Go through the distinct words in alphabetical order.</li><li>Print the word and its count.</li></ol>
+<p class="seo-more">+ 2 more Python solutions to type with a Premium account.</p>
+</details>
+<details class="seo-lang">
+<summary><h3>Word Frequency Counter in JavaScript — 1 solution</h3></summary>
+<h4>Map object</h4>
+<pre><code class="language-javascript">const words = require(&quot;fs&quot;).readFileSync(0, &quot;utf8&quot;).trim().split(/\s+/);
+const freq = {};
+for (const w of words) {
+    freq[w] = (freq[w] || 0) + 1;
+}
+for (const w of Object.keys(freq).sort()) {
+    console.log(w + &quot;: &quot; + freq[w]);
+}</code></pre>
+<ol class="seo-explain"><li>Read the line and split it into words.</li><li>Object that maps each word to its count.</li><li>Visit every word.</li><li>Add one to its count, starting from 0 if new.</li><li>Go through the distinct words in alphabetical order.</li><li>Print the word and its count.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Word Frequency Counter in Java — 1 solution</h3></summary>
+<h4>TreeMap</h4>
+<pre><code class="language-java">import java.util.Scanner;
+import java.util.TreeMap;
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String[] words = sc.nextLine().trim().split(&quot; &quot;);
+        TreeMap&lt;String, Integer&gt; freq = new TreeMap&lt;&gt;();
+        for (String w : words) {
+            freq.put(w, freq.getOrDefault(w, 0) + 1);
+        }
+        for (String w : freq.keySet()) {
+            System.out.println(w + &quot;: &quot; + freq.get(w));
+        }
+    }
+}</code></pre>
+<ol class="seo-explain"><li>Import the Scanner class for input.</li><li>Import TreeMap, a map that keeps keys sorted.</li><li>Create a scanner on standard input.</li><li>Read the line and split it into words.</li><li>Maps each word to its count, sorted by word.</li><li>Visit every word.</li><li>Add one to its count, starting from 0 if new.</li><li>Keys come out in alphabetical order.</li><li>Print the word and its count.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Word Frequency Counter in C++ — 1 solution</h3></summary>
+<h4>std::map</h4>
+<pre><code class="language-cpp">#include &lt;iostream&gt;
+#include &lt;map&gt;
+#include &lt;string&gt;
+using namespace std;
+int main() {
+    map&lt;string, int&gt; freq;
+    string w;
+    while (cin &gt;&gt; w) {
+        freq[w]++;
+    }
+    for (auto &amp;p : freq) {
+        cout &lt;&lt; p.first &lt;&lt; &quot;: &quot; &lt;&lt; p.second &lt;&lt; endl;
+    }
+    return 0;
+}</code></pre>
+<ol class="seo-explain"><li>Include the input/output library.</li><li>Include map, which keeps keys sorted.</li><li>Include the string type.</li><li>Maps each word to its count, sorted by word.</li><li>One word at a time.</li><li>Read words until the input ends.</li><li>Add one to its count; new words start at 0.</li><li>Entries come out in alphabetical order.</li><li>Print the word and its count.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Word Frequency Counter in C — 1 solution</h3></summary>
+<h4>Sort then count runs</h4>
+<pre><code class="language-c">#include &lt;stdio.h&gt;
+#include &lt;string.h&gt;
+int main() {
+    char w[100][32];
+    int n = 0;
+    while (scanf(&quot;%31s&quot;, w[n]) == 1) {
+        n++;
+    }
+    char tmp[32];
+    for (int i = 0; i &lt; n; i++) {
+        for (int j = i + 1; j &lt; n; j++) {
+            if (strcmp(w[i], w[j]) &gt; 0) {
+                strcpy(tmp, w[i]);
+                strcpy(w[i], w[j]);
+                strcpy(w[j], tmp);
+            }
+        }
+    }
+    int i = 0;
+    while (i &lt; n) {
+        int j = i;
+        while (j &lt; n &amp;&amp; strcmp(w[i], w[j]) == 0) {
+            j++;
+        }
+        printf(&quot;%s: %d\n&quot;, w[i], j - i);
+        i = j;
+    }
+    return 0;
+}</code></pre>
+<ol class="seo-explain"><li>Include the standard I/O library.</li><li>Include strcmp and strcpy.</li><li>Room for up to 100 words.</li><li>How many words were read.</li><li>Read words until the input ends.</li><li>Temporary space for swapping.</li><li>Simple sort: put the words in alphabetical order.</li><li>If the pair is out of order...</li><li>...swap the two words.</li><li>Start at the first word.</li><li>Process one group of equal words at a time.</li><li>Find where the group ends.</li><li>Print the word and the size of its group.</li><li>Move to the next group.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Word Frequency Counter in TypeScript — 1 solution</h3></summary>
+<h4>Map object</h4>
+<pre><code class="language-typescript">const words: string[] = require(&quot;fs&quot;).readFileSync(0, &quot;utf8&quot;).trim().split(/\s+/);
+const freq: { [key: string]: number } = {};
+for (const w of words) {
+    freq[w] = (freq[w] || 0) + 1;
+}
+for (const w of Object.keys(freq).sort()) {
+    console.log(w + &quot;: &quot; + freq[w]);
+}</code></pre>
+<ol class="seo-explain"><li>Read the line and split it into words.</li><li>Object that maps each word to its count.</li><li>Visit every word.</li><li>Add one to its count, starting from 0 if new.</li><li>Go through the distinct words in alphabetical order.</li><li>Print the word and its count.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Word Frequency Counter in Go — 1 solution</h3></summary>
+<h4>map and sort.Strings</h4>
+<pre><code class="language-go">package main
+import (
+    &quot;bufio&quot;
+    &quot;fmt&quot;
+    &quot;os&quot;
+    &quot;sort&quot;
+    &quot;strings&quot;
+)
+func main() {
+    sc := bufio.NewScanner(os.Stdin)
+    sc.Scan()
+    freq := map[string]int{}
+    for _, w := range strings.Fields(sc.Text()) {
+        freq[w]++
+    }
+    keys := []string{}
+    for k := range freq {
+        keys = append(keys, k)
+    }
+    sort.Strings(keys)
+    for _, k := range keys {
+        fmt.Printf(&quot;%s: %d\n&quot;, k, freq[k])
+    }
+}</code></pre>
+<ol class="seo-explain"><li>For reading a line.</li><li>For printing.</li><li>For standard input.</li><li>For sorting the keys.</li><li>For Fields.</li><li>Scanner over standard input.</li><li>Read one line.</li><li>Maps each word to its count.</li><li>Visit every word.</li><li>Add one to its count; new words start at 0.</li><li>Will hold the distinct words.</li><li>Collect the keys of the map.</li><li>Put the words in alphabetical order.</li><li>Go through them in order.</li><li>Print the word and its count.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Word Frequency Counter in Rust — 1 solution</h3></summary>
+<h4>BTreeMap</h4>
+<pre><code class="language-rust">use std::collections::BTreeMap;
+use std::io::{self, Read};
+fn main() {
+    let mut text = String::new();
+    io::stdin().read_to_string(&amp;mut text).unwrap();
+    let mut freq: BTreeMap&lt;&amp;str, i32&gt; = BTreeMap::new();
+    for w in text.split_whitespace() {
+        *freq.entry(w).or_insert(0) += 1;
+    }
+    for (w, c) in &amp;freq {
+        println!(&quot;{}: {}&quot;, w, c);
+    }
+}</code></pre>
+<ol class="seo-explain"><li>Buffer for the input.</li><li>Read all of standard input.</li><li>A map that keeps its keys sorted.</li><li>Visit every word.</li><li>Add one to its count, starting from 0 if new.</li><li>Entries come out in alphabetical order.</li><li>Print the word and its count.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Word Frequency Counter in Kotlin — 1 solution</h3></summary>
+<h4>HashMap with sorted keys</h4>
+<pre><code class="language-kotlin">fun main() {
+    val words = readLine()!!.trim().split(&quot; &quot;)
+    val freq = HashMap&lt;String, Int&gt;()
+    for (w in words) {
+        freq[w] = (freq[w] ?: 0) + 1
+    }
+    for (w in freq.keys.sorted()) {
+        println(w + &quot;: &quot; + freq[w])
+    }
+}</code></pre>
+<ol class="seo-explain"><li>Read the line and split it into words.</li><li>Maps each word to its count.</li><li>Visit every word.</li><li>Add one to its count, starting from 0 if new.</li><li>Go through the distinct words in alphabetical order.</li><li>Print the word and its count.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Word Frequency Counter in Swift — 1 solution</h3></summary>
+<h4>Dictionary with sorted keys</h4>
+<pre><code class="language-swift">let words = readLine()!.split(separator: &quot; &quot;).map { String($0) }
+var freq: [String: Int] = [:]
+for w in words {
+    freq[w, default: 0] += 1
+}
+for w in freq.keys.sorted() {
+    print(&quot;\(w): \(freq[w]!)&quot;)
+}</code></pre>
+<ol class="seo-explain"><li>Read the line and split it into words.</li><li>Maps each word to its count.</li><li>Visit every word.</li><li>Add one to its count, starting from 0 if new.</li><li>Go through the distinct words in alphabetical order.</li><li>Print the word and its count.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Word Frequency Counter in PHP — 1 solution</h3></summary>
+<h4>Array with ksort</h4>
+<pre><code class="language-php">&lt;?php
+$words = explode(&quot; &quot;, trim(fgets(STDIN)));
+$freq = [];
+foreach ($words as $w) {
+    if (!isset($freq[$w])) {
+        $freq[$w] = 0;
+    }
+    $freq[$w]++;
+}
+ksort($freq);
+foreach ($freq as $w =&gt; $c) {
+    echo $w, &quot;: &quot;, $c, &quot;\n&quot;;
+}</code></pre>
+<ol class="seo-explain"><li>Read the line and split it into words.</li><li>Array that maps each word to its count.</li><li>Visit every word.</li><li>First time we see this word.</li><li>Add one to its count.</li><li>Sort the array by key, alphabetically.</li><li>Go through the words in order.</li><li>Print the word and its count.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Word Frequency Counter in C# — 1 solution</h3></summary>
+<h4>SortedDictionary</h4>
+<pre><code class="language-csharp">using System;
+using System.Collections.Generic;
+class Program {
+    static void Main() {
+        string[] words = Console.ReadLine().Trim().Split(&#x27; &#x27;);
+        SortedDictionary&lt;string, int&gt; freq = new SortedDictionary&lt;string, int&gt;();
+        foreach (string w in words) {
+            if (!freq.ContainsKey(w)) {
+                freq[w] = 0;
+            }
+            freq[w]++;
+        }
+        foreach (KeyValuePair&lt;string, int&gt; p in freq) {
+            Console.WriteLine(p.Key + &quot;: &quot; + p.Value);
+        }
+    }
+}</code></pre>
+<ol class="seo-explain"><li>Read the line and split it into words.</li><li>A dictionary that keeps keys sorted.</li><li>Visit every word.</li><li>First time we see this word.</li><li>Add one to its count.</li><li>Entries come out in alphabetical order.</li><li>Print the word and its count.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Word Frequency Counter in Ruby — 1 solution</h3></summary>
+<h4>tally</h4>
+<pre><code class="language-ruby">words = gets.split
+freq = words.tally
+freq.keys.sort.each do |w|
+  puts &quot;#{w}: #{freq[w]}&quot;
+end</code></pre>
+<ol class="seo-explain"><li>Read the line and split it into words.</li><li>Build a hash of word counts.</li><li>Go through the distinct words in alphabetical order.</li><li>Print the word and its count.</li></ol>
+</details>
+
+  <h2>How to practise this problem</h2>
+  <p>Rocket Typing turns every coding problem into typing practice. Pick your language and method above the editor, read the line-by-line walkthrough, then type the solution. Nothing is compiled or run — when you finish, you get your <b>WPM, raw speed, accuracy and consistency</b> plus the rocket graph, just like the main typing test.</p>
+
+  <h2>Frequently asked questions</h2>
+  <div class="seo-faq-q">How do you count word frequency in Python?</div><p>Split the line into words and keep a dictionary: freq[w] = freq.get(w, 0) + 1 for each word. collections.Counter does the same counting in one call.</p><div class="seo-faq-q">How do I print the words in alphabetical order?</div><p>Sort the dictionary keys before printing, for example sorted(freq) in Python, or use a sorted map like TreeMap in Java or map in C++.</p><div class="seo-faq-q">Why use a dictionary instead of a list?</div><p>A dictionary finds the entry for a word in about constant time, so you do not have to scan a list for every word you read.</p>
+
+  <h2>More coding problems</h2>
+  <ul class="related-list"><li><a href="power-using-recursion.html">#96 Power Using Recursion</a><span class="badge medium">Medium</span></li><li><a href="roman-numeral-to-integer.html">#98 Roman Numeral to Integer</a><span class="badge medium">Medium</span></li></ul>
+  <p><a class="seo-btn" href="./#problems">All coding problems →</a></p>
+</main>
+
+<!-- ══ RESULT (same look as the main typing test) ══ -->
+<div class="result-overlay" id="result-overlay" hidden>
+  <div id="result" role="dialog" aria-modal="true" aria-label="Your typing result">
+    <button type="button" class="result-x" id="r-close" aria-label="Close result">✕</button>
+    <div class="result-layout">
+      <div class="result-stats-panel">
+        <div class="main-stat" id="r-wpm"></div>
+        <div class="stat" id="r-raw"></div>
+        <div class="stat" id="r-acc"></div>
+        <div class="stat" id="r-cons"></div>
+      </div>
+      <div class="result-chart-panel">
+        <div class="tip-box"><strong>MISSION TIP:</strong> <span id="tip-text"></span></div>
+        <canvas id="rocket-chart" role="img" aria-label="Graph of your WPM, raw speed and burst speed per second"></canvas>
+        <div class="chart-tooltip" id="chart-tooltip" hidden>
+          <div class="tt-sec" id="ctt-sec"></div>
+          <div class="tt-row"><span class="tt-dot" style="background:#ff2244"></span>errors <b id="ctt-errors" style="color:#ff2244"></b></div>
+          <div class="tt-row"><span class="tt-dot" style="background:#ffd700"></span>wpm <b id="ctt-wpm" style="color:#ffd700"></b></div>
+          <div class="tt-row"><span class="tt-dot" style="background:#00e6cc"></span>raw <b id="ctt-raw" style="color:#00e6cc"></b></div>
+          <div class="tt-row"><span class="tt-dot" style="background:#ff9900"></span>burst <b id="ctt-burst" style="color:#ff9900"></b></div>
+        </div>
+      </div>
+    </div>
+    <div class="result-bottom-row">
+      <div class="result-meta-box"><div class="rmb-label">TEST TYPE</div><div class="rmb-value" id="r-type">code</div><div class="rmb-sub" id="r-sub"></div></div>
+      <div class="result-buttons">
+        <button type="button" class="btn-gold" id="r-retry">RETRY</button>
+        <a class="btn-ghost" id="r-next" href="./" hidden>NEXT PROBLEM →</a>
+        <a class="btn-ghost" href="./#problems">ALL PROBLEMS</a>
+      </div>
+      <div class="result-meta-group">
+        <div class="result-meta-box"><div class="rmb-label">TIME</div><div class="rmb-value" id="r-time">00:00</div></div>
+        <div class="result-meta-box"><div class="rmb-label">ERRORS</div><div class="rmb-value" id="r-errors">0</div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script type="application/json" id="rp-data">{"id": 97, "title": "Word Frequency Counter", "file": "word-frequency-counter.html", "difficulty": "Medium", "topic": "Dictionary", "sol": "sol/097.json?v=4"}</script>
+<script defer src="coding-core.js?v=4"></script>
+<script defer src="code-typing.js?v=5"></script>
+</body>
+</html>

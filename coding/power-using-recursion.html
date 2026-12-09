@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Power Using Recursion in Python, Java, C++ &amp; More | Rocket Typing</title>
+<meta name="description" content="Computing base^exp is a classic first recursion problem. Type it in 13 languages and track your WPM, accuracy and consistency.">
+<meta name="keywords" content="power using recursion, recursive power function python, power function in java recursion, recursion c++ power, base to the power exponent recursion, recursion for beginners, recursive function javascript">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<link rel="canonical" href="https://www.rockettyping.com/coding/power-using-recursion">
+<meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Power Using Recursion in Python, Java, C++ &amp; More | Rocket Typing">
+<meta property="og:description" content="Computing base^exp is a classic first recursion problem. Type it in 13 languages and track your WPM, accuracy and consistency.">
+<meta property="og:url" content="https://www.rockettyping.com/coding/power-using-recursion">
+<meta property="og:image" content="https://www.rockettyping.com/images/og-banner.webp">
+<meta property="og:site_name" content="Rocket Typing">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Power Using Recursion in Python, Java, C++ &amp; More | Rocket Typing">
+<meta name="twitter:description" content="Computing base^exp is a classic first recursion problem. Type it in 13 languages and track your WPM, accuracy and consistency.">
+<meta name="twitter:image" content="https://www.rockettyping.com/images/og-banner.webp">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Power Using Recursion — Typing Practice in 13 Languages",
+  "description": "Computing base^exp is a classic first recursion problem. Type it in 13 languages and track your WPM, accuracy and consistency.",
+  "educationalLevel": "Intermediate",
+  "learningResourceType": "Typing exercise",
+  "teaches": "Power Using Recursion in 13 programming languages",
+  "inLanguage": "en",
+  "isAccessibleForFree": false,
+  "isPartOf": {
+    "@type": "Course",
+    "name": "Coding Practice with Typing Speed Test",
+    "url": "https://www.rockettyping.com/coding/"
+  },
+  "provider": {
+    "@type": "Organization",
+    "name": "Rocket Typing",
+    "sameAs": "https://www.rockettyping.com"
+  },
+  "url": "https://www.rockettyping.com/coding/power-using-recursion"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How do you write a power function using recursion?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Return 1 when the exponent is 0. Otherwise return base multiplied by power(base, exp - 1). Each call reduces the exponent by one until the base case is reached."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What happens if I forget the base case?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The function keeps calling itself forever and the program crashes with a stack overflow or recursion depth error."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can power be computed faster than multiplying exp times?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Compute half = power(base, exp // 2) and square it, multiplying by one extra base when the exponent is odd. That needs only about log2(exp) calls."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.rockettyping.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Coding Practice",
+      "item": "https://www.rockettyping.com/coding/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Power Using Recursion",
+      "item": "https://www.rockettyping.com/coding/power-using-recursion"
+    }
+  ]
+}
+</script>
+<link rel="icon" type="image/png" sizes="32x32" href="../images/favicon-32.webp">
+<link rel="icon" type="image/png" sizes="16x16" href="../images/favicon-16.webp">
+<link rel="apple-touch-icon" href="../images/logo-192.webp">
+<meta name="theme-color" content="#0a0a23">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link id="font-css" rel="stylesheet" media="print" href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;500;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;500;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap"></noscript>
+<link rel="stylesheet" href="coding.css?v=5">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-136SVFZRDF"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-136SVFZRDF');</script>
+<script type="text/javascript" async="async" data-noptimize="1" data-cfasync="false" src="//scripts.scriptwrapper.com/tags/31b6b722-d3b7-49a8-acd3-2264f19c9dc5.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#seo-content">Skip to the article</a>
+<nav class="nav" aria-label="Main">
+  <a href="/" class="nav-logo"><span class="rocket" aria-hidden="true">🚀</span>Rocket<span>Typing</span></a>
+  <div class="nav-links">
+    <a href="/" class="nav-btn">⌨️ Typing Test</a>
+    <a href="./#dashboard" class="nav-btn">Dashboard</a>
+    <a href="./#problems" class="nav-btn active">Problems</a>
+    <a href="./#profile" class="nav-btn">Profile</a>
+  </div>
+</nav>
+
+<div id="app">
+  <div id="view-workspace" class="view active">
+    <!-- Left: problem description -->
+    <div class="workspace-sidebar">
+      <div class="sidebar-tabs" role="tablist">
+        <button type="button" class="sidebar-tab active" role="tab" aria-selected="true" data-tab="desc">Description</button>
+        <button type="button" class="sidebar-tab" role="tab" aria-selected="false" data-tab="notes">Notes</button>
+        <button type="button" class="sidebar-tab" role="tab" aria-selected="false" data-tab="hint">Hint</button>
+      </div>
+      <div class="sidebar-content" id="sidebar-desc">
+<div class="prob-meta"><h1>#96 Power Using Recursion</h1><span class="badge medium">Medium</span><span class="meta-pill">🏷 Recursion</span><span class="meta-pill prem-pill">🔒 Premium</span><button type="button" class="bm-btn" id="bm-btn">🔖 Bookmark</button></div><div class="prob-section"><h2>Problem Statement</h2><div class="prob-text">You are given a base and a non-negative exponent. Compute <code>base</code> raised to the power <code>exp</code> using a <b>recursive function</b> and print the result.</div></div><div class="prob-section"><h2>Input Format</h2><div class="prob-text">• First line: integer <code>base</code><br>• Second line: integer <code>exp</code></div></div><div class="prob-section"><h2>Output Format</h2><div class="prob-text">A single integer: <code>base^exp</code>.</div></div><div class="prob-section"><h2>Constraints</h2><div class="prob-text">• 1 ≤ base ≤ 10<br>• 0 ≤ exp ≤ 15<br>• The answer fits in a 64-bit integer</div></div><div class="prob-section"><h2>Sample Input</h2><div class="io-box">2
+5</div></div><div class="prob-section"><h2>Sample Output</h2><div class="io-box">32</div></div><div class="prob-section"><h2>Explanation</h2><div class="prob-text">2^5 means 2 × 2 × 2 × 2 × 2 = 32. The recursion multiplies 2 by power(2, 4), which multiplies 2 by power(2, 3), and so on until power(2, 0) returns 1.</div></div>
+      </div>
+      <div class="sidebar-content" id="sidebar-notes" hidden>
+        <textarea id="notes-area" class="notes-area" maxlength="5000" aria-label="Your notes" placeholder="Write your personal notes for this problem…"></textarea>
+      </div>
+      <div class="sidebar-content" id="sidebar-hint" hidden>
+        <div class="hint-box">The base case is <code>exp == 0</code>, which returns 1. Otherwise return <code>base * power(base, exp - 1)</code>.</div>
+      </div>
+      <div class="prob-nav">
+        <a id="nav-prev" href="./" hidden>← Prev</a>
+        <span id="nav-pos"></span>
+        <a id="nav-next" href="./" hidden>Next →</a>
+      </div>
+    </div>
+
+    <!-- Right: typing practice -->
+    <div class="workspace-main">
+      <div class="editor-toolbar" id="toolbar" hidden>
+        <div id="toolbar-controls" hidden>
+          <select class="lang-select" id="lang-select" aria-label="Programming language"></select>
+          <select class="lang-select method-select" id="method-select" aria-label="Solution method" hidden></select>
+          <button type="button" class="editor-btn" id="reset-btn" title="Back to the walkthrough">↺ Reset</button>
+          <span class="meta-line" id="meta-line"></span>
+        </div>
+        <div class="toolbar-spacer"></div>
+        <span class="wpm-live" id="wpm-live" aria-live="off">0 WPM</span>
+        <span class="timer-display" id="timer">00:00</span>
+      </div>
+
+      <div class="stage">
+        <!-- checking subscription -->
+        <div class="gate" id="gate-checking" hidden>
+          <div class="gate-card" role="status"><div class="gate-spin"></div><p>Checking your subscription…</p></div>
+        </div>
+
+        <!-- locked (problems 2+ without Premium) -->
+        <div class="gate" id="gate-locked" >
+          <div class="gate-card">
+            <div class="lock" aria-hidden="true">🔒</div>
+            <h2>Problem #96 is a Premium problem</h2>
+            <p>Problem #1 is free to try. Subscribe to unlock all 100 coding problems — every language, every solution, with line-by-line walkthroughs.</p>
+            <ul>
+              <li>✅ 100 problems in concept order</li>
+              <li>✅ 13 languages · 1,500+ solutions</li>
+              <li>✅ WPM, accuracy, consistency &amp; graph for every run</li>
+            </ul>
+            <div><button type="button" class="btn-gold" id="upgrade-btn">🚀 Subscribe to unlock</button></div>
+            <p class="small" id="gate-note">Already subscribed? <a class="seo-link" href="/">Log in on the main page</a> and come back.</p>
+          </div>
+        </div>
+
+        <!-- practice -->
+        <div id="practice" hidden>
+          <div class="pv-wrap" id="preview-wrap">
+            <div class="pv-body" id="preview-body" aria-label="Walkthrough">Loading…</div>
+            <div class="pv-actions">
+              <button type="button" class="btn-gold" id="start-btn">⌨️ Start typing</button>
+              <span class="pv-hint">Read the walkthrough, then start. Press <kbd>Enter</kbd> to begin.</span>
+            </div>
+          </div>
+          <div class="tp-wrap" id="typing-wrap" hidden>
+            <div class="tp-box" id="tp-box">
+              <div class="tp-bar-wrap"><div class="tp-bar" id="tp-bar"></div></div>
+              <div class="tp-text" id="tp-text" aria-label="Code to type"></div>
+              <textarea id="tp-input" class="tp-input" aria-label="Type the code shown" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" inputmode="text" enterkeyhint="enter"></textarea>
+              <div class="tp-focus-hint">Tap or click here and start typing</div>
+            </div>
+            <div class="tp-bottom">
+              <span class="tp-help">Indentation and blank lines are filled in for you. Wrong key? The cursor waits for the right one. <kbd>Esc</kbd> restarts.</span>
+              <button type="button" class="editor-btn" id="tp-restart">↻ Restart</button>
+              <button type="button" class="editor-btn" id="tp-new">☰ Walkthrough</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div><!-- #app -->
+
+<main class="seo-content" id="seo-content">
+  <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="./">Coding Practice</a> / Power Using Recursion</nav>
+
+  <h2>About this problem: Power Using Recursion</h2>
+  <p>Computing <code>base^exp</code> is a classic first recursion problem. A function calls itself with a smaller exponent until it reaches the base case <code>exp == 0</code>, where the answer is simply 1.</p><p>Every recursive function needs a base case that stops the calls and a recursive step that moves towards it. Here the step is <code>base * power(base, exp - 1)</code>, and a faster version halves the exponent each time.</p>
+  <div class="seo-facts">
+    <span class="badge medium">Medium</span>
+    <span class="meta-pill">🏷 Recursion</span>
+    <span class="meta-pill">13 languages</span>
+    <span class="meta-pill">15 reference solutions</span>
+  </div>
+  <div class="lang-chips"><span class="meta-pill">Python</span><span class="meta-pill">JavaScript</span><span class="meta-pill">Java</span><span class="meta-pill">C++</span><span class="meta-pill">C</span><span class="meta-pill">TypeScript</span><span class="meta-pill">Go</span><span class="meta-pill">Rust</span><span class="meta-pill">Kotlin</span><span class="meta-pill">Swift</span><span class="meta-pill">PHP</span><span class="meta-pill">C#</span><span class="meta-pill">Ruby</span></div>
+
+  <h2>Power Using Recursion — solutions in 13 languages</h2>
+<details class="seo-lang" open>
+<summary><h3>Power Using Recursion in Python — 3 solutions</h3></summary>
+<h4>Simple recursion</h4>
+<pre><code class="language-python">def power(base, exp):
+    if exp == 0:
+        return 1
+    return base * power(base, exp - 1)
+b = int(input())
+e = int(input())
+print(power(b, e))</code></pre>
+<ol class="seo-explain"><li>Compute base to the power exp recursively.</li><li>Anything to the power 0 is 1; this stops the recursion.</li><li>Multiply by base once, then solve the smaller problem.</li><li>Read the base.</li><li>Read the exponent.</li><li>Print the result.</li></ol>
+<p class="seo-more">+ 2 more Python solutions to type with a Premium account.</p>
+</details>
+<details class="seo-lang">
+<summary><h3>Power Using Recursion in JavaScript — 1 solution</h3></summary>
+<h4>Simple recursion</h4>
+<pre><code class="language-javascript">function power(base, exp) {
+    if (exp === 0) {
+        return 1;
+    }
+    return base * power(base, exp - 1);
+}
+const lines = require(&quot;fs&quot;).readFileSync(0, &quot;utf8&quot;).split(&quot;\n&quot;);
+const b = parseInt(lines[0]);
+const e = parseInt(lines[1]);
+console.log(power(b, e));</code></pre>
+<ol class="seo-explain"><li>Compute base to the power exp recursively.</li><li>Anything to the power 0 is 1; this stops the recursion.</li><li>Multiply by base once, then solve the smaller problem.</li><li>Read all lines.</li><li>Read the base.</li><li>Read the exponent.</li><li>Print the result.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Power Using Recursion in Java — 1 solution</h3></summary>
+<h4>Simple recursion</h4>
+<pre><code class="language-java">import java.util.Scanner;
+public class Main {
+    static long power(long base, int exp) {
+        if (exp == 0) {
+            return 1;
+        }
+        return base * power(base, exp - 1);
+    }
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        long b = sc.nextLong();
+        int e = sc.nextInt();
+        System.out.println(power(b, e));
+    }
+}</code></pre>
+<ol class="seo-explain"><li>Import the Scanner class for input.</li><li>Compute base to the power exp recursively.</li><li>Anything to the power 0 is 1; this stops the recursion.</li><li>Multiply by base once, then solve the smaller problem.</li><li>Create a scanner on standard input.</li><li>Read the base.</li><li>Read the exponent.</li><li>Print the result.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Power Using Recursion in C++ — 1 solution</h3></summary>
+<h4>Simple recursion</h4>
+<pre><code class="language-cpp">#include &lt;iostream&gt;
+using namespace std;
+long long power(long long base, int exp) {
+    if (exp == 0) {
+        return 1;
+    }
+    return base * power(base, exp - 1);
+}
+int main() {
+    long long b;
+    int e;
+    cin &gt;&gt; b &gt;&gt; e;
+    cout &lt;&lt; power(b, e) &lt;&lt; endl;
+    return 0;
+}</code></pre>
+<ol class="seo-explain"><li>Include the input/output library.</li><li>Compute base to the power exp recursively.</li><li>Anything to the power 0 is 1; this stops the recursion.</li><li>Multiply by base once, then solve the smaller problem.</li><li>The base.</li><li>The exponent.</li><li>Read both values.</li><li>Print the result.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Power Using Recursion in C — 1 solution</h3></summary>
+<h4>Simple recursion</h4>
+<pre><code class="language-c">#include &lt;stdio.h&gt;
+long long power(long long base, int exp) {
+    if (exp == 0) {
+        return 1;
+    }
+    return base * power(base, exp - 1);
+}
+int main() {
+    long long b;
+    int e;
+    scanf(&quot;%lld %d&quot;, &amp;b, &amp;e);
+    printf(&quot;%lld\n&quot;, power(b, e));
+    return 0;
+}</code></pre>
+<ol class="seo-explain"><li>Include the standard I/O library.</li><li>Compute base to the power exp recursively.</li><li>Anything to the power 0 is 1; this stops the recursion.</li><li>Multiply by base once, then solve the smaller problem.</li><li>The base.</li><li>The exponent.</li><li>Read both values.</li><li>Print the result.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Power Using Recursion in TypeScript — 1 solution</h3></summary>
+<h4>Simple recursion</h4>
+<pre><code class="language-typescript">function power(base: number, exp: number): number {
+    if (exp === 0) {
+        return 1;
+    }
+    return base * power(base, exp - 1);
+}
+const lines: string[] = require(&quot;fs&quot;).readFileSync(0, &quot;utf8&quot;).split(&quot;\n&quot;);
+const b: number = parseInt(lines[0]);
+const e: number = parseInt(lines[1]);
+console.log(power(b, e));</code></pre>
+<ol class="seo-explain"><li>Compute base to the power exp recursively.</li><li>Anything to the power 0 is 1; this stops the recursion.</li><li>Multiply by base once, then solve the smaller problem.</li><li>Read all lines.</li><li>Read the base.</li><li>Read the exponent.</li><li>Print the result.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Power Using Recursion in Go — 1 solution</h3></summary>
+<h4>Simple recursion</h4>
+<pre><code class="language-go">package main
+import &quot;fmt&quot;
+func power(base int64, exp int) int64 {
+    if exp == 0 {
+        return 1
+    }
+    return base * power(base, exp-1)
+}
+func main() {
+    var b int64
+    var e int
+    fmt.Scan(&amp;b, &amp;e)
+    fmt.Println(power(b, e))
+}</code></pre>
+<ol class="seo-explain"><li>For reading and printing.</li><li>Compute base to the power exp recursively.</li><li>Anything to the power 0 is 1; this stops the recursion.</li><li>Multiply by base once, then solve the smaller problem.</li><li>The base.</li><li>The exponent.</li><li>Read both values.</li><li>Print the result.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Power Using Recursion in Rust — 1 solution</h3></summary>
+<h4>Simple recursion</h4>
+<pre><code class="language-rust">use std::io::{self, Read};
+fn power(base: i64, exp: u32) -&gt; i64 {
+    if exp == 0 {
+        return 1;
+    }
+    base * power(base, exp - 1)
+}
+fn main() {
+    let mut text = String::new();
+    io::stdin().read_to_string(&amp;mut text).unwrap();
+    let mut it = text.split_whitespace();
+    let b: i64 = it.next().unwrap().parse().unwrap();
+    let e: u32 = it.next().unwrap().parse().unwrap();
+    println!(&quot;{}&quot;, power(b, e));
+}</code></pre>
+<ol class="seo-explain"><li>Compute base to the power exp recursively.</li><li>Anything to the power 0 is 1; this stops the recursion.</li><li>Multiply by base once, then solve the smaller problem.</li><li>Buffer for the input.</li><li>Read all of standard input.</li><li>Iterate over the tokens.</li><li>Read the base.</li><li>Read the exponent.</li><li>Print the result.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Power Using Recursion in Kotlin — 1 solution</h3></summary>
+<h4>Simple recursion</h4>
+<pre><code class="language-kotlin">fun power(base: Long, exp: Int): Long {
+    if (exp == 0) {
+        return 1
+    }
+    return base * power(base, exp - 1)
+}
+fun main() {
+    val b = readLine()!!.trim().toLong()
+    val e = readLine()!!.trim().toInt()
+    println(power(b, e))
+}</code></pre>
+<ol class="seo-explain"><li>Compute base to the power exp recursively.</li><li>Anything to the power 0 is 1; this stops the recursion.</li><li>Multiply by base once, then solve the smaller problem.</li><li>Read the base.</li><li>Read the exponent.</li><li>Print the result.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Power Using Recursion in Swift — 1 solution</h3></summary>
+<h4>Simple recursion</h4>
+<pre><code class="language-swift">func power(_ base: Int, _ exp: Int) -&gt; Int {
+    if exp == 0 {
+        return 1
+    }
+    return base * power(base, exp - 1)
+}
+let b = Int(readLine()!)!
+let e = Int(readLine()!)!
+print(power(b, e))</code></pre>
+<ol class="seo-explain"><li>Compute base to the power exp recursively.</li><li>Anything to the power 0 is 1; this stops the recursion.</li><li>Multiply by base once, then solve the smaller problem.</li><li>Read the base.</li><li>Read the exponent.</li><li>Print the result.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Power Using Recursion in PHP — 1 solution</h3></summary>
+<h4>Simple recursion</h4>
+<pre><code class="language-php">&lt;?php
+function power($base, $exp) {
+    if ($exp == 0) {
+        return 1;
+    }
+    return $base * power($base, $exp - 1);
+}
+$b = intval(fgets(STDIN));
+$e = intval(fgets(STDIN));
+echo power($b, $e), &quot;\n&quot;;</code></pre>
+<ol class="seo-explain"><li>Compute base to the power exp recursively.</li><li>Anything to the power 0 is 1; this stops the recursion.</li><li>Multiply by base once, then solve the smaller problem.</li><li>Read the base.</li><li>Read the exponent.</li><li>Print the result.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Power Using Recursion in C# — 1 solution</h3></summary>
+<h4>Simple recursion</h4>
+<pre><code class="language-csharp">using System;
+class Program {
+    static long Power(long baseNum, int exp) {
+        if (exp == 0) {
+            return 1;
+        }
+        return baseNum * Power(baseNum, exp - 1);
+    }
+    static void Main() {
+        long b = long.Parse(Console.ReadLine().Trim());
+        int e = int.Parse(Console.ReadLine().Trim());
+        Console.WriteLine(Power(b, e));
+    }
+}</code></pre>
+<ol class="seo-explain"><li>Compute base to the power exp recursively.</li><li>Anything to the power 0 is 1; this stops the recursion.</li><li>Multiply by the base once, then solve the smaller problem.</li><li>Read the base.</li><li>Read the exponent.</li><li>Print the result.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Power Using Recursion in Ruby — 1 solution</h3></summary>
+<h4>Simple recursion</h4>
+<pre><code class="language-ruby">def power(base, exp)
+  return 1 if exp == 0
+  base * power(base, exp - 1)
+end
+b = gets.to_i
+e = gets.to_i
+puts power(b, e)</code></pre>
+<ol class="seo-explain"><li>Compute base to the power exp recursively.</li><li>Anything to the power 0 is 1; this stops the recursion.</li><li>Multiply by base once, then solve the smaller problem.</li><li>Read the base.</li><li>Read the exponent.</li><li>Print the result.</li></ol>
+</details>
+
+  <h2>How to practise this problem</h2>
+  <p>Rocket Typing turns every coding problem into typing practice. Pick your language and method above the editor, read the line-by-line walkthrough, then type the solution. Nothing is compiled or run — when you finish, you get your <b>WPM, raw speed, accuracy and consistency</b> plus the rocket graph, just like the main typing test.</p>
+
+  <h2>Frequently asked questions</h2>
+  <div class="seo-faq-q">How do you write a power function using recursion?</div><p>Return 1 when the exponent is 0. Otherwise return base multiplied by power(base, exp - 1). Each call reduces the exponent by one until the base case is reached.</p><div class="seo-faq-q">What happens if I forget the base case?</div><p>The function keeps calling itself forever and the program crashes with a stack overflow or recursion depth error.</p><div class="seo-faq-q">Can power be computed faster than multiplying exp times?</div><p>Yes. Compute half = power(base, exp // 2) and square it, multiplying by one extra base when the exponent is odd. That needs only about log2(exp) calls.</p>
+
+  <h2>More coding problems</h2>
+  <ul class="related-list"><li><a href="binary-search.html">#95 Binary Search</a><span class="badge medium">Medium</span></li><li><a href="word-frequency-counter.html">#97 Word Frequency Counter</a><span class="badge medium">Medium</span></li></ul>
+  <p><a class="seo-btn" href="./#problems">All coding problems →</a></p>
+</main>
+
+<!-- ══ RESULT (same look as the main typing test) ══ -->
+<div class="result-overlay" id="result-overlay" hidden>
+  <div id="result" role="dialog" aria-modal="true" aria-label="Your typing result">
+    <button type="button" class="result-x" id="r-close" aria-label="Close result">✕</button>
+    <div class="result-layout">
+      <div class="result-stats-panel">
+        <div class="main-stat" id="r-wpm"></div>
+        <div class="stat" id="r-raw"></div>
+        <div class="stat" id="r-acc"></div>
+        <div class="stat" id="r-cons"></div>
+      </div>
+      <div class="result-chart-panel">
+        <div class="tip-box"><strong>MISSION TIP:</strong> <span id="tip-text"></span></div>
+        <canvas id="rocket-chart" role="img" aria-label="Graph of your WPM, raw speed and burst speed per second"></canvas>
+        <div class="chart-tooltip" id="chart-tooltip" hidden>
+          <div class="tt-sec" id="ctt-sec"></div>
+          <div class="tt-row"><span class="tt-dot" style="background:#ff2244"></span>errors <b id="ctt-errors" style="color:#ff2244"></b></div>
+          <div class="tt-row"><span class="tt-dot" style="background:#ffd700"></span>wpm <b id="ctt-wpm" style="color:#ffd700"></b></div>
+          <div class="tt-row"><span class="tt-dot" style="background:#00e6cc"></span>raw <b id="ctt-raw" style="color:#00e6cc"></b></div>
+          <div class="tt-row"><span class="tt-dot" style="background:#ff9900"></span>burst <b id="ctt-burst" style="color:#ff9900"></b></div>
+        </div>
+      </div>
+    </div>
+    <div class="result-bottom-row">
+      <div class="result-meta-box"><div class="rmb-label">TEST TYPE</div><div class="rmb-value" id="r-type">code</div><div class="rmb-sub" id="r-sub"></div></div>
+      <div class="result-buttons">
+        <button type="button" class="btn-gold" id="r-retry">RETRY</button>
+        <a class="btn-ghost" id="r-next" href="./" hidden>NEXT PROBLEM →</a>
+        <a class="btn-ghost" href="./#problems">ALL PROBLEMS</a>
+      </div>
+      <div class="result-meta-group">
+        <div class="result-meta-box"><div class="rmb-label">TIME</div><div class="rmb-value" id="r-time">00:00</div></div>
+        <div class="result-meta-box"><div class="rmb-label">ERRORS</div><div class="rmb-value" id="r-errors">0</div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script type="application/json" id="rp-data">{"id": 96, "title": "Power Using Recursion", "file": "power-using-recursion.html", "difficulty": "Medium", "topic": "Recursion", "sol": "sol/096.json?v=4"}</script>
+<script defer src="coding-core.js?v=4"></script>
+<script defer src="code-typing.js?v=5"></script>
+</body>
+</html>

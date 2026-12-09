@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Remove Non-Alphabetic Characters in Python, Java, C++ &amp; More | Rocket Typing</title>
+<meta name="description" content="Strip digits, spaces and punctuation from a string, keeping only letters, in 13 languages – Python string.ascii_letters, regex, filters, and more.">
+<meta name="keywords" content="remove non alphabetic characters, python filter string, keep only letters, regex strip digits, coding practice strings">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<link rel="canonical" href="https://www.rockettyping.com/coding/remove-non-alphabetic-characters">
+<meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Remove Non-Alphabetic Characters in Python, Java, C++ &amp; More | Rocket Typing">
+<meta property="og:description" content="Strip digits, spaces and punctuation from a string, keeping only letters, in 13 languages – Python string.ascii_letters, regex, filters, and more.">
+<meta property="og:url" content="https://www.rockettyping.com/coding/remove-non-alphabetic-characters">
+<meta property="og:image" content="https://www.rockettyping.com/images/og-banner.webp">
+<meta property="og:site_name" content="Rocket Typing">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Remove Non-Alphabetic Characters in Python, Java, C++ &amp; More | Rocket Typing">
+<meta name="twitter:description" content="Strip digits, spaces and punctuation from a string, keeping only letters, in 13 languages – Python string.ascii_letters, regex, filters, and more.">
+<meta name="twitter:image" content="https://www.rockettyping.com/images/og-banner.webp">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Remove Non-Alphabetic Characters — Typing Practice in 13 Languages",
+  "description": "Strip digits, spaces and punctuation from a string, keeping only letters, in 13 languages – Python string.ascii_letters, regex, filters, and more.",
+  "educationalLevel": "Beginner",
+  "learningResourceType": "Typing exercise",
+  "teaches": "Remove Non-Alphabetic Characters in 13 programming languages",
+  "inLanguage": "en",
+  "isAccessibleForFree": false,
+  "isPartOf": {
+    "@type": "Course",
+    "name": "Coding Practice with Typing Speed Test",
+    "url": "https://www.rockettyping.com/coding/"
+  },
+  "provider": {
+    "@type": "Organization",
+    "name": "Rocket Typing",
+    "sameAs": "https://www.rockettyping.com"
+  },
+  "url": "https://www.rockettyping.com/coding/remove-non-alphabetic-characters"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How do I keep only letters from a string in Python?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Loop over the string and keep each character only if it's in string.ascii_letters, or use a generator expression: \"\".join(ch for ch in s if ch in string.ascii_letters)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is string.ascii_letters in Python?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It's a constant from the string module containing every lowercase and uppercase English letter: \"abc...xyzABC...XYZ\"."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I use a regular expression instead?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes — re.sub(\"[^a-zA-Z]\", \"\", s) removes everything that isn't an English letter in one call, which is what the JavaScript/TypeScript/Ruby solutions below use."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.rockettyping.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Coding Practice",
+      "item": "https://www.rockettyping.com/coding/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Remove Non-Alphabetic Characters",
+      "item": "https://www.rockettyping.com/coding/remove-non-alphabetic-characters"
+    }
+  ]
+}
+</script>
+<link rel="icon" type="image/png" sizes="32x32" href="../images/favicon-32.webp">
+<link rel="icon" type="image/png" sizes="16x16" href="../images/favicon-16.webp">
+<link rel="apple-touch-icon" href="../images/logo-192.webp">
+<meta name="theme-color" content="#0a0a23">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link id="font-css" rel="stylesheet" media="print" href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;500;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;500;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap"></noscript>
+<link rel="stylesheet" href="coding.css?v=5">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-136SVFZRDF"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-136SVFZRDF');</script>
+<script type="text/javascript" async="async" data-noptimize="1" data-cfasync="false" src="//scripts.scriptwrapper.com/tags/31b6b722-d3b7-49a8-acd3-2264f19c9dc5.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#seo-content">Skip to the article</a>
+<nav class="nav" aria-label="Main">
+  <a href="/" class="nav-logo"><span class="rocket" aria-hidden="true">🚀</span>Rocket<span>Typing</span></a>
+  <div class="nav-links">
+    <a href="/" class="nav-btn">⌨️ Typing Test</a>
+    <a href="./#dashboard" class="nav-btn">Dashboard</a>
+    <a href="./#problems" class="nav-btn active">Problems</a>
+    <a href="./#profile" class="nav-btn">Profile</a>
+  </div>
+</nav>
+
+<div id="app">
+  <div id="view-workspace" class="view active">
+    <!-- Left: problem description -->
+    <div class="workspace-sidebar">
+      <div class="sidebar-tabs" role="tablist">
+        <button type="button" class="sidebar-tab active" role="tab" aria-selected="true" data-tab="desc">Description</button>
+        <button type="button" class="sidebar-tab" role="tab" aria-selected="false" data-tab="notes">Notes</button>
+        <button type="button" class="sidebar-tab" role="tab" aria-selected="false" data-tab="hint">Hint</button>
+      </div>
+      <div class="sidebar-content" id="sidebar-desc">
+<div class="prob-meta"><h1>#14 Remove Non-Alphabetic Characters</h1><span class="badge easy">Easy</span><span class="meta-pill">🏷 Strings</span><span class="meta-pill prem-pill">🔒 Premium</span><button type="button" class="bm-btn" id="bm-btn">🔖 Bookmark</button></div><div class="prob-section"><h2>Problem Statement</h2><div class="prob-text">You are given a string that may contain letters, digits, spaces, and punctuation. Remove every character that is <b>not</b> an alphabetic letter (a-z, A-Z), and print the remaining letters joined together.</div></div><div class="prob-section"><h2>Input Format</h2><div class="prob-text">A single string <code>s</code>.</div></div><div class="prob-section"><h2>Output Format</h2><div class="prob-text">Print only the alphabetic characters of <code>s</code>, in their original order, with nothing else in between.</div></div><div class="prob-section"><h2>Constraints</h2><div class="prob-text">• 1 ≤ length of s ≤ 100</div></div><div class="prob-section"><h2>Sample Input</h2><div class="io-box">Hello123 World!</div></div><div class="prob-section"><h2>Sample Output</h2><div class="io-box">HelloWorld</div></div><div class="prob-section"><h2>Explanation</h2><div class="prob-text">Every digit, space, and the exclamation mark are removed, leaving only &quot;Hello&quot; and &quot;World&quot; joined together as &quot;HelloWorld&quot;.</div></div>
+      </div>
+      <div class="sidebar-content" id="sidebar-notes" hidden>
+        <textarea id="notes-area" class="notes-area" maxlength="5000" aria-label="Your notes" placeholder="Write your personal notes for this problem…"></textarea>
+      </div>
+      <div class="sidebar-content" id="sidebar-hint" hidden>
+        <div class="hint-box">Loop over each character and keep it only if it appears in <code>string.ascii_letters</code>.</div>
+      </div>
+      <div class="prob-nav">
+        <a id="nav-prev" href="./" hidden>← Prev</a>
+        <span id="nav-pos"></span>
+        <a id="nav-next" href="./" hidden>Next →</a>
+      </div>
+    </div>
+
+    <!-- Right: typing practice -->
+    <div class="workspace-main">
+      <div class="editor-toolbar" id="toolbar" hidden>
+        <div id="toolbar-controls" hidden>
+          <select class="lang-select" id="lang-select" aria-label="Programming language"></select>
+          <select class="lang-select method-select" id="method-select" aria-label="Solution method" hidden></select>
+          <button type="button" class="editor-btn" id="reset-btn" title="Back to the walkthrough">↺ Reset</button>
+          <span class="meta-line" id="meta-line"></span>
+        </div>
+        <div class="toolbar-spacer"></div>
+        <span class="wpm-live" id="wpm-live" aria-live="off">0 WPM</span>
+        <span class="timer-display" id="timer">00:00</span>
+      </div>
+
+      <div class="stage">
+        <!-- checking subscription -->
+        <div class="gate" id="gate-checking" hidden>
+          <div class="gate-card" role="status"><div class="gate-spin"></div><p>Checking your subscription…</p></div>
+        </div>
+
+        <!-- locked (problems 2+ without Premium) -->
+        <div class="gate" id="gate-locked" >
+          <div class="gate-card">
+            <div class="lock" aria-hidden="true">🔒</div>
+            <h2>Problem #14 is a Premium problem</h2>
+            <p>Problem #1 is free to try. Subscribe to unlock all 100 coding problems — every language, every solution, with line-by-line walkthroughs.</p>
+            <ul>
+              <li>✅ 100 problems in concept order</li>
+              <li>✅ 13 languages · 1,500+ solutions</li>
+              <li>✅ WPM, accuracy, consistency &amp; graph for every run</li>
+            </ul>
+            <div><button type="button" class="btn-gold" id="upgrade-btn">🚀 Subscribe to unlock</button></div>
+            <p class="small" id="gate-note">Already subscribed? <a class="seo-link" href="/">Log in on the main page</a> and come back.</p>
+          </div>
+        </div>
+
+        <!-- practice -->
+        <div id="practice" hidden>
+          <div class="pv-wrap" id="preview-wrap">
+            <div class="pv-body" id="preview-body" aria-label="Walkthrough">Loading…</div>
+            <div class="pv-actions">
+              <button type="button" class="btn-gold" id="start-btn">⌨️ Start typing</button>
+              <span class="pv-hint">Read the walkthrough, then start. Press <kbd>Enter</kbd> to begin.</span>
+            </div>
+          </div>
+          <div class="tp-wrap" id="typing-wrap" hidden>
+            <div class="tp-box" id="tp-box">
+              <div class="tp-bar-wrap"><div class="tp-bar" id="tp-bar"></div></div>
+              <div class="tp-text" id="tp-text" aria-label="Code to type"></div>
+              <textarea id="tp-input" class="tp-input" aria-label="Type the code shown" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" inputmode="text" enterkeyhint="enter"></textarea>
+              <div class="tp-focus-hint">Tap or click here and start typing</div>
+            </div>
+            <div class="tp-bottom">
+              <span class="tp-help">Indentation and blank lines are filled in for you. Wrong key? The cursor waits for the right one. <kbd>Esc</kbd> restarts.</span>
+              <button type="button" class="editor-btn" id="tp-restart">↻ Restart</button>
+              <button type="button" class="editor-btn" id="tp-new">☰ Walkthrough</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div><!-- #app -->
+
+<main class="seo-content" id="seo-content">
+  <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="./">Coding Practice</a> / Remove Non-Alphabetic Characters</nav>
+
+  <h2>About this problem: Remove Non-Alphabetic Characters</h2>
+  <p>Cleaning up messy text — stripping out digits, spaces and punctuation to keep only the letters — is a very common first step before further text processing, from validating usernames to simple text analysis.</p><p>Python filters character by character against <code>string.ascii_letters</code> (or a generator expression); most other languages do the same with a per-character check or a regular expression. Solutions in all 13 languages are shown below, plus three Python variations.</p>
+  <div class="seo-facts">
+    <span class="badge easy">Easy</span>
+    <span class="meta-pill">🏷 Strings</span>
+    <span class="meta-pill">13 languages</span>
+    <span class="meta-pill">15 reference solutions</span>
+  </div>
+  <div class="lang-chips"><span class="meta-pill">Python</span><span class="meta-pill">JavaScript</span><span class="meta-pill">Java</span><span class="meta-pill">C++</span><span class="meta-pill">C</span><span class="meta-pill">TypeScript</span><span class="meta-pill">Go</span><span class="meta-pill">Rust</span><span class="meta-pill">Kotlin</span><span class="meta-pill">Swift</span><span class="meta-pill">PHP</span><span class="meta-pill">C#</span><span class="meta-pill">Ruby</span></div>
+
+  <h2>Remove Non-Alphabetic Characters — solutions in 13 languages</h2>
+<details class="seo-lang" open>
+<summary><h3>Remove Non-Alphabetic Characters in Python — 3 solutions</h3></summary>
+<h4>for loop + string.ascii_letters</h4>
+<pre><code class="language-python">import string
+s = input()
+result = &quot;&quot;
+for ch in s:
+    if ch in string.ascii_letters:
+        result += ch
+print(result)</code></pre>
+<ol class="seo-explain"><li>Imports the string module for its ascii_letters constant.</li><li>Reads a string from input and stores it as s.</li><li>Starts an empty string to collect the kept letters.</li><li>Loops over every character in s…</li><li>…keeping it only if it&#x27;s one of the alphabetic letters.</li><li>Prints the filtered result.</li></ol>
+<p class="seo-more">+ 2 more Python solutions to type with a Premium account.</p>
+</details>
+<details class="seo-lang">
+<summary><h3>Remove Non-Alphabetic Characters in JavaScript — 1 solution</h3></summary>
+<h4>Regex replace</h4>
+<pre><code class="language-javascript">const s = require(&quot;fs&quot;).readFileSync(0, &quot;utf8&quot;).trim();
+console.log(s.replace(/[^a-zA-Z]/g, &quot;&quot;));</code></pre>
+<ol class="seo-explain"><li>Reads and trims the input string.</li><li>Replaces every character that is NOT a letter with nothing, removing it.</li><li>Prints the result.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Remove Non-Alphabetic Characters in Java — 1 solution</h3></summary>
+<h4>Character.isLetter loop</h4>
+<pre><code class="language-java">import java.util.Scanner;
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String s = sc.nextLine();
+        StringBuilder sb = new StringBuilder();
+        for (char c : s.toCharArray()) {
+            if (Character.isLetter(c)) sb.append(c);
+        }
+        System.out.println(sb.toString());
+    }
+}</code></pre>
+<ol class="seo-explain"><li>Reads the full input line.</li><li>Builds the result with a StringBuilder.</li><li>Loops over every character, keeping only letters via Character.isLetter.</li><li>Prints the filtered result.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Remove Non-Alphabetic Characters in C++ — 1 solution</h3></summary>
+<h4>isalpha() loop</h4>
+<pre><code class="language-cpp">#include &lt;iostream&gt;
+#include &lt;string&gt;
+#include &lt;cctype&gt;
+using namespace std;
+int main() {
+    string s;
+    getline(cin, s);
+    string result;
+    for (char c : s) if (isalpha((unsigned char)c)) result += c;
+    cout &lt;&lt; result &lt;&lt; endl;
+    return 0;
+}</code></pre>
+<ol class="seo-explain"><li>Reads the whole line into a string.</li><li>Loops over every character, keeping only letters via isalpha().</li><li>Prints the filtered result.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Remove Non-Alphabetic Characters in C — 1 solution</h3></summary>
+<h4>isalpha() loop</h4>
+<pre><code class="language-c">#include &lt;stdio.h&gt;
+#include &lt;string.h&gt;
+#include &lt;ctype.h&gt;
+int main() {
+    char s[105];
+    fgets(s, sizeof(s), stdin);
+    s[strcspn(s, &quot;\n&quot;)] = &#x27;\0&#x27;;
+    for (int i = 0; i &lt; (int)strlen(s); i++) {
+        if (isalpha((unsigned char)s[i])) printf(&quot;%c&quot;, s[i]);
+    }
+    printf(&quot;\n&quot;);
+    return 0;
+}</code></pre>
+<ol class="seo-explain"><li>Reads a line and strips the trailing newline.</li><li>Loops over every character, printing only the letters via isalpha().</li><li>Prints a final newline.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Remove Non-Alphabetic Characters in TypeScript — 1 solution</h3></summary>
+<h4>Regex replace</h4>
+<pre><code class="language-typescript">const s: string = require(&quot;fs&quot;).readFileSync(0, &quot;utf8&quot;).trim();
+console.log(s.replace(/[^a-zA-Z]/g, &quot;&quot;));</code></pre>
+<ol class="seo-explain"><li>Reads and trims the input string.</li><li>Replaces every non-letter character with nothing.</li><li>Prints the result.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Remove Non-Alphabetic Characters in Go — 1 solution</h3></summary>
+<h4>unicode.IsLetter loop</h4>
+<pre><code class="language-go">package main
+import (
+    &quot;bufio&quot;
+    &quot;fmt&quot;
+    &quot;os&quot;
+    &quot;strings&quot;
+    &quot;unicode&quot;
+)
+func main() {
+    reader := bufio.NewReader(os.Stdin)
+    s, _ := reader.ReadString(&#x27;\n&#x27;)
+    s = strings.TrimRight(s, &quot;\r\n&quot;)
+    result := &quot;&quot;
+    for _, c := range s {
+        if unicode.IsLetter(c) {
+            result += string(c)
+        }
+    }
+    fmt.Println(result)
+}</code></pre>
+<ol class="seo-explain"><li>Reads a line and trims the trailing newline.</li><li>Loops over every rune, keeping only letters via unicode.IsLetter.</li><li>Prints the filtered result.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Remove Non-Alphabetic Characters in Rust — 1 solution</h3></summary>
+<h4>filter + is_ascii_alphabetic</h4>
+<pre><code class="language-rust">use std::io::{self, Read};
+fn main() {
+    let mut text = String::new();
+    io::stdin().read_to_string(&amp;mut text).unwrap();
+    let s = text.trim_end_matches(&#x27;\n&#x27;);
+    let result: String = s.chars().filter(|c| c.is_ascii_alphabetic()).collect();
+    println!(&quot;{}&quot;, result);
+}</code></pre>
+<ol class="seo-explain"><li>Reads all of standard input.</li><li>Trims the trailing newline.</li><li>Filters the characters down to only ASCII letters.</li><li>Collects and prints the result.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Remove Non-Alphabetic Characters in Kotlin — 1 solution</h3></summary>
+<h4>filter { it.isLetter() }</h4>
+<pre><code class="language-kotlin">fun main() {
+    val s = readLine()!!
+    println(s.filter { it.isLetter() })
+}</code></pre>
+<ol class="seo-explain"><li>Reads the input line.</li><li>Filters it down to only the letters using filter{}.</li><li>Prints the result.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Remove Non-Alphabetic Characters in Swift — 1 solution</h3></summary>
+<h4>filter { $0.isLetter }</h4>
+<pre><code class="language-swift">let s = readLine()!
+let result = s.filter { $0.isLetter }
+print(result)</code></pre>
+<ol class="seo-explain"><li>Reads the input line.</li><li>Filters it down to only the letters.</li><li>Prints the result.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Remove Non-Alphabetic Characters in PHP — 1 solution</h3></summary>
+<h4>preg_replace</h4>
+<pre><code class="language-php">&lt;?php
+$s = fgets(STDIN);
+$s = rtrim($s, &quot;\r\n&quot;);
+echo preg_replace(&quot;/[^a-zA-Z]/&quot;, &quot;&quot;, $s), &quot;\n&quot;;</code></pre>
+<ol class="seo-explain"><li>Reads a line from standard input.</li><li>Strips the trailing newline.</li><li>Uses preg_replace() to remove every non-letter character.</li><li>Prints the result.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Remove Non-Alphabetic Characters in C# — 1 solution</h3></summary>
+<h4>Where(char.IsLetter)</h4>
+<pre><code class="language-csharp">using System;
+using System.Linq;
+class Program {
+    static void Main() {
+        string s = Console.ReadLine();
+        string result = new string(s.Where(char.IsLetter).ToArray());
+        Console.WriteLine(result);
+    }
+}</code></pre>
+<ol class="seo-explain"><li>Reads the input line.</li><li>Filters the characters down to only letters using LINQ&#x27;s Where().</li><li>Builds a new string from the result and prints it.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Remove Non-Alphabetic Characters in Ruby — 1 solution</h3></summary>
+<h4>gsub with regex</h4>
+<pre><code class="language-ruby">s = gets.chomp
+puts s.gsub(/[^a-zA-Z]/, &quot;&quot;)</code></pre>
+<ol class="seo-explain"><li>Reads and strips the input string.</li><li>Replaces every non-letter character with nothing using gsub().</li><li>Prints the result.</li></ol>
+</details>
+
+  <h2>How to practise this problem</h2>
+  <p>Rocket Typing turns every coding problem into typing practice. Pick your language and method above the editor, read the line-by-line walkthrough, then type the solution. Nothing is compiled or run — when you finish, you get your <b>WPM, raw speed, accuracy and consistency</b> plus the rocket graph, just like the main typing test.</p>
+
+  <h2>Frequently asked questions</h2>
+  <div class="seo-faq-q">How do I keep only letters from a string in Python?</div><p>Loop over the string and keep each character only if it&#x27;s in string.ascii_letters, or use a generator expression: &quot;&quot;.join(ch for ch in s if ch in string.ascii_letters).</p><div class="seo-faq-q">What is string.ascii_letters in Python?</div><p>It&#x27;s a constant from the string module containing every lowercase and uppercase English letter: &quot;abc...xyzABC...XYZ&quot;.</p><div class="seo-faq-q">Can I use a regular expression instead?</div><p>Yes — re.sub(&quot;[^a-zA-Z]&quot;, &quot;&quot;, s) removes everything that isn&#x27;t an English letter in one call, which is what the JavaScript/TypeScript/Ruby solutions below use.</p>
+
+  <h2>More coding problems</h2>
+  <ul class="related-list"><li><a href="check-if-string-is-a-digit.html">#13 Check If Input Is a Digit</a><span class="badge easy">Easy</span></li><li><a href="replace-comma-with-and.html">#15 Replace Comma With &#x27;and&#x27;</a><span class="badge easy">Easy</span></li><li><a href="concatenate-two-strings.html">#3 Concatenate Two Strings</a><span class="badge easy">Easy</span></li><li><a href="repeat-a-word-n-times.html">#4 Repeat a Word N Times</a><span class="badge easy">Easy</span></li><li><a href="find-length-of-a-string.html">#5 Find the Length of a String</a><span class="badge easy">Easy</span></li><li><a href="print-first-character-of-a-string.html">#6 Print the First Character of a String</a><span class="badge easy">Easy</span></li><li><a href="remove-last-character-of-a-string.html">#7 Remove the Last Character of a String</a><span class="badge easy">Easy</span></li><li><a href="alternate-characters-of-a-string.html">#12 Alternate Letters From Second Character</a><span class="badge easy">Easy</span></li></ul>
+  <p><a class="seo-btn" href="./#problems">All coding problems →</a></p>
+</main>
+
+<!-- ══ RESULT (same look as the main typing test) ══ -->
+<div class="result-overlay" id="result-overlay" hidden>
+  <div id="result" role="dialog" aria-modal="true" aria-label="Your typing result">
+    <button type="button" class="result-x" id="r-close" aria-label="Close result">✕</button>
+    <div class="result-layout">
+      <div class="result-stats-panel">
+        <div class="main-stat" id="r-wpm"></div>
+        <div class="stat" id="r-raw"></div>
+        <div class="stat" id="r-acc"></div>
+        <div class="stat" id="r-cons"></div>
+      </div>
+      <div class="result-chart-panel">
+        <div class="tip-box"><strong>MISSION TIP:</strong> <span id="tip-text"></span></div>
+        <canvas id="rocket-chart" role="img" aria-label="Graph of your WPM, raw speed and burst speed per second"></canvas>
+        <div class="chart-tooltip" id="chart-tooltip" hidden>
+          <div class="tt-sec" id="ctt-sec"></div>
+          <div class="tt-row"><span class="tt-dot" style="background:#ff2244"></span>errors <b id="ctt-errors" style="color:#ff2244"></b></div>
+          <div class="tt-row"><span class="tt-dot" style="background:#ffd700"></span>wpm <b id="ctt-wpm" style="color:#ffd700"></b></div>
+          <div class="tt-row"><span class="tt-dot" style="background:#00e6cc"></span>raw <b id="ctt-raw" style="color:#00e6cc"></b></div>
+          <div class="tt-row"><span class="tt-dot" style="background:#ff9900"></span>burst <b id="ctt-burst" style="color:#ff9900"></b></div>
+        </div>
+      </div>
+    </div>
+    <div class="result-bottom-row">
+      <div class="result-meta-box"><div class="rmb-label">TEST TYPE</div><div class="rmb-value" id="r-type">code</div><div class="rmb-sub" id="r-sub"></div></div>
+      <div class="result-buttons">
+        <button type="button" class="btn-gold" id="r-retry">RETRY</button>
+        <a class="btn-ghost" id="r-next" href="./" hidden>NEXT PROBLEM →</a>
+        <a class="btn-ghost" href="./#problems">ALL PROBLEMS</a>
+      </div>
+      <div class="result-meta-group">
+        <div class="result-meta-box"><div class="rmb-label">TIME</div><div class="rmb-value" id="r-time">00:00</div></div>
+        <div class="result-meta-box"><div class="rmb-label">ERRORS</div><div class="rmb-value" id="r-errors">0</div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script type="application/json" id="rp-data">{"id": 14, "title": "Remove Non-Alphabetic Characters", "file": "remove-non-alphabetic-characters.html", "difficulty": "Easy", "topic": "Strings", "sol": "sol/014.json?v=4"}</script>
+<script defer src="coding-core.js?v=4"></script>
+<script defer src="code-typing.js?v=5"></script>
+</body>
+</html>

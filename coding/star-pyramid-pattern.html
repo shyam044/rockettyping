@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Star Pyramid Pattern in Python, Java, C++ &amp; More | Rocket Typing</title>
+<meta name="description" content="A star pyramid is the classic pattern problem. Type it in 13 languages and track your WPM, accuracy and consistency.">
+<meta name="keywords" content="star pyramid pattern, star pyramid pattern in python, pyramid pattern in java, pyramid star program in c++, pyramid pattern in c, pattern printing programs, nested loops practice">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<link rel="canonical" href="https://www.rockettyping.com/coding/star-pyramid-pattern">
+<meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Star Pyramid Pattern in Python, Java, C++ &amp; More | Rocket Typing">
+<meta property="og:description" content="A star pyramid is the classic pattern problem. Type it in 13 languages and track your WPM, accuracy and consistency.">
+<meta property="og:url" content="https://www.rockettyping.com/coding/star-pyramid-pattern">
+<meta property="og:image" content="https://www.rockettyping.com/images/og-banner.webp">
+<meta property="og:site_name" content="Rocket Typing">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Star Pyramid Pattern in Python, Java, C++ &amp; More | Rocket Typing">
+<meta name="twitter:description" content="A star pyramid is the classic pattern problem. Type it in 13 languages and track your WPM, accuracy and consistency.">
+<meta name="twitter:image" content="https://www.rockettyping.com/images/og-banner.webp">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Star Pyramid Pattern — Typing Practice in 13 Languages",
+  "description": "A star pyramid is the classic pattern problem. Type it in 13 languages and track your WPM, accuracy and consistency.",
+  "educationalLevel": "Beginner",
+  "learningResourceType": "Typing exercise",
+  "teaches": "Star Pyramid Pattern in 13 programming languages",
+  "inLanguage": "en",
+  "isAccessibleForFree": false,
+  "isPartOf": {
+    "@type": "Course",
+    "name": "Coding Practice with Typing Speed Test",
+    "url": "https://www.rockettyping.com/coding/"
+  },
+  "provider": {
+    "@type": "Organization",
+    "name": "Rocket Typing",
+    "sameAs": "https://www.rockettyping.com"
+  },
+  "url": "https://www.rockettyping.com/coding/star-pyramid-pattern"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How many stars are in each row of a pyramid?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Row i (starting at 1) has 2*i - 1 stars, so the counts go 1, 3, 5, 7 and so on."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I print spaces and stars on the same line?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Print the spaces first, then the stars, and only start a new line after both. In Python you can multiply strings, for example \" \" * 3."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why must there be no trailing spaces?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The output is compared line by line, so extra spaces after the last star would make a correct picture count as wrong. Only print leading spaces."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.rockettyping.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Coding Practice",
+      "item": "https://www.rockettyping.com/coding/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Star Pyramid Pattern",
+      "item": "https://www.rockettyping.com/coding/star-pyramid-pattern"
+    }
+  ]
+}
+</script>
+<link rel="icon" type="image/png" sizes="32x32" href="../images/favicon-32.webp">
+<link rel="icon" type="image/png" sizes="16x16" href="../images/favicon-16.webp">
+<link rel="apple-touch-icon" href="../images/logo-192.webp">
+<meta name="theme-color" content="#0a0a23">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link id="font-css" rel="stylesheet" media="print" href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;500;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;500;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap"></noscript>
+<link rel="stylesheet" href="coding.css?v=5">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-136SVFZRDF"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-136SVFZRDF');</script>
+<script type="text/javascript" async="async" data-noptimize="1" data-cfasync="false" src="//scripts.scriptwrapper.com/tags/31b6b722-d3b7-49a8-acd3-2264f19c9dc5.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#seo-content">Skip to the article</a>
+<nav class="nav" aria-label="Main">
+  <a href="/" class="nav-logo"><span class="rocket" aria-hidden="true">🚀</span>Rocket<span>Typing</span></a>
+  <div class="nav-links">
+    <a href="/" class="nav-btn">⌨️ Typing Test</a>
+    <a href="./#dashboard" class="nav-btn">Dashboard</a>
+    <a href="./#problems" class="nav-btn active">Problems</a>
+    <a href="./#profile" class="nav-btn">Profile</a>
+  </div>
+</nav>
+
+<div id="app">
+  <div id="view-workspace" class="view active">
+    <!-- Left: problem description -->
+    <div class="workspace-sidebar">
+      <div class="sidebar-tabs" role="tablist">
+        <button type="button" class="sidebar-tab active" role="tab" aria-selected="true" data-tab="desc">Description</button>
+        <button type="button" class="sidebar-tab" role="tab" aria-selected="false" data-tab="notes">Notes</button>
+        <button type="button" class="sidebar-tab" role="tab" aria-selected="false" data-tab="hint">Hint</button>
+      </div>
+      <div class="sidebar-content" id="sidebar-desc">
+<div class="prob-meta"><h1>#63 Star Pyramid Pattern</h1><span class="badge easy">Easy</span><span class="meta-pill">🏷 Patterns</span><span class="meta-pill prem-pill">🔒 Premium</span><button type="button" class="bm-btn" id="bm-btn">🔖 Bookmark</button></div><div class="prob-section"><h2>Problem Statement</h2><div class="prob-text">Given a number <code>n</code>, print a centred pyramid of stars with <code>n</code> rows.<br><br>Row <code>i</code> (counting from 1) has <code>n - i</code> leading spaces followed by <code>2*i - 1</code> stars.</div></div><div class="prob-section"><h2>Input Format</h2><div class="prob-text">• A single integer <code>n</code></div></div><div class="prob-section"><h2>Output Format</h2><div class="prob-text">• <code>n</code> lines forming the pyramid, with no trailing spaces</div></div><div class="prob-section"><h2>Constraints</h2><div class="prob-text">• 1 ≤ n ≤ 20</div></div><div class="prob-section"><h2>Sample Input</h2><div class="io-box">4</div></div><div class="prob-section"><h2>Sample Output</h2><div class="io-box">   *
+  ***
+ *****
+*******</div></div><div class="prob-section"><h2>Explanation</h2><div class="prob-text">For <code>n = 4</code> the rows have 3, 2, 1, 0 leading spaces and 1, 3, 5, 7 stars.</div></div>
+      </div>
+      <div class="sidebar-content" id="sidebar-notes" hidden>
+        <textarea id="notes-area" class="notes-area" maxlength="5000" aria-label="Your notes" placeholder="Write your personal notes for this problem…"></textarea>
+      </div>
+      <div class="sidebar-content" id="sidebar-hint" hidden>
+        <div class="hint-box">Use one loop for the rows and work out how many spaces and stars each row needs from the row number.</div>
+      </div>
+      <div class="prob-nav">
+        <a id="nav-prev" href="./" hidden>← Prev</a>
+        <span id="nav-pos"></span>
+        <a id="nav-next" href="./" hidden>Next →</a>
+      </div>
+    </div>
+
+    <!-- Right: typing practice -->
+    <div class="workspace-main">
+      <div class="editor-toolbar" id="toolbar" hidden>
+        <div id="toolbar-controls" hidden>
+          <select class="lang-select" id="lang-select" aria-label="Programming language"></select>
+          <select class="lang-select method-select" id="method-select" aria-label="Solution method" hidden></select>
+          <button type="button" class="editor-btn" id="reset-btn" title="Back to the walkthrough">↺ Reset</button>
+          <span class="meta-line" id="meta-line"></span>
+        </div>
+        <div class="toolbar-spacer"></div>
+        <span class="wpm-live" id="wpm-live" aria-live="off">0 WPM</span>
+        <span class="timer-display" id="timer">00:00</span>
+      </div>
+
+      <div class="stage">
+        <!-- checking subscription -->
+        <div class="gate" id="gate-checking" hidden>
+          <div class="gate-card" role="status"><div class="gate-spin"></div><p>Checking your subscription…</p></div>
+        </div>
+
+        <!-- locked (problems 2+ without Premium) -->
+        <div class="gate" id="gate-locked" >
+          <div class="gate-card">
+            <div class="lock" aria-hidden="true">🔒</div>
+            <h2>Problem #63 is a Premium problem</h2>
+            <p>Problem #1 is free to try. Subscribe to unlock all 100 coding problems — every language, every solution, with line-by-line walkthroughs.</p>
+            <ul>
+              <li>✅ 100 problems in concept order</li>
+              <li>✅ 13 languages · 1,500+ solutions</li>
+              <li>✅ WPM, accuracy, consistency &amp; graph for every run</li>
+            </ul>
+            <div><button type="button" class="btn-gold" id="upgrade-btn">🚀 Subscribe to unlock</button></div>
+            <p class="small" id="gate-note">Already subscribed? <a class="seo-link" href="/">Log in on the main page</a> and come back.</p>
+          </div>
+        </div>
+
+        <!-- practice -->
+        <div id="practice" hidden>
+          <div class="pv-wrap" id="preview-wrap">
+            <div class="pv-body" id="preview-body" aria-label="Walkthrough">Loading…</div>
+            <div class="pv-actions">
+              <button type="button" class="btn-gold" id="start-btn">⌨️ Start typing</button>
+              <span class="pv-hint">Read the walkthrough, then start. Press <kbd>Enter</kbd> to begin.</span>
+            </div>
+          </div>
+          <div class="tp-wrap" id="typing-wrap" hidden>
+            <div class="tp-box" id="tp-box">
+              <div class="tp-bar-wrap"><div class="tp-bar" id="tp-bar"></div></div>
+              <div class="tp-text" id="tp-text" aria-label="Code to type"></div>
+              <textarea id="tp-input" class="tp-input" aria-label="Type the code shown" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" inputmode="text" enterkeyhint="enter"></textarea>
+              <div class="tp-focus-hint">Tap or click here and start typing</div>
+            </div>
+            <div class="tp-bottom">
+              <span class="tp-help">Indentation and blank lines are filled in for you. Wrong key? The cursor waits for the right one. <kbd>Esc</kbd> restarts.</span>
+              <button type="button" class="editor-btn" id="tp-restart">↻ Restart</button>
+              <button type="button" class="editor-btn" id="tp-new">☰ Walkthrough</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div><!-- #app -->
+
+<main class="seo-content" id="seo-content">
+  <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="./">Coding Practice</a> / Star Pyramid Pattern</nav>
+
+  <h2>About this problem: Star Pyramid Pattern</h2>
+  <p>A star pyramid is the classic pattern problem. Each row needs some leading spaces to centre it and then an odd number of stars: 1, 3, 5 and so on.</p><p>The key is to find the formula for each row: row <code>i</code> has <code>n - i</code> spaces and <code>2*i - 1</code> stars. Nested loops or string repetition both turn that formula into code.</p>
+  <div class="seo-facts">
+    <span class="badge easy">Easy</span>
+    <span class="meta-pill">🏷 Patterns</span>
+    <span class="meta-pill">13 languages</span>
+    <span class="meta-pill">15 reference solutions</span>
+  </div>
+  <div class="lang-chips"><span class="meta-pill">Python</span><span class="meta-pill">JavaScript</span><span class="meta-pill">Java</span><span class="meta-pill">C++</span><span class="meta-pill">C</span><span class="meta-pill">TypeScript</span><span class="meta-pill">Go</span><span class="meta-pill">Rust</span><span class="meta-pill">Kotlin</span><span class="meta-pill">Swift</span><span class="meta-pill">PHP</span><span class="meta-pill">C#</span><span class="meta-pill">Ruby</span></div>
+
+  <h2>Star Pyramid Pattern — solutions in 13 languages</h2>
+<details class="seo-lang" open>
+<summary><h3>Star Pyramid Pattern in Python — 3 solutions</h3></summary>
+<h4>String repetition</h4>
+<pre><code class="language-python">n = int(input())
+for i in range(1, n + 1):
+    print(&quot; &quot; * (n - i) + &quot;*&quot; * (2 * i - 1))</code></pre>
+<ol class="seo-explain"><li>Reads the number of rows.</li><li>Loops over the row numbers 1 to n.</li><li>Prints n-i spaces then 2i-1 stars.</li></ol>
+<p class="seo-more">+ 2 more Python solutions to type with a Premium account.</p>
+</details>
+<details class="seo-lang">
+<summary><h3>Star Pyramid Pattern in JavaScript — 1 solution</h3></summary>
+<h4>repeat()</h4>
+<pre><code class="language-javascript">const n = parseInt(require(&quot;fs&quot;).readFileSync(0, &quot;utf8&quot;).trim());
+for (let i = 1; i &lt;= n; i++) {
+    console.log(&quot; &quot;.repeat(n - i) + &quot;*&quot;.repeat(2 * i - 1));
+}</code></pre>
+<ol class="seo-explain"><li>Reads the number of rows.</li><li>Loops over the rows.</li><li>Prints spaces then stars.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Star Pyramid Pattern in Java — 1 solution</h3></summary>
+<h4>Nested loops</h4>
+<pre><code class="language-java">import java.util.Scanner;
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        for (int i = 1; i &lt;= n; i++) {
+            StringBuilder sb = new StringBuilder();
+            for (int s = 0; s &lt; n - i; s++) {
+                sb.append(&quot; &quot;);
+            }
+            for (int k = 0; k &lt; 2 * i - 1; k++) {
+                sb.append(&quot;*&quot;);
+            }
+            System.out.println(sb);
+        }
+    }
+}</code></pre>
+<ol class="seo-explain"><li>Imports Scanner for input.</li><li>Creates the input reader.</li><li>Reads the number of rows.</li><li>Loops over the rows.</li><li>Collects the characters of this row.</li><li>Adds the leading spaces.</li><li>Appends one space.</li><li>Adds the stars.</li><li>Appends one star.</li><li>Prints the finished row.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Star Pyramid Pattern in C++ — 1 solution</h3></summary>
+<h4>string constructor</h4>
+<pre><code class="language-cpp">#include &lt;iostream&gt;
+using namespace std;
+int main() {
+    int n;
+    cin &gt;&gt; n;
+    for (int i = 1; i &lt;= n; i++) {
+        cout &lt;&lt; string(n - i, &#x27; &#x27;) &lt;&lt; string(2 * i - 1, &#x27;*&#x27;) &lt;&lt; endl;
+    }
+    return 0;
+}</code></pre>
+<ol class="seo-explain"><li>Includes input and output.</li><li>Holds the number of rows.</li><li>Reads the number of rows.</li><li>Loops over the rows.</li><li>Prints spaces then stars.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Star Pyramid Pattern in C — 1 solution</h3></summary>
+<h4>Nested loops</h4>
+<pre><code class="language-c">#include &lt;stdio.h&gt;
+int main() {
+    int n;
+    scanf(&quot;%d&quot;, &amp;n);
+    for (int i = 1; i &lt;= n; i++) {
+        for (int s = 0; s &lt; n - i; s++) {
+            printf(&quot; &quot;);
+        }
+        for (int k = 0; k &lt; 2 * i - 1; k++) {
+            printf(&quot;*&quot;);
+        }
+        printf(&quot;\n&quot;);
+    }
+    return 0;
+}</code></pre>
+<ol class="seo-explain"><li>Includes printf.</li><li>Holds the number of rows.</li><li>Reads the number of rows.</li><li>Loops over the rows.</li><li>Prints the leading spaces.</li><li>Prints the stars.</li><li>Ends the row.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Star Pyramid Pattern in TypeScript — 1 solution</h3></summary>
+<h4>repeat()</h4>
+<pre><code class="language-typescript">const n: number = parseInt(require(&quot;fs&quot;).readFileSync(0, &quot;utf8&quot;).trim());
+for (let i: number = 1; i &lt;= n; i++) {
+    console.log(&quot; &quot;.repeat(n - i) + &quot;*&quot;.repeat(2 * i - 1));
+}</code></pre>
+<ol class="seo-explain"><li>Reads the number of rows.</li><li>Loops over the rows.</li><li>Prints spaces then stars.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Star Pyramid Pattern in Go — 1 solution</h3></summary>
+<h4>strings.Repeat</h4>
+<pre><code class="language-go">package main
+import (
+    &quot;fmt&quot;
+    &quot;strings&quot;
+)
+func main() {
+    var n int
+    fmt.Scan(&amp;n)
+    for i := 1; i &lt;= n; i++ {
+        fmt.Println(strings.Repeat(&quot; &quot;, n-i) + strings.Repeat(&quot;*&quot;, 2*i-1))
+    }
+}</code></pre>
+<ol class="seo-explain"><li>Holds the number of rows.</li><li>Reads the number of rows.</li><li>Loops over the rows.</li><li>Prints spaces then stars.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Star Pyramid Pattern in Rust — 1 solution</h3></summary>
+<h4>repeat()</h4>
+<pre><code class="language-rust">use std::io::{self, Read};
+fn main() {
+    let mut text = String::new();
+    io::stdin().read_to_string(&amp;mut text).unwrap();
+    let n: usize = text.trim().parse().unwrap();
+    for i in 1..=n {
+        println!(&quot;{}{}&quot;, &quot; &quot;.repeat(n - i), &quot;*&quot;.repeat(2 * i - 1));
+    }
+}</code></pre>
+<ol class="seo-explain"><li>Buffer for the input.</li><li>Reads all input.</li><li>Parses the number of rows.</li><li>Loops over the rows.</li><li>Prints spaces then stars.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Star Pyramid Pattern in Kotlin — 1 solution</h3></summary>
+<h4>repeat()</h4>
+<pre><code class="language-kotlin">fun main() {
+    val n = readLine()!!.trim().toInt()
+    for (i in 1..n) {
+        println(&quot; &quot;.repeat(n - i) + &quot;*&quot;.repeat(2 * i - 1))
+    }
+}</code></pre>
+<ol class="seo-explain"><li>Reads the number of rows.</li><li>Loops over the rows.</li><li>Prints spaces then stars.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Star Pyramid Pattern in Swift — 1 solution</h3></summary>
+<h4>String(repeating:count:)</h4>
+<pre><code class="language-swift">let n = Int(readLine()!)!
+for i in 1...n {
+    print(String(repeating: &quot; &quot;, count: n - i) + String(repeating: &quot;*&quot;, count: 2 * i - 1))
+}</code></pre>
+<ol class="seo-explain"><li>Reads the number of rows.</li><li>Loops over the rows.</li><li>Prints spaces then stars.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Star Pyramid Pattern in PHP — 1 solution</h3></summary>
+<h4>str_repeat</h4>
+<pre><code class="language-php">&lt;?php
+$n = (int)trim(fgets(STDIN));
+for ($i = 1; $i &lt;= $n; $i++) {
+    echo str_repeat(&quot; &quot;, $n - $i) . str_repeat(&quot;*&quot;, 2 * $i - 1) . &quot;\n&quot;;
+}</code></pre>
+<ol class="seo-explain"><li>Reads the number of rows.</li><li>Loops over the rows.</li><li>Prints spaces then stars.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Star Pyramid Pattern in C# — 1 solution</h3></summary>
+<h4>new string()</h4>
+<pre><code class="language-csharp">using System;
+class Program {
+    static void Main() {
+        int n = int.Parse(Console.ReadLine().Trim());
+        for (int i = 1; i &lt;= n; i++) {
+            Console.WriteLine(new string(&#x27; &#x27;, n - i) + new string(&#x27;*&#x27;, 2 * i - 1));
+        }
+    }
+}</code></pre>
+<ol class="seo-explain"><li>Reads the number of rows.</li><li>Loops over the rows.</li><li>Prints spaces then stars.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Star Pyramid Pattern in Ruby — 1 solution</h3></summary>
+<h4>String multiplication</h4>
+<pre><code class="language-ruby">n = gets.to_i
+(1..n).each do |i|
+  puts &quot; &quot; * (n - i) + &quot;*&quot; * (2 * i - 1)
+end</code></pre>
+<ol class="seo-explain"><li>Reads the number of rows.</li><li>Loops over the rows.</li><li>Prints spaces then stars.</li></ol>
+</details>
+
+  <h2>How to practise this problem</h2>
+  <p>Rocket Typing turns every coding problem into typing practice. Pick your language and method above the editor, read the line-by-line walkthrough, then type the solution. Nothing is compiled or run — when you finish, you get your <b>WPM, raw speed, accuracy and consistency</b> plus the rocket graph, just like the main typing test.</p>
+
+  <h2>Frequently asked questions</h2>
+  <div class="seo-faq-q">How many stars are in each row of a pyramid?</div><p>Row i (starting at 1) has 2*i - 1 stars, so the counts go 1, 3, 5, 7 and so on.</p><div class="seo-faq-q">How do I print spaces and stars on the same line?</div><p>Print the spaces first, then the stars, and only start a new line after both. In Python you can multiply strings, for example &quot; &quot; * 3.</p><div class="seo-faq-q">Why must there be no trailing spaces?</div><p>The output is compared line by line, so extra spaces after the last star would make a correct picture count as wrong. Only print leading spaces.</p>
+
+  <h2>More coding problems</h2>
+  <ul class="related-list"><li><a href="inverted-star-triangle.html">#62 Inverted Star Triangle</a><span class="badge easy">Easy</span></li><li><a href="number-triangle-pattern.html">#64 Number Triangle Pattern</a><span class="badge easy">Easy</span></li><li><a href="right-triangle-star-pattern.html">#61 Right Triangle Star Pattern</a><span class="badge easy">Easy</span></li></ul>
+  <p><a class="seo-btn" href="./#problems">All coding problems →</a></p>
+</main>
+
+<!-- ══ RESULT (same look as the main typing test) ══ -->
+<div class="result-overlay" id="result-overlay" hidden>
+  <div id="result" role="dialog" aria-modal="true" aria-label="Your typing result">
+    <button type="button" class="result-x" id="r-close" aria-label="Close result">✕</button>
+    <div class="result-layout">
+      <div class="result-stats-panel">
+        <div class="main-stat" id="r-wpm"></div>
+        <div class="stat" id="r-raw"></div>
+        <div class="stat" id="r-acc"></div>
+        <div class="stat" id="r-cons"></div>
+      </div>
+      <div class="result-chart-panel">
+        <div class="tip-box"><strong>MISSION TIP:</strong> <span id="tip-text"></span></div>
+        <canvas id="rocket-chart" role="img" aria-label="Graph of your WPM, raw speed and burst speed per second"></canvas>
+        <div class="chart-tooltip" id="chart-tooltip" hidden>
+          <div class="tt-sec" id="ctt-sec"></div>
+          <div class="tt-row"><span class="tt-dot" style="background:#ff2244"></span>errors <b id="ctt-errors" style="color:#ff2244"></b></div>
+          <div class="tt-row"><span class="tt-dot" style="background:#ffd700"></span>wpm <b id="ctt-wpm" style="color:#ffd700"></b></div>
+          <div class="tt-row"><span class="tt-dot" style="background:#00e6cc"></span>raw <b id="ctt-raw" style="color:#00e6cc"></b></div>
+          <div class="tt-row"><span class="tt-dot" style="background:#ff9900"></span>burst <b id="ctt-burst" style="color:#ff9900"></b></div>
+        </div>
+      </div>
+    </div>
+    <div class="result-bottom-row">
+      <div class="result-meta-box"><div class="rmb-label">TEST TYPE</div><div class="rmb-value" id="r-type">code</div><div class="rmb-sub" id="r-sub"></div></div>
+      <div class="result-buttons">
+        <button type="button" class="btn-gold" id="r-retry">RETRY</button>
+        <a class="btn-ghost" id="r-next" href="./" hidden>NEXT PROBLEM →</a>
+        <a class="btn-ghost" href="./#problems">ALL PROBLEMS</a>
+      </div>
+      <div class="result-meta-group">
+        <div class="result-meta-box"><div class="rmb-label">TIME</div><div class="rmb-value" id="r-time">00:00</div></div>
+        <div class="result-meta-box"><div class="rmb-label">ERRORS</div><div class="rmb-value" id="r-errors">0</div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script type="application/json" id="rp-data">{"id": 63, "title": "Star Pyramid Pattern", "file": "star-pyramid-pattern.html", "difficulty": "Easy", "topic": "Patterns", "sol": "sol/063.json?v=4"}</script>
+<script defer src="coding-core.js?v=4"></script>
+<script defer src="code-typing.js?v=5"></script>
+</body>
+</html>

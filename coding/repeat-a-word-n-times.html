@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Repeat a Word N Times in Python, Java, C++ &amp; More | Rocket Typing</title>
+<meta name="description" content="Print a word n times on one line separated by spaces in 13 languages – Python, Java, C++, C, JavaScript, Go and more. Loops, join() and list repetition.">
+<meta name="keywords" content="repeat a word n times, repeat string n times in python, print string n times in java, repeat string c++, for loop practice, string repetition, join list of strings">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<link rel="canonical" href="https://www.rockettyping.com/coding/repeat-a-word-n-times">
+<meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Repeat a Word N Times in Python, Java, C++ &amp; More | Rocket Typing">
+<meta property="og:description" content="Print a word n times on one line separated by spaces in 13 languages – Python, Java, C++, C, JavaScript, Go and more. Loops, join() and list repetition.">
+<meta property="og:url" content="https://www.rockettyping.com/coding/repeat-a-word-n-times">
+<meta property="og:image" content="https://www.rockettyping.com/images/og-banner.webp">
+<meta property="og:site_name" content="Rocket Typing">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Repeat a Word N Times in Python, Java, C++ &amp; More | Rocket Typing">
+<meta name="twitter:description" content="Print a word n times on one line separated by spaces in 13 languages – Python, Java, C++, C, JavaScript, Go and more. Loops, join() and list repetition.">
+<meta name="twitter:image" content="https://www.rockettyping.com/images/og-banner.webp">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Repeat a Word N Times — Typing Practice in 13 Languages",
+  "description": "Print a word n times on one line separated by spaces in 13 languages – Python, Java, C++, C, JavaScript, Go and more. Loops, join() and list repetition.",
+  "educationalLevel": "Beginner",
+  "learningResourceType": "Typing exercise",
+  "teaches": "Repeat a Word N Times in 13 programming languages",
+  "inLanguage": "en",
+  "isAccessibleForFree": false,
+  "isPartOf": {
+    "@type": "Course",
+    "name": "Coding Practice with Typing Speed Test",
+    "url": "https://www.rockettyping.com/coding/"
+  },
+  "provider": {
+    "@type": "Organization",
+    "name": "Rocket Typing",
+    "sameAs": "https://www.rockettyping.com"
+  },
+  "url": "https://www.rockettyping.com/coding/repeat-a-word-n-times"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How do you repeat a string n times in Python?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Multiply it: \"ab\" * 3 gives \"ababab\". For a word repeated with spaces in between, multiply a list instead — [word] * n — and join it with \" \".join(...)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do you print a word n times with spaces in Java or C++?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Use a for loop from 0 to n-1 and print a space before every copy except the first (if i > 0). This avoids a trailing space at the end of the line."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why use join() instead of a loop with +?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "join() builds the final string in one pass and never leaves a trailing space, which would make the output differ from the expected line."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.rockettyping.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Coding Practice",
+      "item": "https://www.rockettyping.com/coding/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Repeat a Word N Times",
+      "item": "https://www.rockettyping.com/coding/repeat-a-word-n-times"
+    }
+  ]
+}
+</script>
+<link rel="icon" type="image/png" sizes="32x32" href="../images/favicon-32.webp">
+<link rel="icon" type="image/png" sizes="16x16" href="../images/favicon-16.webp">
+<link rel="apple-touch-icon" href="../images/logo-192.webp">
+<meta name="theme-color" content="#0a0a23">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link id="font-css" rel="stylesheet" media="print" href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;500;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;500;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap"></noscript>
+<link rel="stylesheet" href="coding.css?v=5">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-136SVFZRDF"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-136SVFZRDF');</script>
+<script type="text/javascript" async="async" data-noptimize="1" data-cfasync="false" src="//scripts.scriptwrapper.com/tags/31b6b722-d3b7-49a8-acd3-2264f19c9dc5.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#seo-content">Skip to the article</a>
+<nav class="nav" aria-label="Main">
+  <a href="/" class="nav-logo"><span class="rocket" aria-hidden="true">🚀</span>Rocket<span>Typing</span></a>
+  <div class="nav-links">
+    <a href="/" class="nav-btn">⌨️ Typing Test</a>
+    <a href="./#dashboard" class="nav-btn">Dashboard</a>
+    <a href="./#problems" class="nav-btn active">Problems</a>
+    <a href="./#profile" class="nav-btn">Profile</a>
+  </div>
+</nav>
+
+<div id="app">
+  <div id="view-workspace" class="view active">
+    <!-- Left: problem description -->
+    <div class="workspace-sidebar">
+      <div class="sidebar-tabs" role="tablist">
+        <button type="button" class="sidebar-tab active" role="tab" aria-selected="true" data-tab="desc">Description</button>
+        <button type="button" class="sidebar-tab" role="tab" aria-selected="false" data-tab="notes">Notes</button>
+        <button type="button" class="sidebar-tab" role="tab" aria-selected="false" data-tab="hint">Hint</button>
+      </div>
+      <div class="sidebar-content" id="sidebar-desc">
+<div class="prob-meta"><h1>#4 Repeat a Word N Times</h1><span class="badge easy">Easy</span><span class="meta-pill">🏷 Strings</span><span class="meta-pill prem-pill">🔒 Premium</span><button type="button" class="bm-btn" id="bm-btn">🔖 Bookmark</button></div><div class="prob-section"><h2>Problem Statement</h2><div class="prob-text">You are given a word and a number <code>n</code>. Print the word exactly <code>n</code> times, each occurrence separated by a single space, all on one line.</div></div><div class="prob-section"><h2>Input Format</h2><div class="prob-text">• First line: a string (the word to repeat)<br>• Second line: an integer <code>n</code> (the number of times to repeat it)</div></div><div class="prob-section"><h2>Output Format</h2><div class="prob-text">Print the word <code>n</code> times on a single line, separated by spaces.</div></div><div class="prob-section"><h2>Constraints</h2><div class="prob-text">• 1 ≤ n ≤ 20<br>• The word contains only printable characters.<br>• The word length is between 1 and 30 characters.</div></div><div class="prob-section"><h2>Sample Input</h2><div class="io-box">Hello
+4</div></div><div class="prob-section"><h2>Sample Output</h2><div class="io-box">Hello Hello Hello Hello</div></div><div class="prob-section"><h2>Explanation</h2><div class="prob-text">The word <code>Hello</code> repeated 4 times, each separated by a space.</div></div>
+      </div>
+      <div class="sidebar-content" id="sidebar-notes" hidden>
+        <textarea id="notes-area" class="notes-area" maxlength="5000" aria-label="Your notes" placeholder="Write your personal notes for this problem…"></textarea>
+      </div>
+      <div class="sidebar-content" id="sidebar-hint" hidden>
+        <div class="hint-box">In Python, you can use string repetition: <code>(word + &quot; &quot;) * n</code>, then strip the trailing space. Or use <code>&quot; &quot;.join([word] * n)</code>.</div>
+      </div>
+      <div class="prob-nav">
+        <a id="nav-prev" href="./" hidden>← Prev</a>
+        <span id="nav-pos"></span>
+        <a id="nav-next" href="./" hidden>Next →</a>
+      </div>
+    </div>
+
+    <!-- Right: typing practice -->
+    <div class="workspace-main">
+      <div class="editor-toolbar" id="toolbar" hidden>
+        <div id="toolbar-controls" hidden>
+          <select class="lang-select" id="lang-select" aria-label="Programming language"></select>
+          <select class="lang-select method-select" id="method-select" aria-label="Solution method" hidden></select>
+          <button type="button" class="editor-btn" id="reset-btn" title="Back to the walkthrough">↺ Reset</button>
+          <span class="meta-line" id="meta-line"></span>
+        </div>
+        <div class="toolbar-spacer"></div>
+        <span class="wpm-live" id="wpm-live" aria-live="off">0 WPM</span>
+        <span class="timer-display" id="timer">00:00</span>
+      </div>
+
+      <div class="stage">
+        <!-- checking subscription -->
+        <div class="gate" id="gate-checking" hidden>
+          <div class="gate-card" role="status"><div class="gate-spin"></div><p>Checking your subscription…</p></div>
+        </div>
+
+        <!-- locked (problems 2+ without Premium) -->
+        <div class="gate" id="gate-locked" >
+          <div class="gate-card">
+            <div class="lock" aria-hidden="true">🔒</div>
+            <h2>Problem #4 is a Premium problem</h2>
+            <p>Problem #1 is free to try. Subscribe to unlock all 100 coding problems — every language, every solution, with line-by-line walkthroughs.</p>
+            <ul>
+              <li>✅ 100 problems in concept order</li>
+              <li>✅ 13 languages · 1,500+ solutions</li>
+              <li>✅ WPM, accuracy, consistency &amp; graph for every run</li>
+            </ul>
+            <div><button type="button" class="btn-gold" id="upgrade-btn">🚀 Subscribe to unlock</button></div>
+            <p class="small" id="gate-note">Already subscribed? <a class="seo-link" href="/">Log in on the main page</a> and come back.</p>
+          </div>
+        </div>
+
+        <!-- practice -->
+        <div id="practice" hidden>
+          <div class="pv-wrap" id="preview-wrap">
+            <div class="pv-body" id="preview-body" aria-label="Walkthrough">Loading…</div>
+            <div class="pv-actions">
+              <button type="button" class="btn-gold" id="start-btn">⌨️ Start typing</button>
+              <span class="pv-hint">Read the walkthrough, then start. Press <kbd>Enter</kbd> to begin.</span>
+            </div>
+          </div>
+          <div class="tp-wrap" id="typing-wrap" hidden>
+            <div class="tp-box" id="tp-box">
+              <div class="tp-bar-wrap"><div class="tp-bar" id="tp-bar"></div></div>
+              <div class="tp-text" id="tp-text" aria-label="Code to type"></div>
+              <textarea id="tp-input" class="tp-input" aria-label="Type the code shown" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" inputmode="text" enterkeyhint="enter"></textarea>
+              <div class="tp-focus-hint">Tap or click here and start typing</div>
+            </div>
+            <div class="tp-bottom">
+              <span class="tp-help">Indentation and blank lines are filled in for you. Wrong key? The cursor waits for the right one. <kbd>Esc</kbd> restarts.</span>
+              <button type="button" class="editor-btn" id="tp-restart">↻ Restart</button>
+              <button type="button" class="editor-btn" id="tp-new">☰ Walkthrough</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div><!-- #app -->
+
+<main class="seo-content" id="seo-content">
+  <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="./">Coding Practice</a> / Repeat a Word N Times</nav>
+
+  <h2>About this problem: Repeat a Word N Times</h2>
+  <p>Given a word and a number <code>n</code>, print the word <code>n</code> times on one line with a single space between the copies. It combines reading input, converting a number, looping or repeating, and building the output without a trailing space.</p><p>Python offers four approaches (list repetition with <code>join()</code>, <code>print(*list)</code>, a loop and a generator), while Java, C, C++, Go and C# use a <code>for</code> loop and the other languages use built-in repeat helpers.</p>
+  <div class="seo-facts">
+    <span class="badge easy">Easy</span>
+    <span class="meta-pill">🏷 Strings</span>
+    <span class="meta-pill">13 languages</span>
+    <span class="meta-pill">16 reference solutions</span>
+  </div>
+  <div class="lang-chips"><span class="meta-pill">Python</span><span class="meta-pill">JavaScript</span><span class="meta-pill">Java</span><span class="meta-pill">C++</span><span class="meta-pill">C</span><span class="meta-pill">TypeScript</span><span class="meta-pill">Go</span><span class="meta-pill">Rust</span><span class="meta-pill">Kotlin</span><span class="meta-pill">Swift</span><span class="meta-pill">PHP</span><span class="meta-pill">C#</span><span class="meta-pill">Ruby</span></div>
+
+  <h2>Repeat a Word N Times — solutions in 13 languages</h2>
+<details class="seo-lang" open>
+<summary><h3>Repeat a Word N Times in Python — 4 solutions</h3></summary>
+<h4>&quot; &quot;.join() with list repetition</h4>
+<pre><code class="language-python">word = input()
+n = int(input())
+print(&quot; &quot;.join([word] * n))</code></pre>
+<ol class="seo-explain"><li>Reads the word to repeat from input.</li><li>Reads how many times to repeat it, as an integer n.</li><li>Builds a list with word repeated n times, joins them with spaces, and prints the result.</li></ol>
+<p class="seo-more">+ 3 more Python solutions to type with a Premium account.</p>
+</details>
+<details class="seo-lang">
+<summary><h3>Repeat a Word N Times in JavaScript — 1 solution</h3></summary>
+<h4>Array fill + join</h4>
+<pre><code class="language-javascript">const lines = require(&quot;fs&quot;).readFileSync(0, &quot;utf8&quot;).split(&quot;\n&quot;);
+const word = lines[0];
+const n = parseInt(lines[1]);
+console.log(Array(n).fill(word).join(&quot; &quot;));</code></pre>
+<ol class="seo-explain"><li>Reads all input and splits it into lines.</li><li>Stores the word.</li><li>Converts the count to an integer.</li><li>Builds an array of n copies and joins them with spaces.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Repeat a Word N Times in Java — 1 solution</h3></summary>
+<h4>for loop</h4>
+<pre><code class="language-java">import java.util.Scanner;
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String word = sc.next();
+        int n = sc.nextInt();
+        for (int i = 0; i &lt; n; i++) {
+            if (i &gt; 0) System.out.print(&quot; &quot;);
+            System.out.print(word);
+        }
+        System.out.println();
+    }
+}</code></pre>
+<ol class="seo-explain"><li>Imports a class from Java&#x27;s standard library.</li><li>Every Java program lives inside a class.</li><li>main is where the program starts running.</li><li>Creates a Scanner that reads standard input.</li><li>Reads the word.</li><li>Reads how many times to repeat it.</li><li>Repeats n times.</li><li>Prints a space before every copy except the first.</li><li>Prints the word.</li><li>Ends the line.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Repeat a Word N Times in C++ — 1 solution</h3></summary>
+<h4>for loop</h4>
+<pre><code class="language-cpp">#include &lt;iostream&gt;
+#include &lt;string&gt;
+using namespace std;
+int main() {
+    string word;
+    int n;
+    cin &gt;&gt; word &gt;&gt; n;
+    for (int i = 0; i &lt; n; i++) {
+        if (i &gt; 0) cout &lt;&lt; &quot; &quot;;
+        cout &lt;&lt; word;
+    }
+    cout &lt;&lt; endl;
+    return 0;
+}</code></pre>
+<ol class="seo-explain"><li>Includes a standard C++ header.</li><li>Includes a standard C++ header.</li><li>Lets us write cin/cout/string without the std:: prefix.</li><li>main is where the program starts running.</li><li>Holds the word.</li><li>Holds the repeat count.</li><li>Reads both values.</li><li>Repeats n times.</li><li>Prints a space before every copy except the first.</li><li>Prints the word.</li><li>Ends the line.</li><li>Tells the operating system the program finished successfully.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Repeat a Word N Times in C — 1 solution</h3></summary>
+<h4>for loop</h4>
+<pre><code class="language-c">#include &lt;stdio.h&gt;
+int main() {
+    char word[100];
+    int n;
+    scanf(&quot;%s %d&quot;, word, &amp;n);
+    for (int i = 0; i &lt; n; i++) {
+        if (i &gt; 0) printf(&quot; &quot;);
+        printf(&quot;%s&quot;, word);
+    }
+    printf(&quot;\n&quot;);
+    return 0;
+}</code></pre>
+<ol class="seo-explain"><li>Includes a standard C header.</li><li>main is where the program starts running.</li><li>Holds the word.</li><li>Holds the repeat count.</li><li>Reads both values.</li><li>Repeats n times.</li><li>Prints a space before every copy except the first.</li><li>Prints the word.</li><li>Ends the line.</li><li>Tells the operating system the program finished successfully.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Repeat a Word N Times in TypeScript — 1 solution</h3></summary>
+<h4>Array fill + join</h4>
+<pre><code class="language-typescript">const lines: string[] = require(&quot;fs&quot;).readFileSync(0, &quot;utf8&quot;).split(&quot;\n&quot;);
+const word: string = lines[0];
+const n: number = parseInt(lines[1]);
+console.log(Array(n).fill(word).join(&quot; &quot;));</code></pre>
+<ol class="seo-explain"><li>Reads all input and splits it into an array of line strings.</li><li>Stores the word.</li><li>Converts the count to a number.</li><li>Builds an array of n copies and joins them with spaces.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Repeat a Word N Times in Go — 1 solution</h3></summary>
+<h4>for loop</h4>
+<pre><code class="language-go">package main
+import &quot;fmt&quot;
+func main() {
+    var word string
+    var n int
+    fmt.Scan(&amp;word, &amp;n)
+    for i := 0; i &lt; n; i++ {
+        if i &gt; 0 {
+            fmt.Print(&quot; &quot;)
+        }
+        fmt.Print(word)
+    }
+    fmt.Println()
+}</code></pre>
+<ol class="seo-explain"><li>Every Go program starts in package main.</li><li>Imports a standard-library package.</li><li>main is where the program starts running.</li><li>Holds the word.</li><li>Holds the repeat count.</li><li>Reads both values.</li><li>Repeats n times.</li><li>Prints a space before every copy except the first.</li><li>Prints the word.</li><li>Ends the line.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Repeat a Word N Times in Rust — 1 solution</h3></summary>
+<h4>vec! + join</h4>
+<pre><code class="language-rust">use std::io::{self, Read};
+fn main() {
+    let mut text = String::new();
+    io::stdin().read_to_string(&amp;mut text).unwrap();
+    let mut it = text.split_whitespace();
+    let word = it.next().unwrap();
+    let n: usize = it.next().unwrap().parse().unwrap();
+    let words = vec![word; n];
+    println!(&quot;{}&quot;, words.join(&quot; &quot;));
+}</code></pre>
+<ol class="seo-explain"><li>Brings the input/output tools into scope.</li><li>main is where the program starts running.</li><li>Creates an empty String to hold the input.</li><li>Reads everything from standard input.</li><li>Splits the input into whitespace-separated tokens.</li><li>Takes the word.</li><li>Parses the repeat count.</li><li>Creates a vector with n copies of the word.</li><li>Joins the copies with spaces and prints them.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Repeat a Word N Times in Kotlin — 1 solution</h3></summary>
+<h4>List + joinToString</h4>
+<pre><code class="language-kotlin">fun main() {
+    val word = readLine()!!.trim()
+    val n = readLine()!!.trim().toInt()
+    println(List(n) { word }.joinToString(&quot; &quot;))
+}</code></pre>
+<ol class="seo-explain"><li>main is where the program starts running.</li><li>Reads the word.</li><li>Reads the repeat count.</li><li>Builds a list of n copies and joins them with spaces.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Repeat a Word N Times in Swift — 1 solution</h3></summary>
+<h4>Array(repeating:) + joined</h4>
+<pre><code class="language-swift">let word = readLine()!
+let n = Int(readLine()!)!
+print(Array(repeating: word, count: n).joined(separator: &quot; &quot;))</code></pre>
+<ol class="seo-explain"><li>Reads the word.</li><li>Reads the repeat count.</li><li>Builds an array of n copies and joins them with spaces.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Repeat a Word N Times in PHP — 1 solution</h3></summary>
+<h4>array_fill + implode</h4>
+<pre><code class="language-php">&lt;?php
+$word = trim(fgets(STDIN));
+$n = (int) trim(fgets(STDIN));
+echo implode(&quot; &quot;, array_fill(0, $n, $word)), &quot;\n&quot;;</code></pre>
+<ol class="seo-explain"><li>Opens PHP mode.</li><li>Reads the word.</li><li>Reads the repeat count.</li><li>Builds an array of n copies and joins them with spaces.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Repeat a Word N Times in C# — 1 solution</h3></summary>
+<h4>string.Join</h4>
+<pre><code class="language-csharp">using System;
+class Program {
+    static void Main() {
+        string word = Console.ReadLine();
+        int n = int.Parse(Console.ReadLine());
+        string[] parts = new string[n];
+        for (int i = 0; i &lt; n; i++) {
+            parts[i] = word;
+        }
+        Console.WriteLine(string.Join(&quot; &quot;, parts));
+    }
+}</code></pre>
+<ol class="seo-explain"><li>Imports the System namespace (Console, Math, ...).</li><li>Every C# program lives inside a class.</li><li>Main is where the program starts running.</li><li>Reads the word.</li><li>Reads the repeat count.</li><li>Creates an array with room for n words.</li><li>Repeats n times.</li><li>Stores a copy of the word.</li><li>Joins the copies with spaces and prints them.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Repeat a Word N Times in Ruby — 1 solution</h3></summary>
+<h4>Array * n + join</h4>
+<pre><code class="language-ruby">word = gets.chomp
+n = gets.to_i
+puts ([word] * n).join(&quot; &quot;)</code></pre>
+<ol class="seo-explain"><li>Reads the word.</li><li>Reads the repeat count.</li><li>Repeats a one-item array n times, then joins with spaces.</li></ol>
+</details>
+
+  <h2>How to practise this problem</h2>
+  <p>Rocket Typing turns every coding problem into typing practice. Pick your language and method above the editor, read the line-by-line walkthrough, then type the solution. Nothing is compiled or run — when you finish, you get your <b>WPM, raw speed, accuracy and consistency</b> plus the rocket graph, just like the main typing test.</p>
+
+  <h2>Frequently asked questions</h2>
+  <div class="seo-faq-q">How do you repeat a string n times in Python?</div><p>Multiply it: &quot;ab&quot; * 3 gives &quot;ababab&quot;. For a word repeated with spaces in between, multiply a list instead — [word] * n — and join it with &quot; &quot;.join(...).</p><div class="seo-faq-q">How do you print a word n times with spaces in Java or C++?</div><p>Use a for loop from 0 to n-1 and print a space before every copy except the first (if i &gt; 0). This avoids a trailing space at the end of the line.</p><div class="seo-faq-q">Why use join() instead of a loop with +?</div><p>join() builds the final string in one pass and never leaves a trailing space, which would make the output differ from the expected line.</p>
+
+  <h2>More coding problems</h2>
+  <ul class="related-list"><li><a href="concatenate-two-strings.html">#3 Concatenate Two Strings</a><span class="badge easy">Easy</span></li><li><a href="find-length-of-a-string.html">#5 Find the Length of a String</a><span class="badge easy">Easy</span></li><li><a href="print-first-character-of-a-string.html">#6 Print the First Character of a String</a><span class="badge easy">Easy</span></li><li><a href="remove-last-character-of-a-string.html">#7 Remove the Last Character of a String</a><span class="badge easy">Easy</span></li><li><a href="alternate-characters-of-a-string.html">#12 Alternate Letters From Second Character</a><span class="badge easy">Easy</span></li><li><a href="check-if-string-is-a-digit.html">#13 Check If Input Is a Digit</a><span class="badge easy">Easy</span></li></ul>
+  <p><a class="seo-btn" href="./#problems">All coding problems →</a></p>
+</main>
+
+<!-- ══ RESULT (same look as the main typing test) ══ -->
+<div class="result-overlay" id="result-overlay" hidden>
+  <div id="result" role="dialog" aria-modal="true" aria-label="Your typing result">
+    <button type="button" class="result-x" id="r-close" aria-label="Close result">✕</button>
+    <div class="result-layout">
+      <div class="result-stats-panel">
+        <div class="main-stat" id="r-wpm"></div>
+        <div class="stat" id="r-raw"></div>
+        <div class="stat" id="r-acc"></div>
+        <div class="stat" id="r-cons"></div>
+      </div>
+      <div class="result-chart-panel">
+        <div class="tip-box"><strong>MISSION TIP:</strong> <span id="tip-text"></span></div>
+        <canvas id="rocket-chart" role="img" aria-label="Graph of your WPM, raw speed and burst speed per second"></canvas>
+        <div class="chart-tooltip" id="chart-tooltip" hidden>
+          <div class="tt-sec" id="ctt-sec"></div>
+          <div class="tt-row"><span class="tt-dot" style="background:#ff2244"></span>errors <b id="ctt-errors" style="color:#ff2244"></b></div>
+          <div class="tt-row"><span class="tt-dot" style="background:#ffd700"></span>wpm <b id="ctt-wpm" style="color:#ffd700"></b></div>
+          <div class="tt-row"><span class="tt-dot" style="background:#00e6cc"></span>raw <b id="ctt-raw" style="color:#00e6cc"></b></div>
+          <div class="tt-row"><span class="tt-dot" style="background:#ff9900"></span>burst <b id="ctt-burst" style="color:#ff9900"></b></div>
+        </div>
+      </div>
+    </div>
+    <div class="result-bottom-row">
+      <div class="result-meta-box"><div class="rmb-label">TEST TYPE</div><div class="rmb-value" id="r-type">code</div><div class="rmb-sub" id="r-sub"></div></div>
+      <div class="result-buttons">
+        <button type="button" class="btn-gold" id="r-retry">RETRY</button>
+        <a class="btn-ghost" id="r-next" href="./" hidden>NEXT PROBLEM →</a>
+        <a class="btn-ghost" href="./#problems">ALL PROBLEMS</a>
+      </div>
+      <div class="result-meta-group">
+        <div class="result-meta-box"><div class="rmb-label">TIME</div><div class="rmb-value" id="r-time">00:00</div></div>
+        <div class="result-meta-box"><div class="rmb-label">ERRORS</div><div class="rmb-value" id="r-errors">0</div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script type="application/json" id="rp-data">{"id": 4, "title": "Repeat a Word N Times", "file": "repeat-a-word-n-times.html", "difficulty": "Easy", "topic": "Strings", "sol": "sol/004.json?v=4"}</script>
+<script defer src="coding-core.js?v=4"></script>
+<script defer src="code-typing.js?v=5"></script>
+</body>
+</html>

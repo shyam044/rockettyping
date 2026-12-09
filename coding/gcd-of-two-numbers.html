@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GCD of Two Numbers in Python, Java, C++ &amp; More | Rocket Typing</title>
+<meta name="description" content="Find the greatest common divisor of two numbers using Euclid&#x27;s algorithm in 13 languages - Python, Java, C++, JavaScript, Go and more.">
+<meta name="keywords" content="gcd of two numbers, gcd in python, gcd in java, gcd program in c++, greatest common divisor, euclidean algorithm, hcf of two numbers">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<link rel="canonical" href="https://www.rockettyping.com/coding/gcd-of-two-numbers">
+<meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta property="og:type" content="article">
+<meta property="og:title" content="GCD of Two Numbers in Python, Java, C++ &amp; More | Rocket Typing">
+<meta property="og:description" content="Find the greatest common divisor of two numbers using Euclid&#x27;s algorithm in 13 languages - Python, Java, C++, JavaScript, Go and more.">
+<meta property="og:url" content="https://www.rockettyping.com/coding/gcd-of-two-numbers">
+<meta property="og:image" content="https://www.rockettyping.com/images/og-banner.webp">
+<meta property="og:site_name" content="Rocket Typing">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="GCD of Two Numbers in Python, Java, C++ &amp; More | Rocket Typing">
+<meta name="twitter:description" content="Find the greatest common divisor of two numbers using Euclid&#x27;s algorithm in 13 languages - Python, Java, C++, JavaScript, Go and more.">
+<meta name="twitter:image" content="https://www.rockettyping.com/images/og-banner.webp">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "GCD of Two Numbers — Typing Practice in 13 Languages",
+  "description": "Find the greatest common divisor of two numbers using Euclid's algorithm in 13 languages - Python, Java, C++, JavaScript, Go and more.",
+  "educationalLevel": "Intermediate",
+  "learningResourceType": "Typing exercise",
+  "teaches": "GCD of Two Numbers in 13 programming languages",
+  "inLanguage": "en",
+  "isAccessibleForFree": false,
+  "isPartOf": {
+    "@type": "Course",
+    "name": "Coding Practice with Typing Speed Test",
+    "url": "https://www.rockettyping.com/coding/"
+  },
+  "provider": {
+    "@type": "Organization",
+    "name": "Rocket Typing",
+    "sameAs": "https://www.rockettyping.com"
+  },
+  "url": "https://www.rockettyping.com/coding/gcd-of-two-numbers"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How does Euclid's algorithm work?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It relies on the fact that gcd(a, b) equals gcd(b, a % b). Repeating this shrinks the numbers until the remainder is 0, and the last non-zero number is the GCD."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is GCD the same as HCF?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Greatest common divisor (GCD) and highest common factor (HCF) are two names for the same value."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the GCD of a number and 1?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It is always 1, because 1 is the only common divisor. Coprime numbers are exactly the pairs whose GCD is 1."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.rockettyping.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Coding Practice",
+      "item": "https://www.rockettyping.com/coding/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "GCD of Two Numbers",
+      "item": "https://www.rockettyping.com/coding/gcd-of-two-numbers"
+    }
+  ]
+}
+</script>
+<link rel="icon" type="image/png" sizes="32x32" href="../images/favicon-32.webp">
+<link rel="icon" type="image/png" sizes="16x16" href="../images/favicon-16.webp">
+<link rel="apple-touch-icon" href="../images/logo-192.webp">
+<meta name="theme-color" content="#0a0a23">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link id="font-css" rel="stylesheet" media="print" href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;500;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;500;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap"></noscript>
+<link rel="stylesheet" href="coding.css?v=5">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-136SVFZRDF"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-136SVFZRDF');</script>
+<script type="text/javascript" async="async" data-noptimize="1" data-cfasync="false" src="//scripts.scriptwrapper.com/tags/31b6b722-d3b7-49a8-acd3-2264f19c9dc5.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#seo-content">Skip to the article</a>
+<nav class="nav" aria-label="Main">
+  <a href="/" class="nav-logo"><span class="rocket" aria-hidden="true">🚀</span>Rocket<span>Typing</span></a>
+  <div class="nav-links">
+    <a href="/" class="nav-btn">⌨️ Typing Test</a>
+    <a href="./#dashboard" class="nav-btn">Dashboard</a>
+    <a href="./#problems" class="nav-btn active">Problems</a>
+    <a href="./#profile" class="nav-btn">Profile</a>
+  </div>
+</nav>
+
+<div id="app">
+  <div id="view-workspace" class="view active">
+    <!-- Left: problem description -->
+    <div class="workspace-sidebar">
+      <div class="sidebar-tabs" role="tablist">
+        <button type="button" class="sidebar-tab active" role="tab" aria-selected="true" data-tab="desc">Description</button>
+        <button type="button" class="sidebar-tab" role="tab" aria-selected="false" data-tab="notes">Notes</button>
+        <button type="button" class="sidebar-tab" role="tab" aria-selected="false" data-tab="hint">Hint</button>
+      </div>
+      <div class="sidebar-content" id="sidebar-desc">
+<div class="prob-meta"><h1>#54 GCD of Two Numbers</h1><span class="badge medium">Medium</span><span class="meta-pill">🏷 Loops</span><span class="meta-pill prem-pill">🔒 Premium</span><button type="button" class="bm-btn" id="bm-btn">🔖 Bookmark</button></div><div class="prob-section"><h2>Problem Statement</h2><div class="prob-text">You are given two positive integers. Print their <b>greatest common divisor (GCD)</b>: the largest positive integer that divides both numbers exactly.</div></div><div class="prob-section"><h2>Input Format</h2><div class="prob-text">Two integers on two separate lines.<br>• First line: integer <code>a</code><br>• Second line: integer <code>b</code></div></div><div class="prob-section"><h2>Output Format</h2><div class="prob-text">A single integer: the GCD of <code>a</code> and <code>b</code>.</div></div><div class="prob-section"><h2>Constraints</h2><div class="prob-text">• 1 ≤ a, b ≤ 10^9</div></div><div class="prob-section"><h2>Sample Input</h2><div class="io-box">12
+18</div></div><div class="prob-section"><h2>Sample Output</h2><div class="io-box">6</div></div><div class="prob-section"><h2>Explanation</h2><div class="prob-text">The common divisors of 12 and 18 are 1, 2, 3 and 6. The greatest is 6.</div></div>
+      </div>
+      <div class="sidebar-content" id="sidebar-notes" hidden>
+        <textarea id="notes-area" class="notes-area" maxlength="5000" aria-label="Your notes" placeholder="Write your personal notes for this problem…"></textarea>
+      </div>
+      <div class="sidebar-content" id="sidebar-hint" hidden>
+        <div class="hint-box">Euclid: while <code>b</code> is not zero, replace <code>(a, b)</code> with <code>(b, a % b)</code>.</div>
+      </div>
+      <div class="prob-nav">
+        <a id="nav-prev" href="./" hidden>← Prev</a>
+        <span id="nav-pos"></span>
+        <a id="nav-next" href="./" hidden>Next →</a>
+      </div>
+    </div>
+
+    <!-- Right: typing practice -->
+    <div class="workspace-main">
+      <div class="editor-toolbar" id="toolbar" hidden>
+        <div id="toolbar-controls" hidden>
+          <select class="lang-select" id="lang-select" aria-label="Programming language"></select>
+          <select class="lang-select method-select" id="method-select" aria-label="Solution method" hidden></select>
+          <button type="button" class="editor-btn" id="reset-btn" title="Back to the walkthrough">↺ Reset</button>
+          <span class="meta-line" id="meta-line"></span>
+        </div>
+        <div class="toolbar-spacer"></div>
+        <span class="wpm-live" id="wpm-live" aria-live="off">0 WPM</span>
+        <span class="timer-display" id="timer">00:00</span>
+      </div>
+
+      <div class="stage">
+        <!-- checking subscription -->
+        <div class="gate" id="gate-checking" hidden>
+          <div class="gate-card" role="status"><div class="gate-spin"></div><p>Checking your subscription…</p></div>
+        </div>
+
+        <!-- locked (problems 2+ without Premium) -->
+        <div class="gate" id="gate-locked" >
+          <div class="gate-card">
+            <div class="lock" aria-hidden="true">🔒</div>
+            <h2>Problem #54 is a Premium problem</h2>
+            <p>Problem #1 is free to try. Subscribe to unlock all 100 coding problems — every language, every solution, with line-by-line walkthroughs.</p>
+            <ul>
+              <li>✅ 100 problems in concept order</li>
+              <li>✅ 13 languages · 1,500+ solutions</li>
+              <li>✅ WPM, accuracy, consistency &amp; graph for every run</li>
+            </ul>
+            <div><button type="button" class="btn-gold" id="upgrade-btn">🚀 Subscribe to unlock</button></div>
+            <p class="small" id="gate-note">Already subscribed? <a class="seo-link" href="/">Log in on the main page</a> and come back.</p>
+          </div>
+        </div>
+
+        <!-- practice -->
+        <div id="practice" hidden>
+          <div class="pv-wrap" id="preview-wrap">
+            <div class="pv-body" id="preview-body" aria-label="Walkthrough">Loading…</div>
+            <div class="pv-actions">
+              <button type="button" class="btn-gold" id="start-btn">⌨️ Start typing</button>
+              <span class="pv-hint">Read the walkthrough, then start. Press <kbd>Enter</kbd> to begin.</span>
+            </div>
+          </div>
+          <div class="tp-wrap" id="typing-wrap" hidden>
+            <div class="tp-box" id="tp-box">
+              <div class="tp-bar-wrap"><div class="tp-bar" id="tp-bar"></div></div>
+              <div class="tp-text" id="tp-text" aria-label="Code to type"></div>
+              <textarea id="tp-input" class="tp-input" aria-label="Type the code shown" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" inputmode="text" enterkeyhint="enter"></textarea>
+              <div class="tp-focus-hint">Tap or click here and start typing</div>
+            </div>
+            <div class="tp-bottom">
+              <span class="tp-help">Indentation and blank lines are filled in for you. Wrong key? The cursor waits for the right one. <kbd>Esc</kbd> restarts.</span>
+              <button type="button" class="editor-btn" id="tp-restart">↻ Restart</button>
+              <button type="button" class="editor-btn" id="tp-new">☰ Walkthrough</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div><!-- #app -->
+
+<main class="seo-content" id="seo-content">
+  <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="./">Coding Practice</a> / GCD of Two Numbers</nav>
+
+  <h2>About this problem: GCD of Two Numbers</h2>
+  <p>The greatest common divisor (GCD) of two numbers is the largest number that divides both without a remainder. For example, the GCD of 12 and 18 is 6.</p><p>Euclid&#x27;s algorithm finds it quickly: replace the pair <code>(a, b)</code> with <code>(b, a % b)</code> until <code>b</code> becomes zero. Python also ships <code>math.gcd</code>, and a slower but simple method counts down from the smaller number.</p>
+  <div class="seo-facts">
+    <span class="badge medium">Medium</span>
+    <span class="meta-pill">🏷 Loops</span>
+    <span class="meta-pill">13 languages</span>
+    <span class="meta-pill">15 reference solutions</span>
+  </div>
+  <div class="lang-chips"><span class="meta-pill">Python</span><span class="meta-pill">JavaScript</span><span class="meta-pill">Java</span><span class="meta-pill">C++</span><span class="meta-pill">C</span><span class="meta-pill">TypeScript</span><span class="meta-pill">Go</span><span class="meta-pill">Rust</span><span class="meta-pill">Kotlin</span><span class="meta-pill">Swift</span><span class="meta-pill">PHP</span><span class="meta-pill">C#</span><span class="meta-pill">Ruby</span></div>
+
+  <h2>GCD of Two Numbers — solutions in 13 languages</h2>
+<details class="seo-lang" open>
+<summary><h3>GCD of Two Numbers in Python — 3 solutions</h3></summary>
+<h4>Euclid loop</h4>
+<pre><code class="language-python">a = int(input())
+b = int(input())
+while b != 0:
+    a, b = b, a % b
+print(a)</code></pre>
+<ol class="seo-explain"><li>Repeat until the remainder becomes zero.</li><li>Replace the pair with (b, remainder).</li><li>The last non-zero value is the GCD.</li></ol>
+<p class="seo-more">+ 2 more Python solutions to type with a Premium account.</p>
+</details>
+<details class="seo-lang">
+<summary><h3>GCD of Two Numbers in JavaScript — 1 solution</h3></summary>
+<h4>Euclid loop</h4>
+<pre><code class="language-javascript">const lines = require(&quot;fs&quot;).readFileSync(0, &quot;utf8&quot;).split(&quot;\n&quot;);
+let a = parseInt(lines[0]);
+let b = parseInt(lines[1]);
+while (b !== 0) {
+    const t = b;
+    b = a % b;
+    a = t;
+}
+console.log(a);</code></pre>
+<ol class="seo-explain"><li>Repeat until the remainder becomes zero.</li><li>Remember b before it changes.</li><li>The new b is the remainder.</li><li>The new a is the old b.</li><li>The last non-zero value is the GCD.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>GCD of Two Numbers in Java — 1 solution</h3></summary>
+<h4>Euclid loop</h4>
+<pre><code class="language-java">import java.util.Scanner;
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        long a = sc.nextLong();
+        long b = sc.nextLong();
+        while (b != 0) {
+            long t = b;
+            b = a % b;
+            a = t;
+        }
+        System.out.println(a);
+    }
+}</code></pre>
+<ol class="seo-explain"><li>Repeat until the remainder becomes zero.</li><li>Remember b before it changes.</li><li>The new b is the remainder.</li><li>The new a is the old b.</li><li>The last non-zero value is the GCD.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>GCD of Two Numbers in C++ — 1 solution</h3></summary>
+<h4>Euclid loop</h4>
+<pre><code class="language-cpp">#include &lt;iostream&gt;
+using namespace std;
+int main() {
+    long long a, b;
+    cin &gt;&gt; a &gt;&gt; b;
+    while (b != 0) {
+        long long t = b;
+        b = a % b;
+        a = t;
+    }
+    cout &lt;&lt; a &lt;&lt; endl;
+    return 0;
+}</code></pre>
+<ol class="seo-explain"><li>Repeat until the remainder becomes zero.</li><li>Remember b before it changes.</li><li>The new b is the remainder.</li><li>The new a is the old b.</li><li>The last non-zero value is the GCD.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>GCD of Two Numbers in C — 1 solution</h3></summary>
+<h4>Euclid loop</h4>
+<pre><code class="language-c">#include &lt;stdio.h&gt;
+int main() {
+    long long a, b;
+    scanf(&quot;%lld %lld&quot;, &amp;a, &amp;b);
+    while (b != 0) {
+        long long t = b;
+        b = a % b;
+        a = t;
+    }
+    printf(&quot;%lld\n&quot;, a);
+    return 0;
+}</code></pre>
+<ol class="seo-explain"><li>Repeat until the remainder becomes zero.</li><li>Remember b before it changes.</li><li>The new b is the remainder.</li><li>The new a is the old b.</li><li>The last non-zero value is the GCD.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>GCD of Two Numbers in TypeScript — 1 solution</h3></summary>
+<h4>Euclid loop</h4>
+<pre><code class="language-typescript">const lines: string[] = require(&quot;fs&quot;).readFileSync(0, &quot;utf8&quot;).split(&quot;\n&quot;);
+let a: number = parseInt(lines[0]);
+let b: number = parseInt(lines[1]);
+while (b !== 0) {
+    const t: number = b;
+    b = a % b;
+    a = t;
+}
+console.log(a);</code></pre>
+<ol class="seo-explain"><li>Repeat until the remainder becomes zero.</li><li>Remember b before it changes.</li><li>The new b is the remainder.</li><li>The new a is the old b.</li><li>The last non-zero value is the GCD.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>GCD of Two Numbers in Go — 1 solution</h3></summary>
+<h4>Euclid loop</h4>
+<pre><code class="language-go">package main
+import &quot;fmt&quot;
+func main() {
+    var a, b int
+    fmt.Scan(&amp;a, &amp;b)
+    for b != 0 {
+        a, b = b, a%b
+    }
+    fmt.Println(a)
+}</code></pre>
+<ol class="seo-explain"><li>Repeat until the remainder becomes zero.</li><li>Replace the pair with (b, remainder).</li><li>The last non-zero value is the GCD.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>GCD of Two Numbers in Rust — 1 solution</h3></summary>
+<h4>Euclid loop</h4>
+<pre><code class="language-rust">use std::io::{self, Read};
+fn main() {
+    let mut text = String::new();
+    io::stdin().read_to_string(&amp;mut text).unwrap();
+    let mut it = text.split_whitespace();
+    let mut a: u64 = it.next().unwrap().parse().unwrap();
+    let mut b: u64 = it.next().unwrap().parse().unwrap();
+    while b != 0 {
+        let t = b;
+        b = a % b;
+        a = t;
+    }
+    println!(&quot;{}&quot;, a);
+}</code></pre>
+<ol class="seo-explain"><li>Repeat until the remainder becomes zero.</li><li>Remember b before it changes.</li><li>The new b is the remainder.</li><li>The new a is the old b.</li><li>The last non-zero value is the GCD.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>GCD of Two Numbers in Kotlin — 1 solution</h3></summary>
+<h4>Euclid loop</h4>
+<pre><code class="language-kotlin">fun main() {
+    var a = readLine()!!.trim().toLong()
+    var b = readLine()!!.trim().toLong()
+    while (b != 0L) {
+        val t = b
+        b = a % b
+        a = t
+    }
+    println(a)
+}</code></pre>
+<ol class="seo-explain"><li>Repeat until the remainder becomes zero.</li><li>Remember b before it changes.</li><li>The new b is the remainder.</li><li>The new a is the old b.</li><li>The last non-zero value is the GCD.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>GCD of Two Numbers in Swift — 1 solution</h3></summary>
+<h4>Euclid loop</h4>
+<pre><code class="language-swift">var a = Int(readLine()!)!
+var b = Int(readLine()!)!
+while b != 0 {
+    let t = b
+    b = a % b
+    a = t
+}
+print(a)</code></pre>
+<ol class="seo-explain"><li>Repeat until the remainder becomes zero.</li><li>Remember b before it changes.</li><li>The new b is the remainder.</li><li>The new a is the old b.</li><li>The last non-zero value is the GCD.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>GCD of Two Numbers in PHP — 1 solution</h3></summary>
+<h4>Euclid loop</h4>
+<pre><code class="language-php">&lt;?php
+$a = (int) trim(fgets(STDIN));
+$b = (int) trim(fgets(STDIN));
+while ($b != 0) {
+    $t = $b;
+    $b = $a % $b;
+    $a = $t;
+}
+echo $a, &quot;\n&quot;;</code></pre>
+<ol class="seo-explain"><li>Repeat until the remainder becomes zero.</li><li>Remember b before it changes.</li><li>The new b is the remainder.</li><li>The new a is the old b.</li><li>The last non-zero value is the GCD.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>GCD of Two Numbers in C# — 1 solution</h3></summary>
+<h4>Euclid loop</h4>
+<pre><code class="language-csharp">using System;
+class Program {
+    static void Main() {
+        long a = long.Parse(Console.ReadLine());
+        long b = long.Parse(Console.ReadLine());
+        while (b != 0) {
+            long t = b;
+            b = a % b;
+            a = t;
+        }
+        Console.WriteLine(a);
+    }
+}</code></pre>
+<ol class="seo-explain"><li>Repeat until the remainder becomes zero.</li><li>Remember b before it changes.</li><li>The new b is the remainder.</li><li>The new a is the old b.</li><li>The last non-zero value is the GCD.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>GCD of Two Numbers in Ruby — 1 solution</h3></summary>
+<h4>Euclid loop</h4>
+<pre><code class="language-ruby">a = gets.to_i
+b = gets.to_i
+while b != 0
+  a, b = b, a % b
+end
+puts a</code></pre>
+<ol class="seo-explain"><li>Repeat until the remainder becomes zero.</li><li>Replace the pair with (b, remainder).</li><li>The last non-zero value is the GCD.</li></ol>
+</details>
+
+  <h2>How to practise this problem</h2>
+  <p>Rocket Typing turns every coding problem into typing practice. Pick your language and method above the editor, read the line-by-line walkthrough, then type the solution. Nothing is compiled or run — when you finish, you get your <b>WPM, raw speed, accuracy and consistency</b> plus the rocket graph, just like the main typing test.</p>
+
+  <h2>Frequently asked questions</h2>
+  <div class="seo-faq-q">How does Euclid&#x27;s algorithm work?</div><p>It relies on the fact that gcd(a, b) equals gcd(b, a % b). Repeating this shrinks the numbers until the remainder is 0, and the last non-zero number is the GCD.</p><div class="seo-faq-q">Is GCD the same as HCF?</div><p>Yes. Greatest common divisor (GCD) and highest common factor (HCF) are two names for the same value.</p><div class="seo-faq-q">What is the GCD of a number and 1?</div><p>It is always 1, because 1 is the only common divisor. Coprime numbers are exactly the pairs whose GCD is 1.</p>
+
+  <h2>More coding problems</h2>
+  <ul class="related-list"><li><a href="check-prime-number.html">#53 Check Prime Number</a><span class="badge easy">Easy</span></li><li><a href="lcm-of-two-numbers.html">#55 LCM of Two Numbers</a><span class="badge medium">Medium</span></li><li><a href="print-numbers-from-1-to-n.html">#11 Print N Numbers</a><span class="badge easy">Easy</span></li><li><a href="sum-of-1-to-n.html">#43 Sum of 1 to N</a><span class="badge easy">Easy</span></li><li><a href="multiplication-table.html">#44 Multiplication Table</a><span class="badge easy">Easy</span></li><li><a href="factorial-of-a-number.html">#45 Factorial of a Number</a><span class="badge easy">Easy</span></li><li><a href="even-numbers-up-to-n.html">#46 Even Numbers Up To N</a><span class="badge easy">Easy</span></li><li><a href="sum-of-digits.html">#47 Sum of Digits</a><span class="badge easy">Easy</span></li></ul>
+  <p><a class="seo-btn" href="./#problems">All coding problems →</a></p>
+</main>
+
+<!-- ══ RESULT (same look as the main typing test) ══ -->
+<div class="result-overlay" id="result-overlay" hidden>
+  <div id="result" role="dialog" aria-modal="true" aria-label="Your typing result">
+    <button type="button" class="result-x" id="r-close" aria-label="Close result">✕</button>
+    <div class="result-layout">
+      <div class="result-stats-panel">
+        <div class="main-stat" id="r-wpm"></div>
+        <div class="stat" id="r-raw"></div>
+        <div class="stat" id="r-acc"></div>
+        <div class="stat" id="r-cons"></div>
+      </div>
+      <div class="result-chart-panel">
+        <div class="tip-box"><strong>MISSION TIP:</strong> <span id="tip-text"></span></div>
+        <canvas id="rocket-chart" role="img" aria-label="Graph of your WPM, raw speed and burst speed per second"></canvas>
+        <div class="chart-tooltip" id="chart-tooltip" hidden>
+          <div class="tt-sec" id="ctt-sec"></div>
+          <div class="tt-row"><span class="tt-dot" style="background:#ff2244"></span>errors <b id="ctt-errors" style="color:#ff2244"></b></div>
+          <div class="tt-row"><span class="tt-dot" style="background:#ffd700"></span>wpm <b id="ctt-wpm" style="color:#ffd700"></b></div>
+          <div class="tt-row"><span class="tt-dot" style="background:#00e6cc"></span>raw <b id="ctt-raw" style="color:#00e6cc"></b></div>
+          <div class="tt-row"><span class="tt-dot" style="background:#ff9900"></span>burst <b id="ctt-burst" style="color:#ff9900"></b></div>
+        </div>
+      </div>
+    </div>
+    <div class="result-bottom-row">
+      <div class="result-meta-box"><div class="rmb-label">TEST TYPE</div><div class="rmb-value" id="r-type">code</div><div class="rmb-sub" id="r-sub"></div></div>
+      <div class="result-buttons">
+        <button type="button" class="btn-gold" id="r-retry">RETRY</button>
+        <a class="btn-ghost" id="r-next" href="./" hidden>NEXT PROBLEM →</a>
+        <a class="btn-ghost" href="./#problems">ALL PROBLEMS</a>
+      </div>
+      <div class="result-meta-group">
+        <div class="result-meta-box"><div class="rmb-label">TIME</div><div class="rmb-value" id="r-time">00:00</div></div>
+        <div class="result-meta-box"><div class="rmb-label">ERRORS</div><div class="rmb-value" id="r-errors">0</div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script type="application/json" id="rp-data">{"id": 54, "title": "GCD of Two Numbers", "file": "gcd-of-two-numbers.html", "difficulty": "Medium", "topic": "Loops", "sol": "sol/054.json?v=4"}</script>
+<script defer src="coding-core.js?v=4"></script>
+<script defer src="code-typing.js?v=5"></script>
+</body>
+</html>

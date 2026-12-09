@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Merge Two Sorted Lists in Python, Java, C++ &amp; More | Rocket Typing</title>
+<meta name="description" content="Merge Two Sorted Lists: type the solution in 13 languages — Python, Java, C++, JavaScript, Go and more — and track your WPM, accuracy and consistency.">
+<meta name="keywords" content="merge two sorted lists, merge two sorted lists in python, merge two sorted arrays in java, merge sorted arrays c++, two pointer technique, merge step of merge sort, list practice problems">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<link rel="canonical" href="https://www.rockettyping.com/coding/merge-two-sorted-lists">
+<meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Merge Two Sorted Lists in Python, Java, C++ &amp; More | Rocket Typing">
+<meta property="og:description" content="Merge Two Sorted Lists: type the solution in 13 languages — Python, Java, C++, JavaScript, Go and more — and track your WPM, accuracy and consistency.">
+<meta property="og:url" content="https://www.rockettyping.com/coding/merge-two-sorted-lists">
+<meta property="og:image" content="https://www.rockettyping.com/images/og-banner.webp">
+<meta property="og:site_name" content="Rocket Typing">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Merge Two Sorted Lists in Python, Java, C++ &amp; More | Rocket Typing">
+<meta name="twitter:description" content="Merge Two Sorted Lists: type the solution in 13 languages — Python, Java, C++, JavaScript, Go and more — and track your WPM, accuracy and consistency.">
+<meta name="twitter:image" content="https://www.rockettyping.com/images/og-banner.webp">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Merge Two Sorted Lists — Typing Practice in 13 Languages",
+  "description": "Merge Two Sorted Lists: type the solution in 13 languages — Python, Java, C++, JavaScript, Go and more — and track your WPM, accuracy and consistency.",
+  "educationalLevel": "Intermediate",
+  "learningResourceType": "Typing exercise",
+  "teaches": "Merge Two Sorted Lists in 13 programming languages",
+  "inLanguage": "en",
+  "isAccessibleForFree": false,
+  "isPartOf": {
+    "@type": "Course",
+    "name": "Coding Practice with Typing Speed Test",
+    "url": "https://www.rockettyping.com/coding/"
+  },
+  "provider": {
+    "@type": "Organization",
+    "name": "Rocket Typing",
+    "sameAs": "https://www.rockettyping.com"
+  },
+  "url": "https://www.rockettyping.com/coding/merge-two-sorted-lists"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How do you merge two sorted lists in Python?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Keep one index per list, repeatedly append the smaller front item and advance that index, then append whatever remains. Python can also do it with sorted(a + b) or heapq.merge(a, b)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why not just sort the combined list?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sorting works, but it takes O(n log n) time and ignores that the inputs are already sorted. The two-pointer merge takes only O(n + m) time."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What happens when one list runs out first?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The remaining items of the other list are already sorted and all larger than what was taken, so they are simply copied to the end."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.rockettyping.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Coding Practice",
+      "item": "https://www.rockettyping.com/coding/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Merge Two Sorted Lists",
+      "item": "https://www.rockettyping.com/coding/merge-two-sorted-lists"
+    }
+  ]
+}
+</script>
+<link rel="icon" type="image/png" sizes="32x32" href="../images/favicon-32.webp">
+<link rel="icon" type="image/png" sizes="16x16" href="../images/favicon-16.webp">
+<link rel="apple-touch-icon" href="../images/logo-192.webp">
+<meta name="theme-color" content="#0a0a23">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link id="font-css" rel="stylesheet" media="print" href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;500;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;500;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap"></noscript>
+<link rel="stylesheet" href="coding.css?v=5">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-136SVFZRDF"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-136SVFZRDF');</script>
+<script type="text/javascript" async="async" data-noptimize="1" data-cfasync="false" src="//scripts.scriptwrapper.com/tags/31b6b722-d3b7-49a8-acd3-2264f19c9dc5.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#seo-content">Skip to the article</a>
+<nav class="nav" aria-label="Main">
+  <a href="/" class="nav-logo"><span class="rocket" aria-hidden="true">🚀</span>Rocket<span>Typing</span></a>
+  <div class="nav-links">
+    <a href="/" class="nav-btn">⌨️ Typing Test</a>
+    <a href="./#dashboard" class="nav-btn">Dashboard</a>
+    <a href="./#problems" class="nav-btn active">Problems</a>
+    <a href="./#profile" class="nav-btn">Profile</a>
+  </div>
+</nav>
+
+<div id="app">
+  <div id="view-workspace" class="view active">
+    <!-- Left: problem description -->
+    <div class="workspace-sidebar">
+      <div class="sidebar-tabs" role="tablist">
+        <button type="button" class="sidebar-tab active" role="tab" aria-selected="true" data-tab="desc">Description</button>
+        <button type="button" class="sidebar-tab" role="tab" aria-selected="false" data-tab="notes">Notes</button>
+        <button type="button" class="sidebar-tab" role="tab" aria-selected="false" data-tab="hint">Hint</button>
+      </div>
+      <div class="sidebar-content" id="sidebar-desc">
+<div class="prob-meta"><h1>#87 Merge Two Sorted Lists</h1><span class="badge medium">Medium</span><span class="meta-pill">🏷 Lists</span><span class="meta-pill prem-pill">🔒 Premium</span><button type="button" class="bm-btn" id="bm-btn">🔖 Bookmark</button></div><div class="prob-section"><h2>Problem Statement</h2><div class="prob-text">You are given two lists of integers, each already sorted in <b>ascending order</b>. Merge them into a single list that is also sorted in ascending order and print it.<br><br>Try to solve it with the <b>two-pointer technique</b>: keep one position in each list, always take the smaller of the two current items, and move that position forward.</div></div><div class="prob-section"><h2>Input Format</h2><div class="prob-text">Two lines.<br>• Line 1: the first list, integers separated by spaces<br>• Line 2: the second list, integers separated by spaces</div></div><div class="prob-section"><h2>Output Format</h2><div class="prob-text">A single line with all numbers from both lists in ascending order, separated by single spaces.</div></div><div class="prob-section"><h2>Constraints</h2><div class="prob-text">• Each list has 1 to 20 integers<br>• -1,000 ≤ each integer ≤ 1,000<br>• Both lists are sorted in ascending order (duplicates allowed)</div></div><div class="prob-section"><h2>Sample Input</h2><div class="io-box">1 3 5
+2 4 6</div></div><div class="prob-section"><h2>Sample Output</h2><div class="io-box">1 2 3 4 5 6</div></div><div class="prob-section"><h2>Explanation</h2><div class="prob-text">Comparing the front items repeatedly gives 1, 2, 3, 4, 5, 6, which is the merged sorted list.</div></div>
+      </div>
+      <div class="sidebar-content" id="sidebar-notes" hidden>
+        <textarea id="notes-area" class="notes-area" maxlength="5000" aria-label="Your notes" placeholder="Write your personal notes for this problem…"></textarea>
+      </div>
+      <div class="sidebar-content" id="sidebar-hint" hidden>
+        <div class="hint-box">Keep two indexes, one per list. Take the smaller current item and move only that index. When one list is empty, copy the rest of the other.</div>
+      </div>
+      <div class="prob-nav">
+        <a id="nav-prev" href="./" hidden>← Prev</a>
+        <span id="nav-pos"></span>
+        <a id="nav-next" href="./" hidden>Next →</a>
+      </div>
+    </div>
+
+    <!-- Right: typing practice -->
+    <div class="workspace-main">
+      <div class="editor-toolbar" id="toolbar" hidden>
+        <div id="toolbar-controls" hidden>
+          <select class="lang-select" id="lang-select" aria-label="Programming language"></select>
+          <select class="lang-select method-select" id="method-select" aria-label="Solution method" hidden></select>
+          <button type="button" class="editor-btn" id="reset-btn" title="Back to the walkthrough">↺ Reset</button>
+          <span class="meta-line" id="meta-line"></span>
+        </div>
+        <div class="toolbar-spacer"></div>
+        <span class="wpm-live" id="wpm-live" aria-live="off">0 WPM</span>
+        <span class="timer-display" id="timer">00:00</span>
+      </div>
+
+      <div class="stage">
+        <!-- checking subscription -->
+        <div class="gate" id="gate-checking" hidden>
+          <div class="gate-card" role="status"><div class="gate-spin"></div><p>Checking your subscription…</p></div>
+        </div>
+
+        <!-- locked (problems 2+ without Premium) -->
+        <div class="gate" id="gate-locked" >
+          <div class="gate-card">
+            <div class="lock" aria-hidden="true">🔒</div>
+            <h2>Problem #87 is a Premium problem</h2>
+            <p>Problem #1 is free to try. Subscribe to unlock all 100 coding problems — every language, every solution, with line-by-line walkthroughs.</p>
+            <ul>
+              <li>✅ 100 problems in concept order</li>
+              <li>✅ 13 languages · 1,500+ solutions</li>
+              <li>✅ WPM, accuracy, consistency &amp; graph for every run</li>
+            </ul>
+            <div><button type="button" class="btn-gold" id="upgrade-btn">🚀 Subscribe to unlock</button></div>
+            <p class="small" id="gate-note">Already subscribed? <a class="seo-link" href="/">Log in on the main page</a> and come back.</p>
+          </div>
+        </div>
+
+        <!-- practice -->
+        <div id="practice" hidden>
+          <div class="pv-wrap" id="preview-wrap">
+            <div class="pv-body" id="preview-body" aria-label="Walkthrough">Loading…</div>
+            <div class="pv-actions">
+              <button type="button" class="btn-gold" id="start-btn">⌨️ Start typing</button>
+              <span class="pv-hint">Read the walkthrough, then start. Press <kbd>Enter</kbd> to begin.</span>
+            </div>
+          </div>
+          <div class="tp-wrap" id="typing-wrap" hidden>
+            <div class="tp-box" id="tp-box">
+              <div class="tp-bar-wrap"><div class="tp-bar" id="tp-bar"></div></div>
+              <div class="tp-text" id="tp-text" aria-label="Code to type"></div>
+              <textarea id="tp-input" class="tp-input" aria-label="Type the code shown" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" inputmode="text" enterkeyhint="enter"></textarea>
+              <div class="tp-focus-hint">Tap or click here and start typing</div>
+            </div>
+            <div class="tp-bottom">
+              <span class="tp-help">Indentation and blank lines are filled in for you. Wrong key? The cursor waits for the right one. <kbd>Esc</kbd> restarts.</span>
+              <button type="button" class="editor-btn" id="tp-restart">↻ Restart</button>
+              <button type="button" class="editor-btn" id="tp-new">☰ Walkthrough</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div><!-- #app -->
+
+<main class="seo-content" id="seo-content">
+  <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="./">Coding Practice</a> / Merge Two Sorted Lists</nav>
+
+  <h2>About this problem: Merge Two Sorted Lists</h2>
+  <p>You are given two lists that are already sorted in ascending order and must combine them into one sorted list. The two-pointer technique does this in a single pass: compare the front items, take the smaller one and move that pointer forward.</p><p>This is exactly the merge step of merge sort, so it is one of the most reused list algorithms. It teaches you to walk through two sequences at once and to handle the leftovers when one list runs out first.</p>
+  <div class="seo-facts">
+    <span class="badge medium">Medium</span>
+    <span class="meta-pill">🏷 Lists</span>
+    <span class="meta-pill">13 languages</span>
+    <span class="meta-pill">15 reference solutions</span>
+  </div>
+  <div class="lang-chips"><span class="meta-pill">Python</span><span class="meta-pill">JavaScript</span><span class="meta-pill">Java</span><span class="meta-pill">C++</span><span class="meta-pill">C</span><span class="meta-pill">TypeScript</span><span class="meta-pill">Go</span><span class="meta-pill">Rust</span><span class="meta-pill">Kotlin</span><span class="meta-pill">Swift</span><span class="meta-pill">PHP</span><span class="meta-pill">C#</span><span class="meta-pill">Ruby</span></div>
+
+  <h2>Merge Two Sorted Lists — solutions in 13 languages</h2>
+<details class="seo-lang" open>
+<summary><h3>Merge Two Sorted Lists in Python — 3 solutions</h3></summary>
+<h4>Two pointers</h4>
+<pre><code class="language-python">a = list(map(int, input().split()))
+b = list(map(int, input().split()))
+result = []
+i = 0
+j = 0
+while i &lt; len(a) and j &lt; len(b):
+    if a[i] &lt;= b[j]:
+        result.append(a[i])
+        i += 1
+    else:
+        result.append(b[j])
+        j += 1
+result.extend(a[i:])
+result.extend(b[j:])
+print(*result)</code></pre>
+<ol class="seo-explain"><li>Reads the first sorted list.</li><li>Reads the second sorted list.</li><li>Will hold the merged list.</li><li>Pointer into the first list.</li><li>Pointer into the second list.</li><li>Continues while both lists still have unused items.</li><li>Checks which front item is smaller.</li><li>Takes the item from the first list.</li><li>Moves the first pointer forward.</li><li>Otherwise the second list has the smaller item.</li><li>Takes the item from the second list.</li><li>Moves the second pointer forward.</li><li>Adds whatever is left of the first list.</li><li>Adds whatever is left of the second list.</li><li>Prints the merged list separated by spaces.</li></ol>
+<p class="seo-more">+ 2 more Python solutions to type with a Premium account.</p>
+</details>
+<details class="seo-lang">
+<summary><h3>Merge Two Sorted Lists in JavaScript — 1 solution</h3></summary>
+<h4>Two pointers</h4>
+<pre><code class="language-javascript">const lines = require(&quot;fs&quot;).readFileSync(0, &quot;utf8&quot;).split(&quot;\n&quot;);
+const a = lines[0].trim().split(&quot; &quot;).map(Number);
+const b = lines[1].trim().split(&quot; &quot;).map(Number);
+const result = [];
+let i = 0;
+let j = 0;
+while (i &lt; a.length || j &lt; b.length) {
+    if (j === b.length || (i &lt; a.length &amp;&amp; a[i] &lt;= b[j])) {
+        result.push(a[i]);
+        i++;
+    } else {
+        result.push(b[j]);
+        j++;
+    }
+}
+console.log(result.join(&quot; &quot;));</code></pre>
+<ol class="seo-explain"><li>Reads all input and splits it into lines.</li><li>Parses the first list.</li><li>Parses the second list.</li><li>Will hold the merged list.</li><li>Pointer into the first list.</li><li>Pointer into the second list.</li><li>Continues while any item is unused.</li><li>Takes from a if b is used up or a&#x27;s item is not larger.</li><li>Adds the item from the first list.</li><li>Moves the first pointer.</li><li>Otherwise takes from the second list.</li><li>Adds the item from the second list.</li><li>Moves the second pointer.</li><li>Prints the merged list.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Merge Two Sorted Lists in Java — 1 solution</h3></summary>
+<h4>Two pointers</h4>
+<pre><code class="language-java">import java.util.Arrays;
+import java.util.Scanner;
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int[] a = Arrays.stream(sc.nextLine().trim().split(&quot; &quot;)).mapToInt(Integer::parseInt).toArray();
+        int[] b = Arrays.stream(sc.nextLine().trim().split(&quot; &quot;)).mapToInt(Integer::parseInt).toArray();
+        StringBuilder sb = new StringBuilder();
+        int i = 0;
+        int j = 0;
+        while (i &lt; a.length || j &lt; b.length) {
+            if (j == b.length || (i &lt; a.length &amp;&amp; a[i] &lt;= b[j])) {
+                sb.append(a[i]).append(&quot; &quot;);
+                i++;
+            } else {
+                sb.append(b[j]).append(&quot; &quot;);
+                j++;
+            }
+        }
+        System.out.println(sb.toString().trim());
+    }
+}</code></pre>
+<ol class="seo-explain"><li>Imports Arrays for converting the input.</li><li>Imports a class from Java&#x27;s standard library.</li><li>Every Java program lives inside a class.</li><li>main is where the program starts running.</li><li>Creates a Scanner that reads standard input.</li><li>Reads the first list.</li><li>Reads the second list.</li><li>Collects the output text.</li><li>Pointer into the first list.</li><li>Pointer into the second list.</li><li>Continues while any item is unused.</li><li>Takes from a if b is used up or a&#x27;s item is not larger.</li><li>Adds the item from the first list.</li><li>Moves the first pointer.</li><li>Otherwise takes from the second list.</li><li>Adds the item from the second list.</li><li>Moves the second pointer.</li><li>Prints the merged list without the trailing space.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Merge Two Sorted Lists in C++ — 1 solution</h3></summary>
+<h4>Two pointers</h4>
+<pre><code class="language-cpp">#include &lt;iostream&gt;
+#include &lt;sstream&gt;
+#include &lt;vector&gt;
+using namespace std;
+int main() {
+    string line;
+    int x;
+    vector&lt;int&gt; a, b;
+    getline(cin, line);
+    istringstream s1(line);
+    while (s1 &gt;&gt; x) {
+        a.push_back(x);
+    }
+    getline(cin, line);
+    istringstream s2(line);
+    while (s2 &gt;&gt; x) {
+        b.push_back(x);
+    }
+    size_t i = 0, j = 0;
+    bool first = true;
+    while (i &lt; a.size() || j &lt; b.size()) {
+        int v;
+        if (j == b.size() || (i &lt; a.size() &amp;&amp; a[i] &lt;= b[j])) {
+            v = a[i++];
+        } else {
+            v = b[j++];
+        }
+        if (!first) {
+            cout &lt;&lt; &quot; &quot;;
+        }
+        cout &lt;&lt; v;
+        first = false;
+    }
+    cout &lt;&lt; endl;
+    return 0;
+}</code></pre>
+<ol class="seo-explain"><li>Includes a standard C++ header.</li><li>Includes string streams for parsing a line.</li><li>Includes the vector container.</li><li>Lets us write cin/cout/string without the std:: prefix.</li><li>main is where the program starts running.</li><li>Holds one line of input.</li><li>Holds one number while reading.</li><li>The two input lists.</li><li>Reads the first line.</li><li>Wraps it in a stream.</li><li>Reads each number.</li><li>Stores it in the first list.</li><li>Reads the second line.</li><li>Wraps it in a stream.</li><li>Reads each number.</li><li>Stores it in the second list.</li><li>Pointers into both lists.</li><li>Tracks whether a space is needed.</li><li>Continues while any item is unused.</li><li>The next item to print.</li><li>Takes from a if b is used up or a&#x27;s item is not larger.</li><li>Takes from the first list.</li><li>Otherwise takes from the second list.</li><li>Takes from the second list.</li><li>Checks whether this is not the first item.</li><li>Prints a separating space.</li><li>Prints the item.</li><li>Later items need a space.</li><li>Ends the output line.</li><li>Tells the operating system the program finished successfully.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Merge Two Sorted Lists in C — 1 solution</h3></summary>
+<h4>Two pointers</h4>
+<pre><code class="language-c">#include &lt;stdio.h&gt;
+#include &lt;stdlib.h&gt;
+#include &lt;string.h&gt;
+int main() {
+    char line[1000];
+    int a[50], b[50];
+    int n = 0, m = 0;
+    fgets(line, 1000, stdin);
+    for (char *t = strtok(line, &quot; \n&quot;); t; t = strtok(NULL, &quot; \n&quot;)) {
+        a[n++] = atoi(t);
+    }
+    fgets(line, 1000, stdin);
+    for (char *t = strtok(line, &quot; \n&quot;); t; t = strtok(NULL, &quot; \n&quot;)) {
+        b[m++] = atoi(t);
+    }
+    int i = 0, j = 0;
+    while (i &lt; n || j &lt; m) {
+        int v;
+        if (j == m || (i &lt; n &amp;&amp; a[i] &lt;= b[j])) {
+            v = a[i++];
+        } else {
+            v = b[j++];
+        }
+        printf(&quot;%d&quot;, v);
+        if (i &lt; n || j &lt; m) {
+            printf(&quot; &quot;);
+        }
+    }
+    printf(&quot;\n&quot;);
+    return 0;
+}</code></pre>
+<ol class="seo-explain"><li>Includes a standard C header.</li><li>Includes atoi.</li><li>Includes strtok.</li><li>main is where the program starts running.</li><li>Holds one line of input.</li><li>The two input lists.</li><li>Number of items in each list.</li><li>Reads the first line.</li><li>Splits the line into tokens.</li><li>Converts each token and stores it.</li><li>Reads the second line.</li><li>Splits the line into tokens.</li><li>Converts each token and stores it.</li><li>Pointers into both lists.</li><li>Continues while any item is unused.</li><li>The next item to print.</li><li>Takes from a if b is used up or a&#x27;s item is not larger.</li><li>Takes from the first list.</li><li>Otherwise takes from the second list.</li><li>Takes from the second list.</li><li>Prints the item.</li><li>Checks whether more items follow.</li><li>Prints a separating space.</li><li>Ends the output line.</li><li>Tells the operating system the program finished successfully.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Merge Two Sorted Lists in TypeScript — 1 solution</h3></summary>
+<h4>Two pointers</h4>
+<pre><code class="language-typescript">const lines: string[] = require(&quot;fs&quot;).readFileSync(0, &quot;utf8&quot;).split(&quot;\n&quot;);
+const a: number[] = lines[0].trim().split(&quot; &quot;).map(Number);
+const b: number[] = lines[1].trim().split(&quot; &quot;).map(Number);
+const result: number[] = [];
+let i: number = 0;
+let j: number = 0;
+while (i &lt; a.length || j &lt; b.length) {
+    if (j === b.length || (i &lt; a.length &amp;&amp; a[i] &lt;= b[j])) {
+        result.push(a[i]);
+        i++;
+    } else {
+        result.push(b[j]);
+        j++;
+    }
+}
+console.log(result.join(&quot; &quot;));</code></pre>
+<ol class="seo-explain"><li>Reads all input and splits it into lines.</li><li>Parses the first list.</li><li>Parses the second list.</li><li>Will hold the merged list.</li><li>Pointer into the first list.</li><li>Pointer into the second list.</li><li>Continues while any item is unused.</li><li>Takes from a if b is used up or a&#x27;s item is not larger.</li><li>Adds the item from the first list.</li><li>Moves the first pointer.</li><li>Otherwise takes from the second list.</li><li>Adds the item from the second list.</li><li>Moves the second pointer.</li><li>Prints the merged list.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Merge Two Sorted Lists in Go — 1 solution</h3></summary>
+<h4>Two pointers</h4>
+<pre><code class="language-go">package main
+import (
+    &quot;bufio&quot;
+    &quot;fmt&quot;
+    &quot;os&quot;
+    &quot;strconv&quot;
+    &quot;strings&quot;
+)
+func readList(sc *bufio.Scanner) []int {
+    sc.Scan()
+    var list []int
+    for _, f := range strings.Fields(sc.Text()) {
+        n, _ := strconv.Atoi(f)
+        list = append(list, n)
+    }
+    return list
+}
+func main() {
+    sc := bufio.NewScanner(os.Stdin)
+    a := readList(sc)
+    b := readList(sc)
+    var result []string
+    i, j := 0, 0
+    for i &lt; len(a) || j &lt; len(b) {
+        if j == len(b) || (i &lt; len(a) &amp;&amp; a[i] &lt;= b[j]) {
+            result = append(result, strconv.Itoa(a[i]))
+            i++
+        } else {
+            result = append(result, strconv.Itoa(b[j]))
+            j++
+        }
+    }
+    fmt.Println(strings.Join(result, &quot; &quot;))
+}</code></pre>
+<ol class="seo-explain"><li>Every Go program starts in package main.</li><li>Imports standard-library packages.</li><li>Gives us a line reader.</li><li>Gives us printing.</li><li>Gives us standard input.</li><li>Gives us number conversion.</li><li>Gives us string helpers.</li><li>Reads one line as a list of ints.</li><li>Reads the line.</li><li>The list being built.</li><li>Goes through each word of the line.</li><li>Converts it to an int.</li><li>Adds it to the list.</li><li>Gives the list back.</li><li>main is where the program starts running.</li><li>Creates a scanner over standard input.</li><li>Reads the first list.</li><li>Reads the second list.</li><li>Collects the output words.</li><li>Pointers into both lists.</li><li>Continues while any item is unused.</li><li>Takes from a if b is used up or a&#x27;s item is not larger.</li><li>Adds the item from the first list.</li><li>Moves the first pointer.</li><li>Otherwise takes from the second list.</li><li>Adds the item from the second list.</li><li>Moves the second pointer.</li><li>Prints the merged list.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Merge Two Sorted Lists in Rust — 1 solution</h3></summary>
+<h4>Two pointers</h4>
+<pre><code class="language-rust">use std::io::{self, Read};
+fn main() {
+    let mut text = String::new();
+    io::stdin().read_to_string(&amp;mut text).unwrap();
+    let mut lines = text.lines();
+    let a: Vec&lt;i32&gt; = lines.next().unwrap().split_whitespace().map(|x| x.parse().unwrap()).collect();
+    let b: Vec&lt;i32&gt; = lines.next().unwrap().split_whitespace().map(|x| x.parse().unwrap()).collect();
+    let mut result: Vec&lt;String&gt; = Vec::new();
+    let mut i = 0;
+    let mut j = 0;
+    while i &lt; a.len() || j &lt; b.len() {
+        if j == b.len() || (i &lt; a.len() &amp;&amp; a[i] &lt;= b[j]) {
+            result.push(a[i].to_string());
+            i += 1;
+        } else {
+            result.push(b[j].to_string());
+            j += 1;
+        }
+    }
+    println!(&quot;{}&quot;, result.join(&quot; &quot;));
+}</code></pre>
+<ol class="seo-explain"><li>Brings the input/output tools into scope.</li><li>main is where the program starts running.</li><li>Creates an empty String to hold the input.</li><li>Reads everything from standard input.</li><li>Splits the input into lines.</li><li>Reads the first list.</li><li>Reads the second list.</li><li>Collects the output words.</li><li>Pointer into the first list.</li><li>Pointer into the second list.</li><li>Continues while any item is unused.</li><li>Takes from a if b is used up or a&#x27;s item is not larger.</li><li>Adds the item from the first list.</li><li>Moves the first pointer.</li><li>Otherwise takes from the second list.</li><li>Adds the item from the second list.</li><li>Moves the second pointer.</li><li>Prints the merged list.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Merge Two Sorted Lists in Kotlin — 1 solution</h3></summary>
+<h4>Two pointers</h4>
+<pre><code class="language-kotlin">fun main() {
+    val a = readLine()!!.trim().split(&quot; &quot;).map { it.toInt() }
+    val b = readLine()!!.trim().split(&quot; &quot;).map { it.toInt() }
+    val result = mutableListOf&lt;Int&gt;()
+    var i = 0
+    var j = 0
+    while (i &lt; a.size || j &lt; b.size) {
+        if (j == b.size || (i &lt; a.size &amp;&amp; a[i] &lt;= b[j])) {
+            result.add(a[i])
+            i++
+        } else {
+            result.add(b[j])
+            j++
+        }
+    }
+    println(result.joinToString(&quot; &quot;))
+}</code></pre>
+<ol class="seo-explain"><li>main is where the program starts running.</li><li>Reads the first list.</li><li>Reads the second list.</li><li>Will hold the merged list.</li><li>Pointer into the first list.</li><li>Pointer into the second list.</li><li>Continues while any item is unused.</li><li>Takes from a if b is used up or a&#x27;s item is not larger.</li><li>Adds the item from the first list.</li><li>Moves the first pointer.</li><li>Otherwise takes from the second list.</li><li>Adds the item from the second list.</li><li>Moves the second pointer.</li><li>Prints the merged list.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Merge Two Sorted Lists in Swift — 1 solution</h3></summary>
+<h4>Two pointers</h4>
+<pre><code class="language-swift">let a = readLine()!.split(separator: &quot; &quot;).map { Int($0)! }
+let b = readLine()!.split(separator: &quot; &quot;).map { Int($0)! }
+var result: [Int] = []
+var i = 0
+var j = 0
+while i &lt; a.count || j &lt; b.count {
+    if j == b.count || (i &lt; a.count &amp;&amp; a[i] &lt;= b[j]) {
+        result.append(a[i])
+        i += 1
+    } else {
+        result.append(b[j])
+        j += 1
+    }
+}
+print(result.map { String($0) }.joined(separator: &quot; &quot;))</code></pre>
+<ol class="seo-explain"><li>Reads the first list.</li><li>Reads the second list.</li><li>Will hold the merged list.</li><li>Pointer into the first list.</li><li>Pointer into the second list.</li><li>Continues while any item is unused.</li><li>Takes from a if b is used up or a&#x27;s item is not larger.</li><li>Adds the item from the first list.</li><li>Moves the first pointer.</li><li>Otherwise takes from the second list.</li><li>Adds the item from the second list.</li><li>Moves the second pointer.</li><li>Prints the merged list.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Merge Two Sorted Lists in PHP — 1 solution</h3></summary>
+<h4>Two pointers</h4>
+<pre><code class="language-php">&lt;?php
+$a = array_map(&quot;intval&quot;, explode(&quot; &quot;, trim(fgets(STDIN))));
+$b = array_map(&quot;intval&quot;, explode(&quot; &quot;, trim(fgets(STDIN))));
+$result = [];
+$i = 0;
+$j = 0;
+while ($i &lt; count($a) || $j &lt; count($b)) {
+    if ($j == count($b) || ($i &lt; count($a) &amp;&amp; $a[$i] &lt;= $b[$j])) {
+        $result[] = $a[$i];
+        $i++;
+    } else {
+        $result[] = $b[$j];
+        $j++;
+    }
+}
+echo implode(&quot; &quot;, $result), &quot;\n&quot;;</code></pre>
+<ol class="seo-explain"><li>Opens PHP mode.</li><li>Reads the first list.</li><li>Reads the second list.</li><li>Will hold the merged list.</li><li>Pointer into the first list.</li><li>Pointer into the second list.</li><li>Continues while any item is unused.</li><li>Takes from a if b is used up or a&#x27;s item is not larger.</li><li>Adds the item from the first list.</li><li>Moves the first pointer.</li><li>Otherwise takes from the second list.</li><li>Adds the item from the second list.</li><li>Moves the second pointer.</li><li>Prints the merged list.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Merge Two Sorted Lists in C# — 1 solution</h3></summary>
+<h4>Two pointers</h4>
+<pre><code class="language-csharp">using System;
+using System.Collections.Generic;
+using System.Linq;
+class Program {
+    static void Main() {
+        int[] a = Console.ReadLine().Trim().Split(&#x27; &#x27;).Select(s =&gt; int.Parse(s)).ToArray();
+        int[] b = Console.ReadLine().Trim().Split(&#x27; &#x27;).Select(s =&gt; int.Parse(s)).ToArray();
+        List&lt;int&gt; result = new List&lt;int&gt;();
+        int i = 0;
+        int j = 0;
+        while (i &lt; a.Length || j &lt; b.Length) {
+            if (j == b.Length || (i &lt; a.Length &amp;&amp; a[i] &lt;= b[j])) {
+                result.Add(a[i]);
+                i++;
+            } else {
+                result.Add(b[j]);
+                j++;
+            }
+        }
+        Console.WriteLine(string.Join(&quot; &quot;, result));
+    }
+}</code></pre>
+<ol class="seo-explain"><li>Imports the System namespace (Console, Math, ...).</li><li>Imports List.</li><li>Imports LINQ helpers such as Select.</li><li>Every C# program lives inside a class.</li><li>Main is where the program starts running.</li><li>Reads the first list.</li><li>Reads the second list.</li><li>Will hold the merged list.</li><li>Pointer into the first list.</li><li>Pointer into the second list.</li><li>Continues while any item is unused.</li><li>Takes from a if b is used up or a&#x27;s item is not larger.</li><li>Adds the item from the first list.</li><li>Moves the first pointer.</li><li>Otherwise takes from the second list.</li><li>Adds the item from the second list.</li><li>Moves the second pointer.</li><li>Prints the merged list.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Merge Two Sorted Lists in Ruby — 1 solution</h3></summary>
+<h4>Two pointers</h4>
+<pre><code class="language-ruby">a = gets.split.map(&amp;:to_i)
+b = gets.split.map(&amp;:to_i)
+result = []
+i = 0
+j = 0
+while i &lt; a.length || j &lt; b.length
+  if j == b.length || (i &lt; a.length &amp;&amp; a[i] &lt;= b[j])
+    result &lt;&lt; a[i]
+    i += 1
+  else
+    result &lt;&lt; b[j]
+    j += 1
+  end
+end
+puts result.join(&quot; &quot;)</code></pre>
+<ol class="seo-explain"><li>Reads the first list.</li><li>Reads the second list.</li><li>Will hold the merged list.</li><li>Pointer into the first list.</li><li>Pointer into the second list.</li><li>Continues while any item is unused.</li><li>Takes from a if b is used up or a&#x27;s item is not larger.</li><li>Adds the item from the first list.</li><li>Moves the first pointer.</li><li>Otherwise takes from the second list.</li><li>Adds the item from the second list.</li><li>Moves the second pointer.</li><li>Prints the merged list.</li></ol>
+</details>
+
+  <h2>How to practise this problem</h2>
+  <p>Rocket Typing turns every coding problem into typing practice. Pick your language and method above the editor, read the line-by-line walkthrough, then type the solution. Nothing is compiled or run — when you finish, you get your <b>WPM, raw speed, accuracy and consistency</b> plus the rocket graph, just like the main typing test.</p>
+
+  <h2>Frequently asked questions</h2>
+  <div class="seo-faq-q">How do you merge two sorted lists in Python?</div><p>Keep one index per list, repeatedly append the smaller front item and advance that index, then append whatever remains. Python can also do it with sorted(a + b) or heapq.merge(a, b).</p><div class="seo-faq-q">Why not just sort the combined list?</div><p>Sorting works, but it takes O(n log n) time and ignores that the inputs are already sorted. The two-pointer merge takes only O(n + m) time.</p><div class="seo-faq-q">What happens when one list runs out first?</div><p>The remaining items of the other list are already sorted and all larger than what was taken, so they are simply copied to the end.</p>
+
+  <h2>More coding problems</h2>
+  <ul class="related-list"><li><a href="frequency-of-list-elements.html">#86 Frequency of List Elements</a><span class="badge medium">Medium</span></li><li><a href="rotate-list-left-by-k.html">#88 Rotate a List Left by K</a><span class="badge medium">Medium</span></li><li><a href="increment-second-element-of-a-list.html">#20 Increment Second List Element</a><span class="badge easy">Easy</span></li><li><a href="sum-of-list-elements.html">#77 Sum of List Elements</a><span class="badge easy">Easy</span></li><li><a href="largest-element-in-a-list.html">#78 Largest Element in a List</a><span class="badge easy">Easy</span></li><li><a href="smallest-element-in-a-list.html">#79 Smallest Element in a List</a><span class="badge easy">Easy</span></li><li><a href="reverse-a-list.html">#80 Reverse a List</a><span class="badge easy">Easy</span></li><li><a href="sort-a-list.html">#81 Sort a List</a><span class="badge easy">Easy</span></li></ul>
+  <p><a class="seo-btn" href="./#problems">All coding problems →</a></p>
+</main>
+
+<!-- ══ RESULT (same look as the main typing test) ══ -->
+<div class="result-overlay" id="result-overlay" hidden>
+  <div id="result" role="dialog" aria-modal="true" aria-label="Your typing result">
+    <button type="button" class="result-x" id="r-close" aria-label="Close result">✕</button>
+    <div class="result-layout">
+      <div class="result-stats-panel">
+        <div class="main-stat" id="r-wpm"></div>
+        <div class="stat" id="r-raw"></div>
+        <div class="stat" id="r-acc"></div>
+        <div class="stat" id="r-cons"></div>
+      </div>
+      <div class="result-chart-panel">
+        <div class="tip-box"><strong>MISSION TIP:</strong> <span id="tip-text"></span></div>
+        <canvas id="rocket-chart" role="img" aria-label="Graph of your WPM, raw speed and burst speed per second"></canvas>
+        <div class="chart-tooltip" id="chart-tooltip" hidden>
+          <div class="tt-sec" id="ctt-sec"></div>
+          <div class="tt-row"><span class="tt-dot" style="background:#ff2244"></span>errors <b id="ctt-errors" style="color:#ff2244"></b></div>
+          <div class="tt-row"><span class="tt-dot" style="background:#ffd700"></span>wpm <b id="ctt-wpm" style="color:#ffd700"></b></div>
+          <div class="tt-row"><span class="tt-dot" style="background:#00e6cc"></span>raw <b id="ctt-raw" style="color:#00e6cc"></b></div>
+          <div class="tt-row"><span class="tt-dot" style="background:#ff9900"></span>burst <b id="ctt-burst" style="color:#ff9900"></b></div>
+        </div>
+      </div>
+    </div>
+    <div class="result-bottom-row">
+      <div class="result-meta-box"><div class="rmb-label">TEST TYPE</div><div class="rmb-value" id="r-type">code</div><div class="rmb-sub" id="r-sub"></div></div>
+      <div class="result-buttons">
+        <button type="button" class="btn-gold" id="r-retry">RETRY</button>
+        <a class="btn-ghost" id="r-next" href="./" hidden>NEXT PROBLEM →</a>
+        <a class="btn-ghost" href="./#problems">ALL PROBLEMS</a>
+      </div>
+      <div class="result-meta-group">
+        <div class="result-meta-box"><div class="rmb-label">TIME</div><div class="rmb-value" id="r-time">00:00</div></div>
+        <div class="result-meta-box"><div class="rmb-label">ERRORS</div><div class="rmb-value" id="r-errors">0</div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script type="application/json" id="rp-data">{"id": 87, "title": "Merge Two Sorted Lists", "file": "merge-two-sorted-lists.html", "difficulty": "Medium", "topic": "Lists", "sol": "sol/087.json?v=4"}</script>
+<script defer src="coding-core.js?v=4"></script>
+<script defer src="code-typing.js?v=5"></script>
+</body>
+</html>

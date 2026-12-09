@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Remove Duplicates from a List in Python, Java, C++ &amp; More | Rocket Typing</title>
+<meta name="description" content="Remove Duplicates from a List: type the solution in 13 languages — Python, Java, C++, JavaScript, Go and more — and track your WPM, accuracy and consistency.">
+<meta name="keywords" content="remove duplicates from a list, remove duplicates from list python, remove duplicates from array java, remove duplicate elements c++, unique elements preserve order, dedupe list">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<link rel="canonical" href="https://www.rockettyping.com/coding/remove-duplicates-from-a-list">
+<meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Remove Duplicates from a List in Python, Java, C++ &amp; More | Rocket Typing">
+<meta property="og:description" content="Remove Duplicates from a List: type the solution in 13 languages — Python, Java, C++, JavaScript, Go and more — and track your WPM, accuracy and consistency.">
+<meta property="og:url" content="https://www.rockettyping.com/coding/remove-duplicates-from-a-list">
+<meta property="og:image" content="https://www.rockettyping.com/images/og-banner.webp">
+<meta property="og:site_name" content="Rocket Typing">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Remove Duplicates from a List in Python, Java, C++ &amp; More | Rocket Typing">
+<meta name="twitter:description" content="Remove Duplicates from a List: type the solution in 13 languages — Python, Java, C++, JavaScript, Go and more — and track your WPM, accuracy and consistency.">
+<meta name="twitter:image" content="https://www.rockettyping.com/images/og-banner.webp">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Remove Duplicates from a List — Typing Practice in 13 Languages",
+  "description": "Remove Duplicates from a List: type the solution in 13 languages — Python, Java, C++, JavaScript, Go and more — and track your WPM, accuracy and consistency.",
+  "educationalLevel": "Intermediate",
+  "learningResourceType": "Typing exercise",
+  "teaches": "Remove Duplicates from a List in 13 programming languages",
+  "inLanguage": "en",
+  "isAccessibleForFree": false,
+  "isPartOf": {
+    "@type": "Course",
+    "name": "Coding Practice with Typing Speed Test",
+    "url": "https://www.rockettyping.com/coding/"
+  },
+  "provider": {
+    "@type": "Organization",
+    "name": "Rocket Typing",
+    "sameAs": "https://www.rockettyping.com"
+  },
+  "url": "https://www.rockettyping.com/coding/remove-duplicates-from-a-list"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How do I remove duplicates from a list in Python and keep the order?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Use list(dict.fromkeys(nums)), or loop and append each number only if it is not already in a seen set."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why not just use set(nums)?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A plain set removes duplicates but does not promise to keep the original order, so the output order may change."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is checking 'n not in result' slow?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "On a list it scans every element, which is fine for small inputs. A set makes the check much faster for big ones."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.rockettyping.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Coding Practice",
+      "item": "https://www.rockettyping.com/coding/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Remove Duplicates from a List",
+      "item": "https://www.rockettyping.com/coding/remove-duplicates-from-a-list"
+    }
+  ]
+}
+</script>
+<link rel="icon" type="image/png" sizes="32x32" href="../images/favicon-32.webp">
+<link rel="icon" type="image/png" sizes="16x16" href="../images/favicon-16.webp">
+<link rel="apple-touch-icon" href="../images/logo-192.webp">
+<meta name="theme-color" content="#0a0a23">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link id="font-css" rel="stylesheet" media="print" href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;500;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;500;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap"></noscript>
+<link rel="stylesheet" href="coding.css?v=5">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-136SVFZRDF"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-136SVFZRDF');</script>
+<script type="text/javascript" async="async" data-noptimize="1" data-cfasync="false" src="//scripts.scriptwrapper.com/tags/31b6b722-d3b7-49a8-acd3-2264f19c9dc5.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#seo-content">Skip to the article</a>
+<nav class="nav" aria-label="Main">
+  <a href="/" class="nav-logo"><span class="rocket" aria-hidden="true">🚀</span>Rocket<span>Typing</span></a>
+  <div class="nav-links">
+    <a href="/" class="nav-btn">⌨️ Typing Test</a>
+    <a href="./#dashboard" class="nav-btn">Dashboard</a>
+    <a href="./#problems" class="nav-btn active">Problems</a>
+    <a href="./#profile" class="nav-btn">Profile</a>
+  </div>
+</nav>
+
+<div id="app">
+  <div id="view-workspace" class="view active">
+    <!-- Left: problem description -->
+    <div class="workspace-sidebar">
+      <div class="sidebar-tabs" role="tablist">
+        <button type="button" class="sidebar-tab active" role="tab" aria-selected="true" data-tab="desc">Description</button>
+        <button type="button" class="sidebar-tab" role="tab" aria-selected="false" data-tab="notes">Notes</button>
+        <button type="button" class="sidebar-tab" role="tab" aria-selected="false" data-tab="hint">Hint</button>
+      </div>
+      <div class="sidebar-content" id="sidebar-desc">
+<div class="prob-meta"><h1>#84 Remove Duplicates from a List</h1><span class="badge medium">Medium</span><span class="meta-pill">🏷 Lists</span><span class="meta-pill prem-pill">🔒 Premium</span><button type="button" class="bm-btn" id="bm-btn">🔖 Bookmark</button></div><div class="prob-section"><h2>Problem Statement</h2><div class="prob-text">You are given a list of integers. Remove the duplicates so that <b>only the first occurrence</b> of each value remains, keeping the original order. Print the result on one line separated by single spaces.</div></div><div class="prob-section"><h2>Input Format</h2><div class="prob-text">One line of space-separated integers.</div></div><div class="prob-section"><h2>Output Format</h2><div class="prob-text">One line with the unique numbers in their original order, separated by single spaces.</div></div><div class="prob-section"><h2>Constraints</h2><div class="prob-text">• 1 ≤ number of elements ≤ 100<br>• -10,000 ≤ each element ≤ 10,000</div></div><div class="prob-section"><h2>Sample Input</h2><div class="io-box">1 2 2 3 1 4</div></div><div class="prob-section"><h2>Sample Output</h2><div class="io-box">1 2 3 4</div></div><div class="prob-section"><h2>Explanation</h2><div class="prob-text">The second 2 and the second 1 are repeats, so only the first occurrences remain: 1 2 3 4.</div></div>
+      </div>
+      <div class="sidebar-content" id="sidebar-notes" hidden>
+        <textarea id="notes-area" class="notes-area" maxlength="5000" aria-label="Your notes" placeholder="Write your personal notes for this problem…"></textarea>
+      </div>
+      <div class="sidebar-content" id="sidebar-hint" hidden>
+        <div class="hint-box">Keep a set of numbers you have already seen and only keep a number the first time it appears.</div>
+      </div>
+      <div class="prob-nav">
+        <a id="nav-prev" href="./" hidden>← Prev</a>
+        <span id="nav-pos"></span>
+        <a id="nav-next" href="./" hidden>Next →</a>
+      </div>
+    </div>
+
+    <!-- Right: typing practice -->
+    <div class="workspace-main">
+      <div class="editor-toolbar" id="toolbar" hidden>
+        <div id="toolbar-controls" hidden>
+          <select class="lang-select" id="lang-select" aria-label="Programming language"></select>
+          <select class="lang-select method-select" id="method-select" aria-label="Solution method" hidden></select>
+          <button type="button" class="editor-btn" id="reset-btn" title="Back to the walkthrough">↺ Reset</button>
+          <span class="meta-line" id="meta-line"></span>
+        </div>
+        <div class="toolbar-spacer"></div>
+        <span class="wpm-live" id="wpm-live" aria-live="off">0 WPM</span>
+        <span class="timer-display" id="timer">00:00</span>
+      </div>
+
+      <div class="stage">
+        <!-- checking subscription -->
+        <div class="gate" id="gate-checking" hidden>
+          <div class="gate-card" role="status"><div class="gate-spin"></div><p>Checking your subscription…</p></div>
+        </div>
+
+        <!-- locked (problems 2+ without Premium) -->
+        <div class="gate" id="gate-locked" >
+          <div class="gate-card">
+            <div class="lock" aria-hidden="true">🔒</div>
+            <h2>Problem #84 is a Premium problem</h2>
+            <p>Problem #1 is free to try. Subscribe to unlock all 100 coding problems — every language, every solution, with line-by-line walkthroughs.</p>
+            <ul>
+              <li>✅ 100 problems in concept order</li>
+              <li>✅ 13 languages · 1,500+ solutions</li>
+              <li>✅ WPM, accuracy, consistency &amp; graph for every run</li>
+            </ul>
+            <div><button type="button" class="btn-gold" id="upgrade-btn">🚀 Subscribe to unlock</button></div>
+            <p class="small" id="gate-note">Already subscribed? <a class="seo-link" href="/">Log in on the main page</a> and come back.</p>
+          </div>
+        </div>
+
+        <!-- practice -->
+        <div id="practice" hidden>
+          <div class="pv-wrap" id="preview-wrap">
+            <div class="pv-body" id="preview-body" aria-label="Walkthrough">Loading…</div>
+            <div class="pv-actions">
+              <button type="button" class="btn-gold" id="start-btn">⌨️ Start typing</button>
+              <span class="pv-hint">Read the walkthrough, then start. Press <kbd>Enter</kbd> to begin.</span>
+            </div>
+          </div>
+          <div class="tp-wrap" id="typing-wrap" hidden>
+            <div class="tp-box" id="tp-box">
+              <div class="tp-bar-wrap"><div class="tp-bar" id="tp-bar"></div></div>
+              <div class="tp-text" id="tp-text" aria-label="Code to type"></div>
+              <textarea id="tp-input" class="tp-input" aria-label="Type the code shown" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" inputmode="text" enterkeyhint="enter"></textarea>
+              <div class="tp-focus-hint">Tap or click here and start typing</div>
+            </div>
+            <div class="tp-bottom">
+              <span class="tp-help">Indentation and blank lines are filled in for you. Wrong key? The cursor waits for the right one. <kbd>Esc</kbd> restarts.</span>
+              <button type="button" class="editor-btn" id="tp-restart">↻ Restart</button>
+              <button type="button" class="editor-btn" id="tp-new">☰ Walkthrough</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div><!-- #app -->
+
+<main class="seo-content" id="seo-content">
+  <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="./">Coding Practice</a> / Remove Duplicates from a List</nav>
+
+  <h2>About this problem: Remove Duplicates from a List</h2>
+  <p>Remove repeated values from a list while keeping the first occurrence of each value in its original order. A simple way is to build a new list and add a number only if you have not seen it before.</p><p>Using a set to remember the numbers you have already seen makes each check fast. Python&#x27;s <code>dict.fromkeys()</code> and Java&#x27;s <code>LinkedHashSet</code> do the same job in one step.</p>
+  <div class="seo-facts">
+    <span class="badge medium">Medium</span>
+    <span class="meta-pill">🏷 Lists</span>
+    <span class="meta-pill">13 languages</span>
+    <span class="meta-pill">15 reference solutions</span>
+  </div>
+  <div class="lang-chips"><span class="meta-pill">Python</span><span class="meta-pill">JavaScript</span><span class="meta-pill">Java</span><span class="meta-pill">C++</span><span class="meta-pill">C</span><span class="meta-pill">TypeScript</span><span class="meta-pill">Go</span><span class="meta-pill">Rust</span><span class="meta-pill">Kotlin</span><span class="meta-pill">Swift</span><span class="meta-pill">PHP</span><span class="meta-pill">C#</span><span class="meta-pill">Ruby</span></div>
+
+  <h2>Remove Duplicates from a List — solutions in 13 languages</h2>
+<details class="seo-lang" open>
+<summary><h3>Remove Duplicates from a List in Python — 3 solutions</h3></summary>
+<h4>Loop with a seen list</h4>
+<pre><code class="language-python">nums = list(map(int, input().split()))
+result = []
+for n in nums:
+    if n not in result:
+        result.append(n)
+print(*result)</code></pre>
+<ol class="seo-explain"><li>Reads the numbers into a list.</li><li>Creates an empty list for the answer.</li><li>Visits each number in order.</li><li>Only the first occurrence gets added.</li><li>Adds it to the result.</li><li>Prints the result separated by spaces.</li></ol>
+<p class="seo-more">+ 2 more Python solutions to type with a Premium account.</p>
+</details>
+<details class="seo-lang">
+<summary><h3>Remove Duplicates from a List in JavaScript — 1 solution</h3></summary>
+<h4>filter() with indexOf</h4>
+<pre><code class="language-javascript">const nums = require(&quot;fs&quot;).readFileSync(0, &quot;utf8&quot;).trim().split(/\s+/).map(Number);
+const result = nums.filter((x, i) =&gt; nums.indexOf(x) === i);
+console.log(result.join(&quot; &quot;));</code></pre>
+<ol class="seo-explain"><li>Reads all numbers from input into an array.</li><li>Keeps an element only if this is its first position.</li><li>Joins with spaces and prints.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Remove Duplicates from a List in Java — 1 solution</h3></summary>
+<h4>LinkedHashSet</h4>
+<pre><code class="language-java">import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        List&lt;Integer&gt; nums = new ArrayList&lt;&gt;();
+        while (sc.hasNextInt()) {
+            nums.add(sc.nextInt());
+        }
+LinkedHashSet&lt;Integer&gt; unique = new LinkedHashSet&lt;&gt;(nums);
+StringBuilder sb = new StringBuilder();
+for (int x : unique) {
+    sb.append(x).append(&quot; &quot;);
+}
+System.out.println(sb.toString().trim());
+    }
+}</code></pre>
+<ol class="seo-explain"><li>Imports the utility classes (Scanner, List).</li><li>Every Java program lives inside a class.</li><li>main is where the program starts running.</li><li>Creates a Scanner that reads standard input.</li><li>Creates an empty list for the numbers.</li><li>Keeps going while another integer is available.</li><li>Adds it to the list.</li><li>A set that drops duplicates but keeps the order.</li><li>Builds the output text.</li><li>Visits each unique number.</li><li>Appends it followed by a space.</li><li>Removes the trailing space and prints.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Remove Duplicates from a List in C++ — 1 solution</h3></summary>
+<h4>set of seen values</h4>
+<pre><code class="language-cpp">#include &lt;iostream&gt;
+#include &lt;vector&gt;
+#include &lt;set&gt;
+using namespace std;
+int main() {
+    vector&lt;int&gt; nums;
+    int x;
+    while (cin &gt;&gt; x) {
+        nums.push_back(x);
+    }
+set&lt;int&gt; seen;
+bool first = true;
+for (int n : nums) {
+    if (seen.count(n) == 0) {
+        seen.insert(n);
+        if (!first) {
+            cout &lt;&lt; &quot; &quot;;
+        }
+        cout &lt;&lt; n;
+        first = false;
+    }
+}
+cout &lt;&lt; endl;
+    return 0;
+}</code></pre>
+<ol class="seo-explain"><li>Includes a standard C++ header.</li><li>Includes the vector type.</li><li>Lets us write cin/cout/vector without the std:: prefix.</li><li>main is where the program starts running.</li><li>Creates an empty vector for the numbers.</li><li>Holds one number at a time.</li><li>Keeps reading while a number is available.</li><li>Adds it to the vector.</li><li>Remembers the numbers already printed.</li><li>True until the first number is printed.</li><li>Visits each number in order.</li><li>First time we see this number.</li><li>Marks it as seen.</li><li>Not the first printed number.</li><li>Prints a separating space.</li><li>Prints the number.</li><li>From now on a space is needed.</li><li>Ends the line.</li><li>Tells the operating system the program finished successfully.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Remove Duplicates from a List in C — 1 solution</h3></summary>
+<h4>Check the output array</h4>
+<pre><code class="language-c">#include &lt;stdio.h&gt;
+int main() {
+    int nums[105];
+    int n = 0;
+    while (n &lt; 105 &amp;&amp; scanf(&quot;%d&quot;, &amp;nums[n]) == 1) {
+        n++;
+    }
+int out[105];
+int m = 0;
+for (int i = 0; i &lt; n; i++) {
+    int found = 0;
+    for (int j = 0; j &lt; m; j++) {
+        if (out[j] == nums[i]) {
+            found = 1;
+        }
+    }
+    if (!found) {
+        out[m] = nums[i];
+        m++;
+    }
+}
+for (int i = 0; i &lt; m; i++) {
+    printf(&quot;%d&quot;, out[i]);
+    if (i &lt; m - 1) {
+        printf(&quot; &quot;);
+    }
+}
+printf(&quot;\n&quot;);
+    return 0;
+}</code></pre>
+<ol class="seo-explain"><li>Includes a standard C header.</li><li>main is where the program starts running.</li><li>Array big enough for all numbers.</li><li>How many numbers were read.</li><li>Reads numbers until input ends.</li><li>Counts the number just read.</li><li>Holds the unique numbers.</li><li>How many unique numbers so far.</li><li>Visits each number in order.</li><li>Assumes it is new.</li><li>Looks through the unique numbers so far.</li><li>Already present.</li><li>Marks it as a duplicate.</li><li>It is new.</li><li>Stores it.</li><li>Counts it.</li><li>Visits each unique number.</li><li>Prints it.</li><li>Not the last one.</li><li>Prints a separating space.</li><li>Ends the line.</li><li>Tells the operating system the program finished successfully.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Remove Duplicates from a List in TypeScript — 1 solution</h3></summary>
+<h4>filter() with indexOf</h4>
+<pre><code class="language-typescript">const nums: number[] = require(&quot;fs&quot;).readFileSync(0, &quot;utf8&quot;).trim().split(/\s+/).map(Number);
+const result: number[] = nums.filter((x: number, i: number) =&gt; nums.indexOf(x) === i);
+console.log(result.join(&quot; &quot;));</code></pre>
+<ol class="seo-explain"><li>Reads all numbers from input into an array.</li><li>Keeps an element only if this is its first position.</li><li>Joins with spaces and prints.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Remove Duplicates from a List in Go — 1 solution</h3></summary>
+<h4>Map of seen values</h4>
+<pre><code class="language-go">package main
+import &quot;fmt&quot;
+import &quot;strings&quot;
+func main() {
+    nums := []int{}
+    var x int
+    for {
+        _, err := fmt.Scan(&amp;x)
+        if err != nil {
+            break
+        }
+        nums = append(nums, x)
+    }
+seen := map[int]bool{}
+result := []string{}
+for _, n := range nums {
+    if !seen[n] {
+        seen[n] = true
+        result = append(result, fmt.Sprint(n))
+    }
+}
+fmt.Println(strings.Join(result, &quot; &quot;))
+}</code></pre>
+<ol class="seo-explain"><li>Every Go program starts in package main.</li><li>Imports a standard-library package.</li><li>Imports the strings package for Join.</li><li>main is where the program starts running.</li><li>Creates an empty slice for the numbers.</li><li>Holds one number at a time.</li><li>Loops until input runs out.</li><li>Tries to read the next number.</li><li>No more numbers.</li><li>Leaves the loop.</li><li>Adds the number to the slice.</li><li>Remembers the numbers already used.</li><li>Holds the unique numbers as text.</li><li>Visits each number in order.</li><li>First time we see this number.</li><li>Marks it as seen.</li><li>Adds its text form to the result.</li><li>Joins with spaces and prints.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Remove Duplicates from a List in Rust — 1 solution</h3></summary>
+<h4>HashSet of seen values</h4>
+<pre><code class="language-rust">use std::io::{self, Read};
+fn main() {
+    let mut input = String::new();
+    io::stdin().read_to_string(&amp;mut input).unwrap();
+    let nums: Vec&lt;i32&gt; = input.split_whitespace().map(|x| x.parse().unwrap()).collect();
+use std::collections::HashSet;
+let mut seen = HashSet::new();
+let mut result: Vec&lt;String&gt; = Vec::new();
+for &amp;n in &amp;nums {
+    if seen.insert(n) {
+        result.push(n.to_string());
+    }
+}
+println!(&quot;{}&quot;, result.join(&quot; &quot;));
+}</code></pre>
+<ol class="seo-explain"><li>Brings the input/output tools into scope.</li><li>main is where the program starts running.</li><li>Creates an empty String to hold the input.</li><li>Reads everything from standard input.</li><li>Parses every token into a vector of numbers.</li><li>Brings the set type into scope.</li><li>Remembers the numbers already used.</li><li>Holds the unique numbers as text.</li><li>Visits each number in order.</li><li>insert returns true only for a new number.</li><li>Adds its text form to the result.</li><li>Joins with spaces and prints.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Remove Duplicates from a List in Kotlin — 1 solution</h3></summary>
+<h4>distinct()</h4>
+<pre><code class="language-kotlin">fun main() {
+    val nums = readLine()!!.trim().split(&quot; &quot;).map { it.toInt() }
+println(nums.distinct().joinToString(&quot; &quot;))
+}</code></pre>
+<ol class="seo-explain"><li>main is where the program starts running.</li><li>Reads the line and converts each piece to an integer.</li><li>distinct() drops duplicates and keeps the order.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Remove Duplicates from a List in Swift — 1 solution</h3></summary>
+<h4>Set of seen values</h4>
+<pre><code class="language-swift">let nums = readLine()!.split(separator: &quot; &quot;).map { Int($0)! }
+var seen = Set&lt;Int&gt;()
+var result: [String] = []
+for n in nums {
+    if !seen.contains(n) {
+        seen.insert(n)
+        result.append(String(n))
+    }
+}
+print(result.joined(separator: &quot; &quot;))</code></pre>
+<ol class="seo-explain"><li>Reads the line and converts each piece to an integer.</li><li>Remembers the numbers already used.</li><li>Holds the unique numbers as text.</li><li>Visits each number in order.</li><li>First time we see this number.</li><li>Marks it as seen.</li><li>Adds its text form to the result.</li><li>Joins with spaces and prints.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Remove Duplicates from a List in PHP — 1 solution</h3></summary>
+<h4>array_unique</h4>
+<pre><code class="language-php">&lt;?php
+$nums = array_map(&quot;intval&quot;, explode(&quot; &quot;, trim(fgets(STDIN))));
+echo implode(&quot; &quot;, array_unique($nums)), &quot;\n&quot;;</code></pre>
+<ol class="seo-explain"><li>Opens PHP mode.</li><li>Reads the line and converts each piece to an integer.</li><li>array_unique keeps the first occurrences; implode joins with spaces.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Remove Duplicates from a List in C# — 1 solution</h3></summary>
+<h4>Distinct()</h4>
+<pre><code class="language-csharp">using System;
+using System.Linq;
+class Program {
+    static void Main() {
+        int[] nums = Console.ReadLine().Trim().Split(&#x27; &#x27;).Select(int.Parse).ToArray();
+Console.WriteLine(string.Join(&quot; &quot;, nums.Distinct()));
+    }
+}</code></pre>
+<ol class="seo-explain"><li>Imports the System namespace.</li><li>Imports LINQ helpers such as Select and Max.</li><li>Every C# program lives inside a class.</li><li>Main is where the program starts running.</li><li>Reads the line and converts each piece to an integer.</li><li>Distinct() drops duplicates and keeps the order.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Remove Duplicates from a List in Ruby — 1 solution</h3></summary>
+<h4>uniq</h4>
+<pre><code class="language-ruby">nums = gets.split.map(&amp;:to_i)
+puts nums.uniq.join(&quot; &quot;)</code></pre>
+<ol class="seo-explain"><li>Reads the line and converts each piece to an integer.</li><li>uniq keeps the first occurrences; join adds spaces.</li></ol>
+</details>
+
+  <h2>How to practise this problem</h2>
+  <p>Rocket Typing turns every coding problem into typing practice. Pick your language and method above the editor, read the line-by-line walkthrough, then type the solution. Nothing is compiled or run — when you finish, you get your <b>WPM, raw speed, accuracy and consistency</b> plus the rocket graph, just like the main typing test.</p>
+
+  <h2>Frequently asked questions</h2>
+  <div class="seo-faq-q">How do I remove duplicates from a list in Python and keep the order?</div><p>Use list(dict.fromkeys(nums)), or loop and append each number only if it is not already in a seen set.</p><div class="seo-faq-q">Why not just use set(nums)?</div><p>A plain set removes duplicates but does not promise to keep the original order, so the output order may change.</p><div class="seo-faq-q">Is checking &#x27;n not in result&#x27; slow?</div><p>On a list it scans every element, which is fine for small inputs. A set makes the check much faster for big ones.</p>
+
+  <h2>More coding problems</h2>
+  <ul class="related-list"><li><a href="count-even-and-odd-numbers.html">#83 Count Even and Odd Numbers</a><span class="badge easy">Easy</span></li><li><a href="search-element-in-a-list.html">#85 Search an Element in a List</a><span class="badge easy">Easy</span></li><li><a href="increment-second-element-of-a-list.html">#20 Increment Second List Element</a><span class="badge easy">Easy</span></li><li><a href="sum-of-list-elements.html">#77 Sum of List Elements</a><span class="badge easy">Easy</span></li><li><a href="largest-element-in-a-list.html">#78 Largest Element in a List</a><span class="badge easy">Easy</span></li><li><a href="smallest-element-in-a-list.html">#79 Smallest Element in a List</a><span class="badge easy">Easy</span></li><li><a href="reverse-a-list.html">#80 Reverse a List</a><span class="badge easy">Easy</span></li><li><a href="sort-a-list.html">#81 Sort a List</a><span class="badge easy">Easy</span></li></ul>
+  <p><a class="seo-btn" href="./#problems">All coding problems →</a></p>
+</main>
+
+<!-- ══ RESULT (same look as the main typing test) ══ -->
+<div class="result-overlay" id="result-overlay" hidden>
+  <div id="result" role="dialog" aria-modal="true" aria-label="Your typing result">
+    <button type="button" class="result-x" id="r-close" aria-label="Close result">✕</button>
+    <div class="result-layout">
+      <div class="result-stats-panel">
+        <div class="main-stat" id="r-wpm"></div>
+        <div class="stat" id="r-raw"></div>
+        <div class="stat" id="r-acc"></div>
+        <div class="stat" id="r-cons"></div>
+      </div>
+      <div class="result-chart-panel">
+        <div class="tip-box"><strong>MISSION TIP:</strong> <span id="tip-text"></span></div>
+        <canvas id="rocket-chart" role="img" aria-label="Graph of your WPM, raw speed and burst speed per second"></canvas>
+        <div class="chart-tooltip" id="chart-tooltip" hidden>
+          <div class="tt-sec" id="ctt-sec"></div>
+          <div class="tt-row"><span class="tt-dot" style="background:#ff2244"></span>errors <b id="ctt-errors" style="color:#ff2244"></b></div>
+          <div class="tt-row"><span class="tt-dot" style="background:#ffd700"></span>wpm <b id="ctt-wpm" style="color:#ffd700"></b></div>
+          <div class="tt-row"><span class="tt-dot" style="background:#00e6cc"></span>raw <b id="ctt-raw" style="color:#00e6cc"></b></div>
+          <div class="tt-row"><span class="tt-dot" style="background:#ff9900"></span>burst <b id="ctt-burst" style="color:#ff9900"></b></div>
+        </div>
+      </div>
+    </div>
+    <div class="result-bottom-row">
+      <div class="result-meta-box"><div class="rmb-label">TEST TYPE</div><div class="rmb-value" id="r-type">code</div><div class="rmb-sub" id="r-sub"></div></div>
+      <div class="result-buttons">
+        <button type="button" class="btn-gold" id="r-retry">RETRY</button>
+        <a class="btn-ghost" id="r-next" href="./" hidden>NEXT PROBLEM →</a>
+        <a class="btn-ghost" href="./#problems">ALL PROBLEMS</a>
+      </div>
+      <div class="result-meta-group">
+        <div class="result-meta-box"><div class="rmb-label">TIME</div><div class="rmb-value" id="r-time">00:00</div></div>
+        <div class="result-meta-box"><div class="rmb-label">ERRORS</div><div class="rmb-value" id="r-errors">0</div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script type="application/json" id="rp-data">{"id": 84, "title": "Remove Duplicates from a List", "file": "remove-duplicates-from-a-list.html", "difficulty": "Medium", "topic": "Lists", "sol": "sol/084.json?v=4"}</script>
+<script defer src="coding-core.js?v=4"></script>
+<script defer src="code-typing.js?v=5"></script>
+</body>
+</html>

@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Print Prime Numbers Up to N in Python, Java, C++ &amp; More | Rocket Typing</title>
+<meta name="description" content="Print all prime numbers from 2 up to n in 13 languages – nested-loop trial division in Python, Java, C++, C, JavaScript, Go, Rust and more.">
+<meta name="keywords" content="python prime numbers, print primes up to n, prime number checker, nested loop practice, coding practice math">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<link rel="canonical" href="https://www.rockettyping.com/coding/print-prime-numbers-up-to-n">
+<meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Print Prime Numbers Up to N in Python, Java, C++ &amp; More | Rocket Typing">
+<meta property="og:description" content="Print all prime numbers from 2 up to n in 13 languages – nested-loop trial division in Python, Java, C++, C, JavaScript, Go, Rust and more.">
+<meta property="og:url" content="https://www.rockettyping.com/coding/print-prime-numbers-up-to-n">
+<meta property="og:image" content="https://www.rockettyping.com/images/og-banner.webp">
+<meta property="og:site_name" content="Rocket Typing">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Print Prime Numbers Up to N in Python, Java, C++ &amp; More | Rocket Typing">
+<meta name="twitter:description" content="Print all prime numbers from 2 up to n in 13 languages – nested-loop trial division in Python, Java, C++, C, JavaScript, Go, Rust and more.">
+<meta name="twitter:image" content="https://www.rockettyping.com/images/og-banner.webp">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Prime Numbers Up To N — Typing Practice in 13 Languages",
+  "description": "Print all prime numbers from 2 up to n in 13 languages – nested-loop trial division in Python, Java, C++, C, JavaScript, Go, Rust and more.",
+  "educationalLevel": "Intermediate",
+  "learningResourceType": "Typing exercise",
+  "teaches": "Prime Numbers Up To N in 13 programming languages",
+  "inLanguage": "en",
+  "isAccessibleForFree": false,
+  "isPartOf": {
+    "@type": "Course",
+    "name": "Coding Practice with Typing Speed Test",
+    "url": "https://www.rockettyping.com/coding/"
+  },
+  "provider": {
+    "@type": "Organization",
+    "name": "Rocket Typing",
+    "sameAs": "https://www.rockettyping.com"
+  },
+  "url": "https://www.rockettyping.com/coding/print-prime-numbers-up-to-n"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is the simplest way to check if a number is prime?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Test every integer from 2 up to (but not including) the number itself as a possible divisor. If none of them divide it evenly, it's prime."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why does n = 1 print nothing?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "By definition, prime numbers start at 2 — 1 has no numbers to check against and isn't considered prime, so the loop from 2 to n never runs and the output is an empty line."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is there a faster way to check for primes than this?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes — you only need to check divisors up to the square root of the number, since any larger factor would already have a matching smaller one. The Sieve of Eratosthenes is faster still when you need ALL primes up to n at once."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.rockettyping.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Coding Practice",
+      "item": "https://www.rockettyping.com/coding/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Prime Numbers Up To N",
+      "item": "https://www.rockettyping.com/coding/print-prime-numbers-up-to-n"
+    }
+  ]
+}
+</script>
+<link rel="icon" type="image/png" sizes="32x32" href="../images/favicon-32.webp">
+<link rel="icon" type="image/png" sizes="16x16" href="../images/favicon-16.webp">
+<link rel="apple-touch-icon" href="../images/logo-192.webp">
+<meta name="theme-color" content="#0a0a23">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link id="font-css" rel="stylesheet" media="print" href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;500;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;500;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap"></noscript>
+<link rel="stylesheet" href="coding.css?v=5">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-136SVFZRDF"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-136SVFZRDF');</script>
+<script type="text/javascript" async="async" data-noptimize="1" data-cfasync="false" src="//scripts.scriptwrapper.com/tags/31b6b722-d3b7-49a8-acd3-2264f19c9dc5.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#seo-content">Skip to the article</a>
+<nav class="nav" aria-label="Main">
+  <a href="/" class="nav-logo"><span class="rocket" aria-hidden="true">🚀</span>Rocket<span>Typing</span></a>
+  <div class="nav-links">
+    <a href="/" class="nav-btn">⌨️ Typing Test</a>
+    <a href="./#dashboard" class="nav-btn">Dashboard</a>
+    <a href="./#problems" class="nav-btn active">Problems</a>
+    <a href="./#profile" class="nav-btn">Profile</a>
+  </div>
+</nav>
+
+<div id="app">
+  <div id="view-workspace" class="view active">
+    <!-- Left: problem description -->
+    <div class="workspace-sidebar">
+      <div class="sidebar-tabs" role="tablist">
+        <button type="button" class="sidebar-tab active" role="tab" aria-selected="true" data-tab="desc">Description</button>
+        <button type="button" class="sidebar-tab" role="tab" aria-selected="false" data-tab="notes">Notes</button>
+        <button type="button" class="sidebar-tab" role="tab" aria-selected="false" data-tab="hint">Hint</button>
+      </div>
+      <div class="sidebar-content" id="sidebar-desc">
+<div class="prob-meta"><h1>#19 Prime Numbers Up To N</h1><span class="badge medium">Medium</span><span class="meta-pill">🏷 Math</span><span class="meta-pill prem-pill">🔒 Premium</span><button type="button" class="bm-btn" id="bm-btn">🔖 Bookmark</button></div><div class="prob-section"><h2>Problem Statement</h2><div class="prob-text">You are given an integer <code>n</code>. Print all the prime numbers from 2 up to and including <code>n</code>, separated by a single space. If there are none, print an empty line.</div></div><div class="prob-section"><h2>Input Format</h2><div class="prob-text">A single integer <code>n</code>.</div></div><div class="prob-section"><h2>Output Format</h2><div class="prob-text">Print all primes from 2 to <code>n</code> (inclusive), separated by single spaces, on one line.</div></div><div class="prob-section"><h2>Constraints</h2><div class="prob-text">• 1 ≤ n ≤ 100</div></div><div class="prob-section"><h2>Sample Input</h2><div class="io-box">10</div></div><div class="prob-section"><h2>Sample Output</h2><div class="io-box">2 3 5 7</div></div><div class="prob-section"><h2>Explanation</h2><div class="prob-text">Among the numbers from 2 to 10, only 2, 3, 5, and 7 have no divisors other than 1 and themselves, so they are printed.</div></div>
+      </div>
+      <div class="sidebar-content" id="sidebar-notes" hidden>
+        <textarea id="notes-area" class="notes-area" maxlength="5000" aria-label="Your notes" placeholder="Write your personal notes for this problem…"></textarea>
+      </div>
+      <div class="sidebar-content" id="sidebar-hint" hidden>
+        <div class="hint-box">For each number, check whether any smaller number (other than 1) divides it evenly.</div>
+      </div>
+      <div class="prob-nav">
+        <a id="nav-prev" href="./" hidden>← Prev</a>
+        <span id="nav-pos"></span>
+        <a id="nav-next" href="./" hidden>Next →</a>
+      </div>
+    </div>
+
+    <!-- Right: typing practice -->
+    <div class="workspace-main">
+      <div class="editor-toolbar" id="toolbar" hidden>
+        <div id="toolbar-controls" hidden>
+          <select class="lang-select" id="lang-select" aria-label="Programming language"></select>
+          <select class="lang-select method-select" id="method-select" aria-label="Solution method" hidden></select>
+          <button type="button" class="editor-btn" id="reset-btn" title="Back to the walkthrough">↺ Reset</button>
+          <span class="meta-line" id="meta-line"></span>
+        </div>
+        <div class="toolbar-spacer"></div>
+        <span class="wpm-live" id="wpm-live" aria-live="off">0 WPM</span>
+        <span class="timer-display" id="timer">00:00</span>
+      </div>
+
+      <div class="stage">
+        <!-- checking subscription -->
+        <div class="gate" id="gate-checking" hidden>
+          <div class="gate-card" role="status"><div class="gate-spin"></div><p>Checking your subscription…</p></div>
+        </div>
+
+        <!-- locked (problems 2+ without Premium) -->
+        <div class="gate" id="gate-locked" >
+          <div class="gate-card">
+            <div class="lock" aria-hidden="true">🔒</div>
+            <h2>Problem #19 is a Premium problem</h2>
+            <p>Problem #1 is free to try. Subscribe to unlock all 100 coding problems — every language, every solution, with line-by-line walkthroughs.</p>
+            <ul>
+              <li>✅ 100 problems in concept order</li>
+              <li>✅ 13 languages · 1,500+ solutions</li>
+              <li>✅ WPM, accuracy, consistency &amp; graph for every run</li>
+            </ul>
+            <div><button type="button" class="btn-gold" id="upgrade-btn">🚀 Subscribe to unlock</button></div>
+            <p class="small" id="gate-note">Already subscribed? <a class="seo-link" href="/">Log in on the main page</a> and come back.</p>
+          </div>
+        </div>
+
+        <!-- practice -->
+        <div id="practice" hidden>
+          <div class="pv-wrap" id="preview-wrap">
+            <div class="pv-body" id="preview-body" aria-label="Walkthrough">Loading…</div>
+            <div class="pv-actions">
+              <button type="button" class="btn-gold" id="start-btn">⌨️ Start typing</button>
+              <span class="pv-hint">Read the walkthrough, then start. Press <kbd>Enter</kbd> to begin.</span>
+            </div>
+          </div>
+          <div class="tp-wrap" id="typing-wrap" hidden>
+            <div class="tp-box" id="tp-box">
+              <div class="tp-bar-wrap"><div class="tp-bar" id="tp-bar"></div></div>
+              <div class="tp-text" id="tp-text" aria-label="Code to type"></div>
+              <textarea id="tp-input" class="tp-input" aria-label="Type the code shown" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" inputmode="text" enterkeyhint="enter"></textarea>
+              <div class="tp-focus-hint">Tap or click here and start typing</div>
+            </div>
+            <div class="tp-bottom">
+              <span class="tp-help">Indentation and blank lines are filled in for you. Wrong key? The cursor waits for the right one. <kbd>Esc</kbd> restarts.</span>
+              <button type="button" class="editor-btn" id="tp-restart">↻ Restart</button>
+              <button type="button" class="editor-btn" id="tp-new">☰ Walkthrough</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div><!-- #app -->
+
+<main class="seo-content" id="seo-content">
+  <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="./">Coding Practice</a> / Prime Numbers Up To N</nav>
+
+  <h2>About this problem: Prime Numbers Up To N</h2>
+  <p>Finding primes is a classic first algorithm problem — it combines a loop over every candidate number with, for each one, a second loop checking whether anything smaller evenly divides it.</p><p>This page&#x27;s Python solutions show three levels of the same idea: plain nested-loop trial division, a square-root-bounded optimization, and the Sieve of Eratosthenes. Every other language below uses the same straightforward trial-division approach. Solutions in all 13 languages are shown, plus those three Python variations.</p>
+  <div class="seo-facts">
+    <span class="badge medium">Medium</span>
+    <span class="meta-pill">🏷 Math</span>
+    <span class="meta-pill">13 languages</span>
+    <span class="meta-pill">15 reference solutions</span>
+  </div>
+  <div class="lang-chips"><span class="meta-pill">Python</span><span class="meta-pill">JavaScript</span><span class="meta-pill">Java</span><span class="meta-pill">C++</span><span class="meta-pill">C</span><span class="meta-pill">TypeScript</span><span class="meta-pill">Go</span><span class="meta-pill">Rust</span><span class="meta-pill">Kotlin</span><span class="meta-pill">Swift</span><span class="meta-pill">PHP</span><span class="meta-pill">C#</span><span class="meta-pill">Ruby</span></div>
+
+  <h2>Prime Numbers Up To N — solutions in 13 languages</h2>
+<details class="seo-lang" open>
+<summary><h3>Prime Numbers Up To N in Python — 3 solutions</h3></summary>
+<h4>Nested loop trial division</h4>
+<pre><code class="language-python">n = int(input())
+primes = []
+for num in range(2, n + 1):
+    is_prime = True
+    for i in range(2, num):
+        if num % i == 0:
+            is_prime = False
+    if is_prime:
+        primes.append(num)
+print(&quot; &quot;.join(str(p) for p in primes))</code></pre>
+<ol class="seo-explain"><li>Reads n from input and converts it to an integer.</li><li>Starts an empty list to collect the primes found.</li><li>Loops over every number from 2 up to n.</li><li>Assumes each number is prime until proven otherwise.</li><li>Checks every smaller number as a potential divisor.</li><li>Marks the number as not prime if any divisor divides it evenly.</li><li>If it&#x27;s still marked prime after all checks, adds it to the list.</li><li>Joins all the primes found with spaces and prints them.</li></ol>
+<p class="seo-more">+ 2 more Python solutions to type with a Premium account.</p>
+</details>
+<details class="seo-lang">
+<summary><h3>Prime Numbers Up To N in JavaScript — 1 solution</h3></summary>
+<h4>Nested loop trial division</h4>
+<pre><code class="language-javascript">const n = parseInt(require(&quot;fs&quot;).readFileSync(0, &quot;utf8&quot;).trim());
+const primes = [];
+for (let num = 2; num &lt;= n; num++) {
+  let isPrime = true;
+  for (let i = 2; i &lt; num; i++) {
+    if (num % i === 0) isPrime = false;
+  }
+  if (isPrime) primes.push(num);
+}
+console.log(primes.join(&quot; &quot;));</code></pre>
+<ol class="seo-explain"><li>Reads n and converts it to an integer.</li><li>Loops over every number from 2 to n.</li><li>Checks every smaller number as a possible divisor.</li><li>Collects the numbers that stay marked prime.</li><li>Joins and prints them.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Prime Numbers Up To N in Java — 1 solution</h3></summary>
+<h4>Nested loop trial division</h4>
+<pre><code class="language-java">import java.util.Scanner;
+import java.util.ArrayList;
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = Integer.parseInt(sc.nextLine().trim());
+        ArrayList&lt;Integer&gt; primes = new ArrayList&lt;&gt;();
+        for (int num = 2; num &lt;= n; num++) {
+            boolean isPrime = true;
+            for (int i = 2; i &lt; num; i++) {
+                if (num % i == 0) isPrime = false;
+            }
+            if (isPrime) primes.add(num);
+        }
+        StringBuilder sb = new StringBuilder();
+        for (int i = 0; i &lt; primes.size(); i++) {
+            if (i &gt; 0) sb.append(&quot; &quot;);
+            sb.append(primes.get(i));
+        }
+        System.out.println(sb.toString());
+    }
+}</code></pre>
+<ol class="seo-explain"><li>Reads n and converts it to an integer.</li><li>Loops over every number from 2 to n, checking smaller numbers as divisors.</li><li>Collects the numbers that stay marked prime into a list.</li><li>Builds and prints a space-separated string from that list.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Prime Numbers Up To N in C++ — 1 solution</h3></summary>
+<h4>Nested loop trial division</h4>
+<pre><code class="language-cpp">#include &lt;iostream&gt;
+#include &lt;vector&gt;
+using namespace std;
+int main() {
+    int n;
+    cin &gt;&gt; n;
+    vector&lt;int&gt; primes;
+    for (int num = 2; num &lt;= n; num++) {
+        bool isPrime = true;
+        for (int i = 2; i &lt; num; i++) {
+            if (num % i == 0) isPrime = false;
+        }
+        if (isPrime) primes.push_back(num);
+    }
+    for (size_t i = 0; i &lt; primes.size(); i++) {
+        if (i &gt; 0) cout &lt;&lt; &quot; &quot;;
+        cout &lt;&lt; primes[i];
+    }
+    cout &lt;&lt; endl;
+    return 0;
+}</code></pre>
+<ol class="seo-explain"><li>Reads n.</li><li>Loops over every number from 2 to n, checking smaller numbers as divisors.</li><li>Collects the numbers that stay marked prime into a vector.</li><li>Prints them separated by spaces.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Prime Numbers Up To N in C — 1 solution</h3></summary>
+<h4>Nested loop trial division</h4>
+<pre><code class="language-c">#include &lt;stdio.h&gt;
+int main() {
+    int n;
+    scanf(&quot;%d&quot;, &amp;n);
+    int first = 1;
+    for (int num = 2; num &lt;= n; num++) {
+        int isPrime = 1;
+        for (int i = 2; i &lt; num; i++) {
+            if (num % i == 0) isPrime = 0;
+        }
+        if (isPrime) {
+            if (!first) printf(&quot; &quot;);
+            printf(&quot;%d&quot;, num);
+            first = 0;
+        }
+    }
+    printf(&quot;\n&quot;);
+    return 0;
+}</code></pre>
+<ol class="seo-explain"><li>Reads n.</li><li>Loops over every number from 2 to n, checking smaller numbers as divisors.</li><li>Prints each prime found, with a space before every one after the first.</li><li>Prints a final newline.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Prime Numbers Up To N in TypeScript — 1 solution</h3></summary>
+<h4>Nested loop trial division</h4>
+<pre><code class="language-typescript">const n: number = parseInt(require(&quot;fs&quot;).readFileSync(0, &quot;utf8&quot;).trim());
+const primes: number[] = [];
+for (let num = 2; num &lt;= n; num++) {
+  let isPrime = true;
+  for (let i = 2; i &lt; num; i++) {
+    if (num % i === 0) isPrime = false;
+  }
+  if (isPrime) primes.push(num);
+}
+console.log(primes.join(&quot; &quot;));</code></pre>
+<ol class="seo-explain"><li>Reads n and converts it to a number.</li><li>Loops over every number from 2 to n, checking smaller numbers as divisors.</li><li>Collects the primes found.</li><li>Joins and prints them.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Prime Numbers Up To N in Go — 1 solution</h3></summary>
+<h4>Nested loop trial division</h4>
+<pre><code class="language-go">package main
+import (
+    &quot;fmt&quot;
+    &quot;strconv&quot;
+    &quot;strings&quot;
+)
+func main() {
+    var n int
+    fmt.Scan(&amp;n)
+    primes := []string{}
+    for num := 2; num &lt;= n; num++ {
+        isPrime := true
+        for i := 2; i &lt; num; i++ {
+            if num%i == 0 {
+                isPrime = false
+            }
+        }
+        if isPrime {
+            primes = append(primes, strconv.Itoa(num))
+        }
+    }
+    fmt.Println(strings.Join(primes, &quot; &quot;))
+}</code></pre>
+<ol class="seo-explain"><li>Reads n.</li><li>Loops over every number from 2 to n, checking smaller numbers as divisors.</li><li>Collects the primes found as strings.</li><li>Joins and prints them.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Prime Numbers Up To N in Rust — 1 solution</h3></summary>
+<h4>Nested loop trial division</h4>
+<pre><code class="language-rust">use std::io::{self, Read};
+fn main() {
+    let mut text = String::new();
+    io::stdin().read_to_string(&amp;mut text).unwrap();
+    let n: i32 = text.trim().parse().unwrap();
+    let mut primes: Vec&lt;String&gt; = Vec::new();
+    for num in 2..=n {
+        let mut is_prime = true;
+        for i in 2..num {
+            if num % i == 0 {
+                is_prime = false;
+            }
+        }
+        if is_prime {
+            primes.push(num.to_string());
+        }
+    }
+    println!(&quot;{}&quot;, primes.join(&quot; &quot;));
+}</code></pre>
+<ol class="seo-explain"><li>Reads n.</li><li>Loops over every number from 2 to n, checking smaller numbers as divisors.</li><li>Collects the primes found as strings.</li><li>Joins and prints them.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Prime Numbers Up To N in Kotlin — 1 solution</h3></summary>
+<h4>Nested loop trial division</h4>
+<pre><code class="language-kotlin">fun main() {
+    val n = readLine()!!.trim().toInt()
+    val primes = mutableListOf&lt;Int&gt;()
+    for (num in 2..n) {
+        var isPrime = true
+        for (i in 2 until num) {
+            if (num % i == 0) isPrime = false
+        }
+        if (isPrime) primes.add(num)
+    }
+    println(primes.joinToString(&quot; &quot;))
+}</code></pre>
+<ol class="seo-explain"><li>Reads n.</li><li>Loops over every number from 2 to n, checking smaller numbers as divisors.</li><li>Collects the primes found into a list.</li><li>Joins and prints them.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Prime Numbers Up To N in Swift — 1 solution</h3></summary>
+<h4>Nested loop trial division</h4>
+<pre><code class="language-swift">let n = Int(readLine()!)!
+var primes: [Int] = []
+if n &gt;= 2 {
+    for num in 2...n {
+        var isPrime = true
+        for i in 2..&lt;num {
+            if num % i == 0 { isPrime = false }
+        }
+        if isPrime { primes.append(num) }
+    }
+}
+print(primes.map { String($0) }.joined(separator: &quot; &quot;))</code></pre>
+<ol class="seo-explain"><li>Reads n.</li><li>Only loops if n is at least 2, since there are no primes below that.</li><li>Checks smaller numbers as divisors for each candidate.</li><li>Collects, joins and prints the primes found.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Prime Numbers Up To N in PHP — 1 solution</h3></summary>
+<h4>Nested loop trial division</h4>
+<pre><code class="language-php">&lt;?php
+$n = intval(trim(fgets(STDIN)));
+$primes = [];
+for ($num = 2; $num &lt;= $n; $num++) {
+    $isPrime = true;
+    for ($i = 2; $i &lt; $num; $i++) {
+        if ($num % $i == 0) $isPrime = false;
+    }
+    if ($isPrime) $primes[] = $num;
+}
+echo implode(&quot; &quot;, $primes), &quot;\n&quot;;</code></pre>
+<ol class="seo-explain"><li>Reads n.</li><li>Loops over every number from 2 to n, checking smaller numbers as divisors.</li><li>Collects the primes found into an array.</li><li>Joins and prints them.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Prime Numbers Up To N in C# — 1 solution</h3></summary>
+<h4>Nested loop trial division</h4>
+<pre><code class="language-csharp">using System;
+using System.Collections.Generic;
+class Program {
+    static void Main() {
+        int n = int.Parse(Console.ReadLine().Trim());
+        var primes = new List&lt;int&gt;();
+        for (int num = 2; num &lt;= n; num++) {
+            bool isPrime = true;
+            for (int i = 2; i &lt; num; i++) {
+                if (num % i == 0) isPrime = false;
+            }
+            if (isPrime) primes.Add(num);
+        }
+        Console.WriteLine(string.Join(&quot; &quot;, primes));
+    }
+}</code></pre>
+<ol class="seo-explain"><li>Reads n.</li><li>Loops over every number from 2 to n, checking smaller numbers as divisors.</li><li>Collects the primes found into a list.</li><li>Joins and prints them.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Prime Numbers Up To N in Ruby — 1 solution</h3></summary>
+<h4>select + none?</h4>
+<pre><code class="language-ruby">n = gets.to_i
+primes = (2..n).select { |num| (2...num).none? { |i| num % i == 0 } }
+puts primes.join(&quot; &quot;)</code></pre>
+<ol class="seo-explain"><li>Reads n and converts it to an integer.</li><li>Selects every number from 2 to n for which no smaller number divides it evenly.</li><li>Joins and prints the primes found.</li></ol>
+</details>
+
+  <h2>How to practise this problem</h2>
+  <p>Rocket Typing turns every coding problem into typing practice. Pick your language and method above the editor, read the line-by-line walkthrough, then type the solution. Nothing is compiled or run — when you finish, you get your <b>WPM, raw speed, accuracy and consistency</b> plus the rocket graph, just like the main typing test.</p>
+
+  <h2>Frequently asked questions</h2>
+  <div class="seo-faq-q">What is the simplest way to check if a number is prime?</div><p>Test every integer from 2 up to (but not including) the number itself as a possible divisor. If none of them divide it evenly, it&#x27;s prime.</p><div class="seo-faq-q">Why does n = 1 print nothing?</div><p>By definition, prime numbers start at 2 — 1 has no numbers to check against and isn&#x27;t considered prime, so the loop from 2 to n never runs and the output is an empty line.</p><div class="seo-faq-q">Is there a faster way to check for primes than this?</div><p>Yes — you only need to check divisors up to the square root of the number, since any larger factor would already have a matching smaller one. The Sieve of Eratosthenes is faster still when you need ALL primes up to n at once.</p>
+
+  <h2>More coding problems</h2>
+  <ul class="related-list"><li><a href="ascii-value-and-character-conversion.html">#18 ASCII Value And Character Conversion</a><span class="badge easy">Easy</span></li><li><a href="increment-second-element-of-a-list.html">#20 Increment Second List Element</a><span class="badge easy">Easy</span></li><li><a href="basic-arithmetic-operations.html">#2 Basic Arithmetic Operations</a><span class="badge easy">Easy</span></li><li><a href="add-two-numbers-given-as-strings.html">#8 Add Two Numbers Given as Strings</a><span class="badge easy">Easy</span></li><li><a href="area-of-a-rectangle.html">#22 Area of a Rectangle</a><span class="badge easy">Easy</span></li><li><a href="area-of-a-circle.html">#23 Area of a Circle</a><span class="badge easy">Easy</span></li><li><a href="simple-interest.html">#24 Simple Interest</a><span class="badge easy">Easy</span></li><li><a href="celsius-to-fahrenheit.html">#25 Celsius to Fahrenheit</a><span class="badge easy">Easy</span></li></ul>
+  <p><a class="seo-btn" href="./#problems">All coding problems →</a></p>
+</main>
+
+<!-- ══ RESULT (same look as the main typing test) ══ -->
+<div class="result-overlay" id="result-overlay" hidden>
+  <div id="result" role="dialog" aria-modal="true" aria-label="Your typing result">
+    <button type="button" class="result-x" id="r-close" aria-label="Close result">✕</button>
+    <div class="result-layout">
+      <div class="result-stats-panel">
+        <div class="main-stat" id="r-wpm"></div>
+        <div class="stat" id="r-raw"></div>
+        <div class="stat" id="r-acc"></div>
+        <div class="stat" id="r-cons"></div>
+      </div>
+      <div class="result-chart-panel">
+        <div class="tip-box"><strong>MISSION TIP:</strong> <span id="tip-text"></span></div>
+        <canvas id="rocket-chart" role="img" aria-label="Graph of your WPM, raw speed and burst speed per second"></canvas>
+        <div class="chart-tooltip" id="chart-tooltip" hidden>
+          <div class="tt-sec" id="ctt-sec"></div>
+          <div class="tt-row"><span class="tt-dot" style="background:#ff2244"></span>errors <b id="ctt-errors" style="color:#ff2244"></b></div>
+          <div class="tt-row"><span class="tt-dot" style="background:#ffd700"></span>wpm <b id="ctt-wpm" style="color:#ffd700"></b></div>
+          <div class="tt-row"><span class="tt-dot" style="background:#00e6cc"></span>raw <b id="ctt-raw" style="color:#00e6cc"></b></div>
+          <div class="tt-row"><span class="tt-dot" style="background:#ff9900"></span>burst <b id="ctt-burst" style="color:#ff9900"></b></div>
+        </div>
+      </div>
+    </div>
+    <div class="result-bottom-row">
+      <div class="result-meta-box"><div class="rmb-label">TEST TYPE</div><div class="rmb-value" id="r-type">code</div><div class="rmb-sub" id="r-sub"></div></div>
+      <div class="result-buttons">
+        <button type="button" class="btn-gold" id="r-retry">RETRY</button>
+        <a class="btn-ghost" id="r-next" href="./" hidden>NEXT PROBLEM →</a>
+        <a class="btn-ghost" href="./#problems">ALL PROBLEMS</a>
+      </div>
+      <div class="result-meta-group">
+        <div class="result-meta-box"><div class="rmb-label">TIME</div><div class="rmb-value" id="r-time">00:00</div></div>
+        <div class="result-meta-box"><div class="rmb-label">ERRORS</div><div class="rmb-value" id="r-errors">0</div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script type="application/json" id="rp-data">{"id": 19, "title": "Prime Numbers Up To N", "file": "print-prime-numbers-up-to-n.html", "difficulty": "Medium", "topic": "Math", "sol": "sol/019.json?v=4"}</script>
+<script defer src="coding-core.js?v=4"></script>
+<script defer src="code-typing.js?v=5"></script>
+</body>
+</html>

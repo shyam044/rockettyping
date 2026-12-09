@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nature of Quadratic Roots in Python, Java, C++ &amp; More | Rocket Typing</title>
+<meta name="description" content="Decide if a quadratic equation has two, one or no real roots from its discriminant, in 13 languages – Python, Java, C++, JavaScript, Go and more.">
+<meta name="keywords" content="nature of quadratic roots, discriminant program, quadratic equation roots in python, quadratic roots in java, discriminant in c++, if else practice, real roots program">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<link rel="canonical" href="https://www.rockettyping.com/coding/quadratic-roots-nature">
+<meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Nature of Quadratic Roots in Python, Java, C++ &amp; More | Rocket Typing">
+<meta property="og:description" content="Decide if a quadratic equation has two, one or no real roots from its discriminant, in 13 languages – Python, Java, C++, JavaScript, Go and more.">
+<meta property="og:url" content="https://www.rockettyping.com/coding/quadratic-roots-nature">
+<meta property="og:image" content="https://www.rockettyping.com/images/og-banner.webp">
+<meta property="og:site_name" content="Rocket Typing">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Nature of Quadratic Roots in Python, Java, C++ &amp; More | Rocket Typing">
+<meta name="twitter:description" content="Decide if a quadratic equation has two, one or no real roots from its discriminant, in 13 languages – Python, Java, C++, JavaScript, Go and more.">
+<meta name="twitter:image" content="https://www.rockettyping.com/images/og-banner.webp">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Nature of Quadratic Roots — Typing Practice in 13 Languages",
+  "description": "Decide if a quadratic equation has two, one or no real roots from its discriminant, in 13 languages – Python, Java, C++, JavaScript, Go and more.",
+  "educationalLevel": "Beginner",
+  "learningResourceType": "Typing exercise",
+  "teaches": "Nature of Quadratic Roots in 13 programming languages",
+  "inLanguage": "en",
+  "isAccessibleForFree": false,
+  "isPartOf": {
+    "@type": "Course",
+    "name": "Coding Practice with Typing Speed Test",
+    "url": "https://www.rockettyping.com/coding/"
+  },
+  "provider": {
+    "@type": "Organization",
+    "name": "Rocket Typing",
+    "sameAs": "https://www.rockettyping.com"
+  },
+  "url": "https://www.rockettyping.com/coding/quadratic-roots-nature"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is the discriminant of a quadratic equation?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It is b*b - 4*a*c. If it is positive there are two different real roots, if it is zero there is one repeated root, and if it is negative there are no real roots."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I need a square root to decide the nature of the roots?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. You only compare the discriminant with zero. The square root is needed only when you want to compute the actual roots."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can the discriminant overflow?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "With small inputs no, but for large values use a 64-bit integer type such as long in Java or long long in C and C++."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.rockettyping.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Coding Practice",
+      "item": "https://www.rockettyping.com/coding/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Nature of Quadratic Roots",
+      "item": "https://www.rockettyping.com/coding/quadratic-roots-nature"
+    }
+  ]
+}
+</script>
+<link rel="icon" type="image/png" sizes="32x32" href="../images/favicon-32.webp">
+<link rel="icon" type="image/png" sizes="16x16" href="../images/favicon-16.webp">
+<link rel="apple-touch-icon" href="../images/logo-192.webp">
+<meta name="theme-color" content="#0a0a23">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link id="font-css" rel="stylesheet" media="print" href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;500;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;500;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap"></noscript>
+<link rel="stylesheet" href="coding.css?v=5">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-136SVFZRDF"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-136SVFZRDF');</script>
+<script type="text/javascript" async="async" data-noptimize="1" data-cfasync="false" src="//scripts.scriptwrapper.com/tags/31b6b722-d3b7-49a8-acd3-2264f19c9dc5.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#seo-content">Skip to the article</a>
+<nav class="nav" aria-label="Main">
+  <a href="/" class="nav-logo"><span class="rocket" aria-hidden="true">🚀</span>Rocket<span>Typing</span></a>
+  <div class="nav-links">
+    <a href="/" class="nav-btn">⌨️ Typing Test</a>
+    <a href="./#dashboard" class="nav-btn">Dashboard</a>
+    <a href="./#problems" class="nav-btn active">Problems</a>
+    <a href="./#profile" class="nav-btn">Profile</a>
+  </div>
+</nav>
+
+<div id="app">
+  <div id="view-workspace" class="view active">
+    <!-- Left: problem description -->
+    <div class="workspace-sidebar">
+      <div class="sidebar-tabs" role="tablist">
+        <button type="button" class="sidebar-tab active" role="tab" aria-selected="true" data-tab="desc">Description</button>
+        <button type="button" class="sidebar-tab" role="tab" aria-selected="false" data-tab="notes">Notes</button>
+        <button type="button" class="sidebar-tab" role="tab" aria-selected="false" data-tab="hint">Hint</button>
+      </div>
+      <div class="sidebar-content" id="sidebar-desc">
+<div class="prob-meta"><h1>#42 Nature of Quadratic Roots</h1><span class="badge easy">Easy</span><span class="meta-pill">🏷 Conditions</span><span class="meta-pill prem-pill">🔒 Premium</span><button type="button" class="bm-btn" id="bm-btn">🔖 Bookmark</button></div><div class="prob-section"><h2>Problem Statement</h2><div class="prob-text">You are given the integer coefficients <b>a</b>, <b>b</b> and <b>c</b> of a quadratic equation <code>ax^2 + bx + c = 0</code> (a is not zero).<br><br>Compute the discriminant <code>b*b - 4*a*c</code> and print:<br>- <code>Two real roots</code> if it is greater than 0<br>- <code>One real root</code> if it equals 0<br>- <code>No real roots</code> if it is less than 0</div></div><div class="prob-section"><h2>Input Format</h2><div class="prob-text">• Line 1: integer a (a ≠ 0)<br>• Line 2: integer b<br>• Line 3: integer c</div></div><div class="prob-section"><h2>Output Format</h2><div class="prob-text">One line: <code>Two real roots</code>, <code>One real root</code> or <code>No real roots</code>.</div></div><div class="prob-section"><h2>Constraints</h2><div class="prob-text">• a ≠ 0<br>• -1000 ≤ a, b, c ≤ 1000</div></div><div class="prob-section"><h2>Sample Input</h2><div class="io-box">1
+-3
+2</div></div><div class="prob-section"><h2>Sample Output</h2><div class="io-box">Two real roots</div></div><div class="prob-section"><h2>Explanation</h2><div class="prob-text">For <code>x^2 - 3x + 2</code> the discriminant is <code>9 - 8 = 1</code>, which is positive, so there are two real roots.</div></div>
+      </div>
+      <div class="sidebar-content" id="sidebar-notes" hidden>
+        <textarea id="notes-area" class="notes-area" maxlength="5000" aria-label="Your notes" placeholder="Write your personal notes for this problem…"></textarea>
+      </div>
+      <div class="sidebar-content" id="sidebar-hint" hidden>
+        <div class="hint-box">First compute d = b*b - 4*a*c, then compare d with 0.</div>
+      </div>
+      <div class="prob-nav">
+        <a id="nav-prev" href="./" hidden>← Prev</a>
+        <span id="nav-pos"></span>
+        <a id="nav-next" href="./" hidden>Next →</a>
+      </div>
+    </div>
+
+    <!-- Right: typing practice -->
+    <div class="workspace-main">
+      <div class="editor-toolbar" id="toolbar" hidden>
+        <div id="toolbar-controls" hidden>
+          <select class="lang-select" id="lang-select" aria-label="Programming language"></select>
+          <select class="lang-select method-select" id="method-select" aria-label="Solution method" hidden></select>
+          <button type="button" class="editor-btn" id="reset-btn" title="Back to the walkthrough">↺ Reset</button>
+          <span class="meta-line" id="meta-line"></span>
+        </div>
+        <div class="toolbar-spacer"></div>
+        <span class="wpm-live" id="wpm-live" aria-live="off">0 WPM</span>
+        <span class="timer-display" id="timer">00:00</span>
+      </div>
+
+      <div class="stage">
+        <!-- checking subscription -->
+        <div class="gate" id="gate-checking" hidden>
+          <div class="gate-card" role="status"><div class="gate-spin"></div><p>Checking your subscription…</p></div>
+        </div>
+
+        <!-- locked (problems 2+ without Premium) -->
+        <div class="gate" id="gate-locked" >
+          <div class="gate-card">
+            <div class="lock" aria-hidden="true">🔒</div>
+            <h2>Problem #42 is a Premium problem</h2>
+            <p>Problem #1 is free to try. Subscribe to unlock all 100 coding problems — every language, every solution, with line-by-line walkthroughs.</p>
+            <ul>
+              <li>✅ 100 problems in concept order</li>
+              <li>✅ 13 languages · 1,500+ solutions</li>
+              <li>✅ WPM, accuracy, consistency &amp; graph for every run</li>
+            </ul>
+            <div><button type="button" class="btn-gold" id="upgrade-btn">🚀 Subscribe to unlock</button></div>
+            <p class="small" id="gate-note">Already subscribed? <a class="seo-link" href="/">Log in on the main page</a> and come back.</p>
+          </div>
+        </div>
+
+        <!-- practice -->
+        <div id="practice" hidden>
+          <div class="pv-wrap" id="preview-wrap">
+            <div class="pv-body" id="preview-body" aria-label="Walkthrough">Loading…</div>
+            <div class="pv-actions">
+              <button type="button" class="btn-gold" id="start-btn">⌨️ Start typing</button>
+              <span class="pv-hint">Read the walkthrough, then start. Press <kbd>Enter</kbd> to begin.</span>
+            </div>
+          </div>
+          <div class="tp-wrap" id="typing-wrap" hidden>
+            <div class="tp-box" id="tp-box">
+              <div class="tp-bar-wrap"><div class="tp-bar" id="tp-bar"></div></div>
+              <div class="tp-text" id="tp-text" aria-label="Code to type"></div>
+              <textarea id="tp-input" class="tp-input" aria-label="Type the code shown" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" inputmode="text" enterkeyhint="enter"></textarea>
+              <div class="tp-focus-hint">Tap or click here and start typing</div>
+            </div>
+            <div class="tp-bottom">
+              <span class="tp-help">Indentation and blank lines are filled in for you. Wrong key? The cursor waits for the right one. <kbd>Esc</kbd> restarts.</span>
+              <button type="button" class="editor-btn" id="tp-restart">↻ Restart</button>
+              <button type="button" class="editor-btn" id="tp-new">☰ Walkthrough</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div><!-- #app -->
+
+<main class="seo-content" id="seo-content">
+  <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="./">Coding Practice</a> / Nature of Quadratic Roots</nav>
+
+  <h2>About this problem: Nature of Quadratic Roots</h2>
+  <p>For a quadratic equation <code>ax^2 + bx + c = 0</code>, the value <code>b*b - 4*a*c</code> is called the discriminant. Its sign tells you whether the equation has two real roots, one repeated real root or no real roots at all.</p><p>The task needs no square roots: you compute one number and compare it with zero using an <code>if / else if / else</code> chain. It is a compact example of three-way branching on a single value.</p>
+  <div class="seo-facts">
+    <span class="badge easy">Easy</span>
+    <span class="meta-pill">🏷 Conditions</span>
+    <span class="meta-pill">13 languages</span>
+    <span class="meta-pill">15 reference solutions</span>
+  </div>
+  <div class="lang-chips"><span class="meta-pill">Python</span><span class="meta-pill">JavaScript</span><span class="meta-pill">Java</span><span class="meta-pill">C++</span><span class="meta-pill">C</span><span class="meta-pill">TypeScript</span><span class="meta-pill">Go</span><span class="meta-pill">Rust</span><span class="meta-pill">Kotlin</span><span class="meta-pill">Swift</span><span class="meta-pill">PHP</span><span class="meta-pill">C#</span><span class="meta-pill">Ruby</span></div>
+
+  <h2>Nature of Quadratic Roots — solutions in 13 languages</h2>
+<details class="seo-lang" open>
+<summary><h3>Nature of Quadratic Roots in Python — 3 solutions</h3></summary>
+<h4>if / elif / else</h4>
+<pre><code class="language-python">a = int(input())
+b = int(input())
+c = int(input())
+d = b * b - 4 * a * c
+if d &gt; 0:
+    print(&quot;Two real roots&quot;)
+elif d == 0:
+    print(&quot;One real root&quot;)
+else:
+    print(&quot;No real roots&quot;)</code></pre>
+<ol class="seo-explain"><li>Reads a.</li><li>Reads b.</li><li>Reads c.</li><li>The discriminant decides the nature of the roots.</li><li>Positive discriminant.</li><li>Zero discriminant.</li><li>Negative discriminant.</li></ol>
+<p class="seo-more">+ 2 more Python solutions to type with a Premium account.</p>
+</details>
+<details class="seo-lang">
+<summary><h3>Nature of Quadratic Roots in JavaScript — 1 solution</h3></summary>
+<h4>if / else</h4>
+<pre><code class="language-javascript">const lines = require(&quot;fs&quot;).readFileSync(0, &quot;utf8&quot;).trim().split(&quot;\n&quot;).map(Number);
+const d = lines[1] * lines[1] - 4 * lines[0] * lines[2];
+if (d &gt; 0) {
+    console.log(&quot;Two real roots&quot;);
+} else if (d === 0) {
+    console.log(&quot;One real root&quot;);
+} else {
+    console.log(&quot;No real roots&quot;);
+}</code></pre>
+<ol class="seo-explain"><li>Reads the three numbers.</li><li>The discriminant b*b - 4*a*c.</li><li>Positive discriminant.</li><li>Zero discriminant.</li><li>Negative discriminant.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Nature of Quadratic Roots in Java — 1 solution</h3></summary>
+<h4>if / else</h4>
+<pre><code class="language-java">import java.util.Scanner;
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        long a = sc.nextLong();
+        long b = sc.nextLong();
+        long c = sc.nextLong();
+        long d = b * b - 4 * a * c;
+        if (d &gt; 0) {
+            System.out.println(&quot;Two real roots&quot;);
+        } else if (d == 0) {
+            System.out.println(&quot;One real root&quot;);
+        } else {
+            System.out.println(&quot;No real roots&quot;);
+        }
+    }
+}</code></pre>
+<ol class="seo-explain"><li>Imports Scanner.</li><li>Every Java program lives in a class.</li><li>The program starts here.</li><li>Creates the input reader.</li><li>Reads a.</li><li>Reads b.</li><li>Reads c.</li><li>The discriminant.</li><li>Positive discriminant.</li><li>Zero discriminant.</li><li>Negative discriminant.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Nature of Quadratic Roots in C++ — 1 solution</h3></summary>
+<h4>if / else</h4>
+<pre><code class="language-cpp">#include &lt;iostream&gt;
+using namespace std;
+int main() {
+    long long a, b, c;
+    cin &gt;&gt; a &gt;&gt; b &gt;&gt; c;
+    long long d = b * b - 4 * a * c;
+    if (d &gt; 0) {
+        cout &lt;&lt; &quot;Two real roots&quot; &lt;&lt; endl;
+    } else if (d == 0) {
+        cout &lt;&lt; &quot;One real root&quot; &lt;&lt; endl;
+    } else {
+        cout &lt;&lt; &quot;No real roots&quot; &lt;&lt; endl;
+    }
+    return 0;
+}</code></pre>
+<ol class="seo-explain"><li>Imports input and output.</li><li>Lets us write cin and cout directly.</li><li>The program starts here.</li><li>Variables for the input.</li><li>Reads the three numbers.</li><li>The discriminant.</li><li>Positive discriminant.</li><li>Zero discriminant.</li><li>Negative discriminant.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Nature of Quadratic Roots in C — 1 solution</h3></summary>
+<h4>if / else</h4>
+<pre><code class="language-c">#include &lt;stdio.h&gt;
+int main() {
+    long long a, b, c;
+    scanf(&quot;%lld %lld %lld&quot;, &amp;a, &amp;b, &amp;c);
+    long long d = b * b - 4 * a * c;
+    if (d &gt; 0) {
+        printf(&quot;Two real roots\n&quot;);
+    } else if (d == 0) {
+        printf(&quot;One real root\n&quot;);
+    } else {
+        printf(&quot;No real roots\n&quot;);
+    }
+    return 0;
+}</code></pre>
+<ol class="seo-explain"><li>Imports printf and scanf.</li><li>The program starts here.</li><li>Variables for the input.</li><li>Reads the three numbers.</li><li>The discriminant.</li><li>Positive discriminant.</li><li>Zero discriminant.</li><li>Negative discriminant.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Nature of Quadratic Roots in TypeScript — 1 solution</h3></summary>
+<h4>if / else</h4>
+<pre><code class="language-typescript">const lines: number[] = require(&quot;fs&quot;).readFileSync(0, &quot;utf8&quot;).trim().split(&quot;\n&quot;).map(Number);
+const d: number = lines[1] * lines[1] - 4 * lines[0] * lines[2];
+if (d &gt; 0) {
+    console.log(&quot;Two real roots&quot;);
+} else if (d === 0) {
+    console.log(&quot;One real root&quot;);
+} else {
+    console.log(&quot;No real roots&quot;);
+}</code></pre>
+<ol class="seo-explain"><li>Reads the three numbers.</li><li>The discriminant b*b - 4*a*c.</li><li>Positive discriminant.</li><li>Zero discriminant.</li><li>Negative discriminant.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Nature of Quadratic Roots in Go — 1 solution</h3></summary>
+<h4>switch</h4>
+<pre><code class="language-go">package main
+import &quot;fmt&quot;
+func main() {
+    var a, b, c int
+    fmt.Scan(&amp;a, &amp;b, &amp;c)
+    d := b*b - 4*a*c
+    switch {
+    case d &gt; 0:
+        fmt.Println(&quot;Two real roots&quot;)
+    case d == 0:
+        fmt.Println(&quot;One real root&quot;)
+    default:
+        fmt.Println(&quot;No real roots&quot;)
+    }
+}</code></pre>
+<ol class="seo-explain"><li>Every Go program is in package main.</li><li>Imports the formatting package.</li><li>The program starts here.</li><li>Variables for the input.</li><li>Reads the three numbers.</li><li>The discriminant.</li><li>Tests conditions in order.</li><li>Positive discriminant.</li><li>Zero discriminant.</li><li>Negative discriminant.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Nature of Quadratic Roots in Rust — 1 solution</h3></summary>
+<h4>if / else</h4>
+<pre><code class="language-rust">use std::io::{self, Read};
+fn main() {
+    let mut text = String::new();
+    io::stdin().read_to_string(&amp;mut text).unwrap();
+    let n: Vec&lt;i64&gt; = text.split_whitespace().map(|x| x.parse().unwrap()).collect();
+    let d = n[1] * n[1] - 4 * n[0] * n[2];
+    if d &gt; 0 {
+        println!(&quot;Two real roots&quot;);
+    } else if d == 0 {
+        println!(&quot;One real root&quot;);
+    } else {
+        println!(&quot;No real roots&quot;);
+    }
+}</code></pre>
+<ol class="seo-explain"><li>Imports what is needed to read input.</li><li>The program starts here.</li><li>A string to hold the input.</li><li>Reads all of standard input.</li><li>Splits into numbers.</li><li>The discriminant.</li><li>Positive discriminant.</li><li>Zero discriminant.</li><li>Negative discriminant.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Nature of Quadratic Roots in Kotlin — 1 solution</h3></summary>
+<h4>if / else</h4>
+<pre><code class="language-kotlin">fun main() {
+    val a = readLine()!!.trim().toLong()
+    val b = readLine()!!.trim().toLong()
+    val c = readLine()!!.trim().toLong()
+    val d = b * b - 4 * a * c
+    if (d &gt; 0) {
+        println(&quot;Two real roots&quot;)
+    } else if (d == 0L) {
+        println(&quot;One real root&quot;)
+    } else {
+        println(&quot;No real roots&quot;)
+    }
+}</code></pre>
+<ol class="seo-explain"><li>The program starts here.</li><li>Reads a.</li><li>Reads b.</li><li>Reads c.</li><li>The discriminant.</li><li>Positive discriminant.</li><li>Zero discriminant.</li><li>Negative discriminant.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Nature of Quadratic Roots in Swift — 1 solution</h3></summary>
+<h4>if / else</h4>
+<pre><code class="language-swift">let a = Int(readLine()!)!
+let b = Int(readLine()!)!
+let c = Int(readLine()!)!
+let d = b * b - 4 * a * c
+if d &gt; 0 {
+    print(&quot;Two real roots&quot;)
+} else if d == 0 {
+    print(&quot;One real root&quot;)
+} else {
+    print(&quot;No real roots&quot;)
+}</code></pre>
+<ol class="seo-explain"><li>Reads a.</li><li>Reads b.</li><li>Reads c.</li><li>The discriminant.</li><li>Positive discriminant.</li><li>Zero discriminant.</li><li>Negative discriminant.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Nature of Quadratic Roots in PHP — 1 solution</h3></summary>
+<h4>if / elseif</h4>
+<pre><code class="language-php">&lt;?php
+$a = (int)trim(fgets(STDIN));
+$b = (int)trim(fgets(STDIN));
+$c = (int)trim(fgets(STDIN));
+$d = $b * $b - 4 * $a * $c;
+if ($d &gt; 0) {
+    echo &quot;Two real roots\n&quot;;
+} elseif ($d == 0) {
+    echo &quot;One real root\n&quot;;
+} else {
+    echo &quot;No real roots\n&quot;;
+}</code></pre>
+<ol class="seo-explain"><li>Starts PHP code.</li><li>Reads a.</li><li>Reads b.</li><li>Reads c.</li><li>The discriminant.</li><li>Positive discriminant.</li><li>Zero discriminant.</li><li>Negative discriminant.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Nature of Quadratic Roots in C# — 1 solution</h3></summary>
+<h4>if / else</h4>
+<pre><code class="language-csharp">using System;
+class Program {
+    static void Main() {
+        long a = long.Parse(Console.ReadLine());
+        long b = long.Parse(Console.ReadLine());
+        long c = long.Parse(Console.ReadLine());
+        long d = b * b - 4 * a * c;
+        if (d &gt; 0) {
+            Console.WriteLine(&quot;Two real roots&quot;);
+        } else if (d == 0) {
+            Console.WriteLine(&quot;One real root&quot;);
+        } else {
+            Console.WriteLine(&quot;No real roots&quot;);
+        }
+    }
+}</code></pre>
+<ol class="seo-explain"><li>Imports the System namespace.</li><li>Every C# program lives inside a class.</li><li>The program starts here.</li><li>Reads a.</li><li>Reads b.</li><li>Reads c.</li><li>The discriminant.</li><li>Positive discriminant.</li><li>Zero discriminant.</li><li>Negative discriminant.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Nature of Quadratic Roots in Ruby — 1 solution</h3></summary>
+<h4>if / elsif</h4>
+<pre><code class="language-ruby">a = gets.to_i
+b = gets.to_i
+c = gets.to_i
+d = b * b - 4 * a * c
+if d &gt; 0
+  puts &quot;Two real roots&quot;
+elsif d == 0
+  puts &quot;One real root&quot;
+else
+  puts &quot;No real roots&quot;
+end</code></pre>
+<ol class="seo-explain"><li>Reads a.</li><li>Reads b.</li><li>Reads c.</li><li>The discriminant.</li><li>Positive discriminant.</li><li>Zero discriminant.</li><li>Negative discriminant.</li></ol>
+</details>
+
+  <h2>How to practise this problem</h2>
+  <p>Rocket Typing turns every coding problem into typing practice. Pick your language and method above the editor, read the line-by-line walkthrough, then type the solution. Nothing is compiled or run — when you finish, you get your <b>WPM, raw speed, accuracy and consistency</b> plus the rocket graph, just like the main typing test.</p>
+
+  <h2>Frequently asked questions</h2>
+  <div class="seo-faq-q">What is the discriminant of a quadratic equation?</div><p>It is b*b - 4*a*c. If it is positive there are two different real roots, if it is zero there is one repeated root, and if it is negative there are no real roots.</p><div class="seo-faq-q">Do I need a square root to decide the nature of the roots?</div><p>No. You only compare the discriminant with zero. The square root is needed only when you want to compute the actual roots.</p><div class="seo-faq-q">Can the discriminant overflow?</div><p>With small inputs no, but for large values use a 64-bit integer type such as long in Java or long long in C and C++.</p>
+
+  <h2>More coding problems</h2>
+  <ul class="related-list"><li><a href="days-in-a-month.html">#41 Days in a Month</a><span class="badge easy">Easy</span></li><li><a href="sum-of-1-to-n.html">#43 Sum of 1 to N</a><span class="badge easy">Easy</span></li><li><a href="compare-two-numbers.html">#9 Compare Two Numbers</a><span class="badge easy">Easy</span></li><li><a href="job-application-eligibility-check.html">#10 Job Application Eligibility Check</a><span class="badge easy">Easy</span></li><li><a href="even-or-odd.html">#31 Even or Odd</a><span class="badge easy">Easy</span></li><li><a href="positive-negative-or-zero.html">#32 Positive, Negative or Zero</a><span class="badge easy">Easy</span></li><li><a href="largest-of-three-numbers.html">#33 Largest of Three Numbers</a><span class="badge easy">Easy</span></li><li><a href="leap-year-check.html">#34 Leap Year Check</a><span class="badge easy">Easy</span></li></ul>
+  <p><a class="seo-btn" href="./#problems">All coding problems →</a></p>
+</main>
+
+<!-- ══ RESULT (same look as the main typing test) ══ -->
+<div class="result-overlay" id="result-overlay" hidden>
+  <div id="result" role="dialog" aria-modal="true" aria-label="Your typing result">
+    <button type="button" class="result-x" id="r-close" aria-label="Close result">✕</button>
+    <div class="result-layout">
+      <div class="result-stats-panel">
+        <div class="main-stat" id="r-wpm"></div>
+        <div class="stat" id="r-raw"></div>
+        <div class="stat" id="r-acc"></div>
+        <div class="stat" id="r-cons"></div>
+      </div>
+      <div class="result-chart-panel">
+        <div class="tip-box"><strong>MISSION TIP:</strong> <span id="tip-text"></span></div>
+        <canvas id="rocket-chart" role="img" aria-label="Graph of your WPM, raw speed and burst speed per second"></canvas>
+        <div class="chart-tooltip" id="chart-tooltip" hidden>
+          <div class="tt-sec" id="ctt-sec"></div>
+          <div class="tt-row"><span class="tt-dot" style="background:#ff2244"></span>errors <b id="ctt-errors" style="color:#ff2244"></b></div>
+          <div class="tt-row"><span class="tt-dot" style="background:#ffd700"></span>wpm <b id="ctt-wpm" style="color:#ffd700"></b></div>
+          <div class="tt-row"><span class="tt-dot" style="background:#00e6cc"></span>raw <b id="ctt-raw" style="color:#00e6cc"></b></div>
+          <div class="tt-row"><span class="tt-dot" style="background:#ff9900"></span>burst <b id="ctt-burst" style="color:#ff9900"></b></div>
+        </div>
+      </div>
+    </div>
+    <div class="result-bottom-row">
+      <div class="result-meta-box"><div class="rmb-label">TEST TYPE</div><div class="rmb-value" id="r-type">code</div><div class="rmb-sub" id="r-sub"></div></div>
+      <div class="result-buttons">
+        <button type="button" class="btn-gold" id="r-retry">RETRY</button>
+        <a class="btn-ghost" id="r-next" href="./" hidden>NEXT PROBLEM →</a>
+        <a class="btn-ghost" href="./#problems">ALL PROBLEMS</a>
+      </div>
+      <div class="result-meta-group">
+        <div class="result-meta-box"><div class="rmb-label">TIME</div><div class="rmb-value" id="r-time">00:00</div></div>
+        <div class="result-meta-box"><div class="rmb-label">ERRORS</div><div class="rmb-value" id="r-errors">0</div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script type="application/json" id="rp-data">{"id": 42, "title": "Nature of Quadratic Roots", "file": "quadratic-roots-nature.html", "difficulty": "Easy", "topic": "Conditions", "sol": "sol/042.json?v=4"}</script>
+<script defer src="coding-core.js?v=4"></script>
+<script defer src="code-typing.js?v=5"></script>
+</body>
+</html>

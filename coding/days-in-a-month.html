@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Days in a Month in Python, Java, C++ &amp; More | Rocket Typing</title>
+<meta name="description" content="Print the number of days in a given month and year, with leap years, in 13 languages – if / else if / else in Python, Java, C++, JavaScript, Go and more.">
+<meta name="keywords" content="days in a month, days in a month in python, days in a month in java, number of days in month c++, leap year february, month days program, if else practice">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<link rel="canonical" href="https://www.rockettyping.com/coding/days-in-a-month">
+<meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Days in a Month in Python, Java, C++ &amp; More | Rocket Typing">
+<meta property="og:description" content="Print the number of days in a given month and year, with leap years, in 13 languages – if / else if / else in Python, Java, C++, JavaScript, Go and more.">
+<meta property="og:url" content="https://www.rockettyping.com/coding/days-in-a-month">
+<meta property="og:image" content="https://www.rockettyping.com/images/og-banner.webp">
+<meta property="og:site_name" content="Rocket Typing">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Days in a Month in Python, Java, C++ &amp; More | Rocket Typing">
+<meta name="twitter:description" content="Print the number of days in a given month and year, with leap years, in 13 languages – if / else if / else in Python, Java, C++, JavaScript, Go and more.">
+<meta name="twitter:image" content="https://www.rockettyping.com/images/og-banner.webp">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Days in a Month — Typing Practice in 13 Languages",
+  "description": "Print the number of days in a given month and year, with leap years, in 13 languages – if / else if / else in Python, Java, C++, JavaScript, Go and more.",
+  "educationalLevel": "Beginner",
+  "learningResourceType": "Typing exercise",
+  "teaches": "Days in a Month in 13 programming languages",
+  "inLanguage": "en",
+  "isAccessibleForFree": false,
+  "isPartOf": {
+    "@type": "Course",
+    "name": "Coding Practice with Typing Speed Test",
+    "url": "https://www.rockettyping.com/coding/"
+  },
+  "provider": {
+    "@type": "Organization",
+    "name": "Rocket Typing",
+    "sameAs": "https://www.rockettyping.com"
+  },
+  "url": "https://www.rockettyping.com/coding/days-in-a-month"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How do you know if a year is a leap year?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A year is a leap year if it is divisible by 4 and not by 100, or if it is divisible by 400. So 2000 and 2024 are leap years, while 1900 and 2023 are not."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How can I avoid a long if chain for the months?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Store the days of each month in a list and use month - 1 as the index, then change February to 29 when the year is a leap year."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which months have 30 days?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "April, June, September and November have 30 days. February has 28 or 29, and every other month has 31."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.rockettyping.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Coding Practice",
+      "item": "https://www.rockettyping.com/coding/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Days in a Month",
+      "item": "https://www.rockettyping.com/coding/days-in-a-month"
+    }
+  ]
+}
+</script>
+<link rel="icon" type="image/png" sizes="32x32" href="../images/favicon-32.webp">
+<link rel="icon" type="image/png" sizes="16x16" href="../images/favicon-16.webp">
+<link rel="apple-touch-icon" href="../images/logo-192.webp">
+<meta name="theme-color" content="#0a0a23">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link id="font-css" rel="stylesheet" media="print" href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;500;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;500;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap"></noscript>
+<link rel="stylesheet" href="coding.css?v=5">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-136SVFZRDF"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-136SVFZRDF');</script>
+<script type="text/javascript" async="async" data-noptimize="1" data-cfasync="false" src="//scripts.scriptwrapper.com/tags/31b6b722-d3b7-49a8-acd3-2264f19c9dc5.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#seo-content">Skip to the article</a>
+<nav class="nav" aria-label="Main">
+  <a href="/" class="nav-logo"><span class="rocket" aria-hidden="true">🚀</span>Rocket<span>Typing</span></a>
+  <div class="nav-links">
+    <a href="/" class="nav-btn">⌨️ Typing Test</a>
+    <a href="./#dashboard" class="nav-btn">Dashboard</a>
+    <a href="./#problems" class="nav-btn active">Problems</a>
+    <a href="./#profile" class="nav-btn">Profile</a>
+  </div>
+</nav>
+
+<div id="app">
+  <div id="view-workspace" class="view active">
+    <!-- Left: problem description -->
+    <div class="workspace-sidebar">
+      <div class="sidebar-tabs" role="tablist">
+        <button type="button" class="sidebar-tab active" role="tab" aria-selected="true" data-tab="desc">Description</button>
+        <button type="button" class="sidebar-tab" role="tab" aria-selected="false" data-tab="notes">Notes</button>
+        <button type="button" class="sidebar-tab" role="tab" aria-selected="false" data-tab="hint">Hint</button>
+      </div>
+      <div class="sidebar-content" id="sidebar-desc">
+<div class="prob-meta"><h1>#41 Days in a Month</h1><span class="badge easy">Easy</span><span class="meta-pill">🏷 Conditions</span><span class="meta-pill prem-pill">🔒 Premium</span><button type="button" class="bm-btn" id="bm-btn">🔖 Bookmark</button></div><div class="prob-section"><h2>Problem Statement</h2><div class="prob-text">You are given a <b>month</b> number (1 to 12) and a <b>year</b>.<br><br>Print the number of days in that month. February has <b>29</b> days in a leap year and <b>28</b> otherwise.<br><br>A year is a leap year if it is divisible by 4 and not by 100, or if it is divisible by 400.</div></div><div class="prob-section"><h2>Input Format</h2><div class="prob-text">• Line 1: an integer month (1 to 12)<br>• Line 2: an integer year</div></div><div class="prob-section"><h2>Output Format</h2><div class="prob-text">A single integer: the number of days in that month.</div></div><div class="prob-section"><h2>Constraints</h2><div class="prob-text">• 1 ≤ month ≤ 12<br>• 1 ≤ year ≤ 9999</div></div><div class="prob-section"><h2>Sample Input</h2><div class="io-box">2
+2024</div></div><div class="prob-section"><h2>Sample Output</h2><div class="io-box">29</div></div><div class="prob-section"><h2>Explanation</h2><div class="prob-text">2024 is divisible by 4 and not by 100, so it is a leap year and February has <code>29</code> days.</div></div>
+      </div>
+      <div class="sidebar-content" id="sidebar-notes" hidden>
+        <textarea id="notes-area" class="notes-area" maxlength="5000" aria-label="Your notes" placeholder="Write your personal notes for this problem…"></textarea>
+      </div>
+      <div class="sidebar-content" id="sidebar-hint" hidden>
+        <div class="hint-box">Handle February first (using the leap year rule), then the four 30-day months, and let everything else be 31.</div>
+      </div>
+      <div class="prob-nav">
+        <a id="nav-prev" href="./" hidden>← Prev</a>
+        <span id="nav-pos"></span>
+        <a id="nav-next" href="./" hidden>Next →</a>
+      </div>
+    </div>
+
+    <!-- Right: typing practice -->
+    <div class="workspace-main">
+      <div class="editor-toolbar" id="toolbar" hidden>
+        <div id="toolbar-controls" hidden>
+          <select class="lang-select" id="lang-select" aria-label="Programming language"></select>
+          <select class="lang-select method-select" id="method-select" aria-label="Solution method" hidden></select>
+          <button type="button" class="editor-btn" id="reset-btn" title="Back to the walkthrough">↺ Reset</button>
+          <span class="meta-line" id="meta-line"></span>
+        </div>
+        <div class="toolbar-spacer"></div>
+        <span class="wpm-live" id="wpm-live" aria-live="off">0 WPM</span>
+        <span class="timer-display" id="timer">00:00</span>
+      </div>
+
+      <div class="stage">
+        <!-- checking subscription -->
+        <div class="gate" id="gate-checking" hidden>
+          <div class="gate-card" role="status"><div class="gate-spin"></div><p>Checking your subscription…</p></div>
+        </div>
+
+        <!-- locked (problems 2+ without Premium) -->
+        <div class="gate" id="gate-locked" >
+          <div class="gate-card">
+            <div class="lock" aria-hidden="true">🔒</div>
+            <h2>Problem #41 is a Premium problem</h2>
+            <p>Problem #1 is free to try. Subscribe to unlock all 100 coding problems — every language, every solution, with line-by-line walkthroughs.</p>
+            <ul>
+              <li>✅ 100 problems in concept order</li>
+              <li>✅ 13 languages · 1,500+ solutions</li>
+              <li>✅ WPM, accuracy, consistency &amp; graph for every run</li>
+            </ul>
+            <div><button type="button" class="btn-gold" id="upgrade-btn">🚀 Subscribe to unlock</button></div>
+            <p class="small" id="gate-note">Already subscribed? <a class="seo-link" href="/">Log in on the main page</a> and come back.</p>
+          </div>
+        </div>
+
+        <!-- practice -->
+        <div id="practice" hidden>
+          <div class="pv-wrap" id="preview-wrap">
+            <div class="pv-body" id="preview-body" aria-label="Walkthrough">Loading…</div>
+            <div class="pv-actions">
+              <button type="button" class="btn-gold" id="start-btn">⌨️ Start typing</button>
+              <span class="pv-hint">Read the walkthrough, then start. Press <kbd>Enter</kbd> to begin.</span>
+            </div>
+          </div>
+          <div class="tp-wrap" id="typing-wrap" hidden>
+            <div class="tp-box" id="tp-box">
+              <div class="tp-bar-wrap"><div class="tp-bar" id="tp-bar"></div></div>
+              <div class="tp-text" id="tp-text" aria-label="Code to type"></div>
+              <textarea id="tp-input" class="tp-input" aria-label="Type the code shown" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" inputmode="text" enterkeyhint="enter"></textarea>
+              <div class="tp-focus-hint">Tap or click here and start typing</div>
+            </div>
+            <div class="tp-bottom">
+              <span class="tp-help">Indentation and blank lines are filled in for you. Wrong key? The cursor waits for the right one. <kbd>Esc</kbd> restarts.</span>
+              <button type="button" class="editor-btn" id="tp-restart">↻ Restart</button>
+              <button type="button" class="editor-btn" id="tp-new">☰ Walkthrough</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div><!-- #app -->
+
+<main class="seo-content" id="seo-content">
+  <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="./">Coding Practice</a> / Days in a Month</nav>
+
+  <h2>About this problem: Days in a Month</h2>
+  <p>Given a month number and a year, print how many days that month has. Most months are fixed, but February has 29 days in a leap year, so the program has to combine a month check with the leap year rule.</p><p>This is a classic exercise in chaining conditions: a special case (February), a group of months (April, June, September, November) and a default (all the rest). Python also offers a lookup list and the built-in <code>calendar</code> module.</p>
+  <div class="seo-facts">
+    <span class="badge easy">Easy</span>
+    <span class="meta-pill">🏷 Conditions</span>
+    <span class="meta-pill">13 languages</span>
+    <span class="meta-pill">15 reference solutions</span>
+  </div>
+  <div class="lang-chips"><span class="meta-pill">Python</span><span class="meta-pill">JavaScript</span><span class="meta-pill">Java</span><span class="meta-pill">C++</span><span class="meta-pill">C</span><span class="meta-pill">TypeScript</span><span class="meta-pill">Go</span><span class="meta-pill">Rust</span><span class="meta-pill">Kotlin</span><span class="meta-pill">Swift</span><span class="meta-pill">PHP</span><span class="meta-pill">C#</span><span class="meta-pill">Ruby</span></div>
+
+  <h2>Days in a Month — solutions in 13 languages</h2>
+<details class="seo-lang" open>
+<summary><h3>Days in a Month in Python — 3 solutions</h3></summary>
+<h4>if / elif chain</h4>
+<pre><code class="language-python">month = int(input())
+year = int(input())
+leap = (year % 4 == 0 and year % 100 != 0) or year % 400 == 0
+if month == 2:
+    if leap:
+        print(29)
+    else:
+        print(28)
+elif month in (4, 6, 9, 11):
+    print(30)
+else:
+    print(31)</code></pre>
+<ol class="seo-explain"><li>Reads the month number.</li><li>Reads the year.</li><li>A year is a leap year if divisible by 4 but not by 100, or divisible by 400.</li><li>February is the special month.</li><li>Checks the leap year.</li><li>Leap February has 29 days.</li><li>Normal February has 28 days.</li><li>April, June, September and November.</li><li>These months have 30 days.</li><li>All remaining months have 31 days.</li></ol>
+<p class="seo-more">+ 2 more Python solutions to type with a Premium account.</p>
+</details>
+<details class="seo-lang">
+<summary><h3>Days in a Month in JavaScript — 1 solution</h3></summary>
+<h4>if / else chain</h4>
+<pre><code class="language-javascript">const lines = require(&quot;fs&quot;).readFileSync(0, &quot;utf8&quot;).trim().split(&quot;\n&quot;);
+const month = parseInt(lines[0]);
+const year = parseInt(lines[1]);
+const leap = (year % 4 === 0 &amp;&amp; year % 100 !== 0) || year % 400 === 0;
+if (month === 2) {
+    console.log(leap ? 29 : 28);
+} else if ([4, 6, 9, 11].includes(month)) {
+    console.log(30);
+} else {
+    console.log(31);
+}</code></pre>
+<ol class="seo-explain"><li>Reads all input lines.</li><li>The first line is the month.</li><li>The second line is the year.</li><li>Leap year rule.</li><li>February is special.</li><li>29 days in a leap year, otherwise 28.</li><li>April, June, September, November.</li><li>These have 30 days.</li><li>All others have 31 days.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Days in a Month in Java — 1 solution</h3></summary>
+<h4>if / else chain</h4>
+<pre><code class="language-java">import java.util.Scanner;
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int month = sc.nextInt();
+        int year = sc.nextInt();
+        boolean leap = (year % 4 == 0 &amp;&amp; year % 100 != 0) || year % 400 == 0;
+        if (month == 2) {
+            System.out.println(leap ? 29 : 28);
+        } else if (month == 4 || month == 6 || month == 9 || month == 11) {
+            System.out.println(30);
+        } else {
+            System.out.println(31);
+        }
+    }
+}</code></pre>
+<ol class="seo-explain"><li>Imports Scanner for reading input.</li><li>Every Java program lives in a class.</li><li>The program starts here.</li><li>Creates the input reader.</li><li>Reads the month.</li><li>Reads the year.</li><li>Leap year rule.</li><li>February is special.</li><li>29 days in a leap year, otherwise 28.</li><li>The 30-day months.</li><li>These have 30 days.</li><li>All others have 31 days.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Days in a Month in C++ — 1 solution</h3></summary>
+<h4>if / else chain</h4>
+<pre><code class="language-cpp">#include &lt;iostream&gt;
+using namespace std;
+int main() {
+    int month, year;
+    cin &gt;&gt; month &gt;&gt; year;
+    bool leap = (year % 4 == 0 &amp;&amp; year % 100 != 0) || year % 400 == 0;
+    if (month == 2) {
+        cout &lt;&lt; (leap ? 29 : 28) &lt;&lt; endl;
+    } else if (month == 4 || month == 6 || month == 9 || month == 11) {
+        cout &lt;&lt; 30 &lt;&lt; endl;
+    } else {
+        cout &lt;&lt; 31 &lt;&lt; endl;
+    }
+    return 0;
+}</code></pre>
+<ol class="seo-explain"><li>Imports input and output.</li><li>Lets us write cin and cout directly.</li><li>The program starts here.</li><li>Variables for the input.</li><li>Reads month then year.</li><li>Leap year rule.</li><li>February is special.</li><li>29 days in a leap year, otherwise 28.</li><li>The 30-day months.</li><li>These have 30 days.</li><li>All others have 31 days.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Days in a Month in C — 1 solution</h3></summary>
+<h4>if / else chain</h4>
+<pre><code class="language-c">#include &lt;stdio.h&gt;
+int main() {
+    int month, year;
+    scanf(&quot;%d %d&quot;, &amp;month, &amp;year);
+    int leap = (year % 4 == 0 &amp;&amp; year % 100 != 0) || year % 400 == 0;
+    if (month == 2) {
+        printf(&quot;%d\n&quot;, leap ? 29 : 28);
+    } else if (month == 4 || month == 6 || month == 9 || month == 11) {
+        printf(&quot;30\n&quot;);
+    } else {
+        printf(&quot;31\n&quot;);
+    }
+    return 0;
+}</code></pre>
+<ol class="seo-explain"><li>Imports printf and scanf.</li><li>The program starts here.</li><li>Variables for the input.</li><li>Reads month then year.</li><li>Leap year rule (1 = true).</li><li>February is special.</li><li>29 days in a leap year, otherwise 28.</li><li>The 30-day months.</li><li>These have 30 days.</li><li>All others have 31 days.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Days in a Month in TypeScript — 1 solution</h3></summary>
+<h4>if / else chain</h4>
+<pre><code class="language-typescript">const lines: string[] = require(&quot;fs&quot;).readFileSync(0, &quot;utf8&quot;).trim().split(&quot;\n&quot;);
+const month: number = parseInt(lines[0]);
+const year: number = parseInt(lines[1]);
+const leap: boolean = (year % 4 === 0 &amp;&amp; year % 100 !== 0) || year % 400 === 0;
+if (month === 2) {
+    console.log(leap ? 29 : 28);
+} else if ([4, 6, 9, 11].includes(month)) {
+    console.log(30);
+} else {
+    console.log(31);
+}</code></pre>
+<ol class="seo-explain"><li>Reads all input lines.</li><li>The first line is the month.</li><li>The second line is the year.</li><li>Leap year rule.</li><li>February is special.</li><li>29 days in a leap year, otherwise 28.</li><li>April, June, September, November.</li><li>These have 30 days.</li><li>All others have 31 days.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Days in a Month in Go — 1 solution</h3></summary>
+<h4>switch</h4>
+<pre><code class="language-go">package main
+import &quot;fmt&quot;
+func main() {
+    var month, year int
+    fmt.Scan(&amp;month, &amp;year)
+    leap := (year%4 == 0 &amp;&amp; year%100 != 0) || year%400 == 0
+    switch {
+    case month == 2 &amp;&amp; leap:
+        fmt.Println(29)
+    case month == 2:
+        fmt.Println(28)
+    case month == 4 || month == 6 || month == 9 || month == 11:
+        fmt.Println(30)
+    default:
+        fmt.Println(31)
+    }
+}</code></pre>
+<ol class="seo-explain"><li>Every Go program is in package main.</li><li>Imports the formatting package.</li><li>The program starts here.</li><li>Variables for the input.</li><li>Reads month then year.</li><li>Leap year rule.</li><li>A switch without a value tests conditions in order.</li><li>Leap February.</li><li>Normal February.</li><li>The 30-day months.</li><li>All other months.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Days in a Month in Rust — 1 solution</h3></summary>
+<h4>match</h4>
+<pre><code class="language-rust">use std::io::{self, Read};
+fn main() {
+    let mut text = String::new();
+    io::stdin().read_to_string(&amp;mut text).unwrap();
+    let nums: Vec&lt;i32&gt; = text.split_whitespace().map(|x| x.parse().unwrap()).collect();
+    let month = nums[0];
+    let year = nums[1];
+    let leap = (year % 4 == 0 &amp;&amp; year % 100 != 0) || year % 400 == 0;
+    let days = match month {
+        2 =&gt; if leap { 29 } else { 28 },
+        4 | 6 | 9 | 11 =&gt; 30,
+        _ =&gt; 31,
+    };
+    println!(&quot;{}&quot;, days);
+}</code></pre>
+<ol class="seo-explain"><li>Imports what is needed to read input.</li><li>The program starts here.</li><li>A string to hold the input.</li><li>Reads all of standard input.</li><li>Splits into numbers.</li><li>The first number is the month.</li><li>The second number is the year.</li><li>Leap year rule.</li><li>Chooses the number of days by month.</li><li>February depends on the leap year.</li><li>The 30-day months.</li><li>All others have 31 days.</li><li>Prints the answer.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Days in a Month in Kotlin — 1 solution</h3></summary>
+<h4>when</h4>
+<pre><code class="language-kotlin">fun main() {
+    val month = readLine()!!.trim().toInt()
+    val year = readLine()!!.trim().toInt()
+    val leap = (year % 4 == 0 &amp;&amp; year % 100 != 0) || year % 400 == 0
+    val days = when (month) {
+        2 -&gt; if (leap) 29 else 28
+        4, 6, 9, 11 -&gt; 30
+        else -&gt; 31
+    }
+    println(days)
+}</code></pre>
+<ol class="seo-explain"><li>The program starts here.</li><li>Reads the month.</li><li>Reads the year.</li><li>Leap year rule.</li><li>Chooses the number of days by month.</li><li>February depends on the leap year.</li><li>The 30-day months.</li><li>All others have 31 days.</li><li>Prints the answer.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Days in a Month in Swift — 1 solution</h3></summary>
+<h4>switch</h4>
+<pre><code class="language-swift">let month = Int(readLine()!)!
+let year = Int(readLine()!)!
+let leap = (year % 4 == 0 &amp;&amp; year % 100 != 0) || year % 400 == 0
+switch month {
+case 2:
+    print(leap ? 29 : 28)
+case 4, 6, 9, 11:
+    print(30)
+default:
+    print(31)
+}</code></pre>
+<ol class="seo-explain"><li>Reads the month.</li><li>Reads the year.</li><li>Leap year rule.</li><li>Chooses the number of days by month.</li><li>February.</li><li>29 days in a leap year, otherwise 28.</li><li>The 30-day months.</li><li>All other months.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Days in a Month in PHP — 1 solution</h3></summary>
+<h4>if / elseif chain</h4>
+<pre><code class="language-php">&lt;?php
+$month = (int)trim(fgets(STDIN));
+$year = (int)trim(fgets(STDIN));
+$leap = ($year % 4 == 0 &amp;&amp; $year % 100 != 0) || $year % 400 == 0;
+if ($month == 2) {
+    echo ($leap ? 29 : 28) . &quot;\n&quot;;
+} elseif (in_array($month, [4, 6, 9, 11])) {
+    echo &quot;30\n&quot;;
+} else {
+    echo &quot;31\n&quot;;
+}</code></pre>
+<ol class="seo-explain"><li>Starts PHP code.</li><li>Reads the month.</li><li>Reads the year.</li><li>Leap year rule.</li><li>February is special.</li><li>29 days in a leap year, otherwise 28.</li><li>The 30-day months.</li><li>These have 30 days.</li><li>All others have 31 days.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Days in a Month in C# — 1 solution</h3></summary>
+<h4>if / else chain</h4>
+<pre><code class="language-csharp">using System;
+class Program {
+    static void Main() {
+        int month = int.Parse(Console.ReadLine());
+        int year = int.Parse(Console.ReadLine());
+        bool leap = (year % 4 == 0 &amp;&amp; year % 100 != 0) || year % 400 == 0;
+        if (month == 2) {
+            Console.WriteLine(leap ? 29 : 28);
+        } else if (month == 4 || month == 6 || month == 9 || month == 11) {
+            Console.WriteLine(30);
+        } else {
+            Console.WriteLine(31);
+        }
+    }
+}</code></pre>
+<ol class="seo-explain"><li>Imports the System namespace.</li><li>Every C# program lives inside a class.</li><li>The program starts here.</li><li>Reads the month.</li><li>Reads the year.</li><li>Leap year rule.</li><li>February is special.</li><li>29 days in a leap year, otherwise 28.</li><li>The 30-day months.</li><li>These have 30 days.</li><li>All others have 31 days.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Days in a Month in Ruby — 1 solution</h3></summary>
+<h4>if / elsif chain</h4>
+<pre><code class="language-ruby">month = gets.to_i
+year = gets.to_i
+leap = (year % 4 == 0 &amp;&amp; year % 100 != 0) || year % 400 == 0
+if month == 2
+  puts leap ? 29 : 28
+elsif [4, 6, 9, 11].include?(month)
+  puts 30
+else
+  puts 31
+end</code></pre>
+<ol class="seo-explain"><li>Reads the month.</li><li>Reads the year.</li><li>Leap year rule.</li><li>February is special.</li><li>29 days in a leap year, otherwise 28.</li><li>The 30-day months.</li><li>These have 30 days.</li><li>All others have 31 days.</li></ol>
+</details>
+
+  <h2>How to practise this problem</h2>
+  <p>Rocket Typing turns every coding problem into typing practice. Pick your language and method above the editor, read the line-by-line walkthrough, then type the solution. Nothing is compiled or run — when you finish, you get your <b>WPM, raw speed, accuracy and consistency</b> plus the rocket graph, just like the main typing test.</p>
+
+  <h2>Frequently asked questions</h2>
+  <div class="seo-faq-q">How do you know if a year is a leap year?</div><p>A year is a leap year if it is divisible by 4 and not by 100, or if it is divisible by 400. So 2000 and 2024 are leap years, while 1900 and 2023 are not.</p><div class="seo-faq-q">How can I avoid a long if chain for the months?</div><p>Store the days of each month in a list and use month - 1 as the index, then change February to 29 when the year is a leap year.</p><div class="seo-faq-q">Which months have 30 days?</div><p>April, June, September and November have 30 days. February has 28 or 29, and every other month has 31.</p>
+
+  <h2>More coding problems</h2>
+  <ul class="related-list"><li><a href="simple-calculator.html">#40 Simple Calculator</a><span class="badge easy">Easy</span></li><li><a href="quadratic-roots-nature.html">#42 Nature of Quadratic Roots</a><span class="badge easy">Easy</span></li><li><a href="compare-two-numbers.html">#9 Compare Two Numbers</a><span class="badge easy">Easy</span></li><li><a href="job-application-eligibility-check.html">#10 Job Application Eligibility Check</a><span class="badge easy">Easy</span></li><li><a href="even-or-odd.html">#31 Even or Odd</a><span class="badge easy">Easy</span></li><li><a href="positive-negative-or-zero.html">#32 Positive, Negative or Zero</a><span class="badge easy">Easy</span></li><li><a href="largest-of-three-numbers.html">#33 Largest of Three Numbers</a><span class="badge easy">Easy</span></li><li><a href="leap-year-check.html">#34 Leap Year Check</a><span class="badge easy">Easy</span></li></ul>
+  <p><a class="seo-btn" href="./#problems">All coding problems →</a></p>
+</main>
+
+<!-- ══ RESULT (same look as the main typing test) ══ -->
+<div class="result-overlay" id="result-overlay" hidden>
+  <div id="result" role="dialog" aria-modal="true" aria-label="Your typing result">
+    <button type="button" class="result-x" id="r-close" aria-label="Close result">✕</button>
+    <div class="result-layout">
+      <div class="result-stats-panel">
+        <div class="main-stat" id="r-wpm"></div>
+        <div class="stat" id="r-raw"></div>
+        <div class="stat" id="r-acc"></div>
+        <div class="stat" id="r-cons"></div>
+      </div>
+      <div class="result-chart-panel">
+        <div class="tip-box"><strong>MISSION TIP:</strong> <span id="tip-text"></span></div>
+        <canvas id="rocket-chart" role="img" aria-label="Graph of your WPM, raw speed and burst speed per second"></canvas>
+        <div class="chart-tooltip" id="chart-tooltip" hidden>
+          <div class="tt-sec" id="ctt-sec"></div>
+          <div class="tt-row"><span class="tt-dot" style="background:#ff2244"></span>errors <b id="ctt-errors" style="color:#ff2244"></b></div>
+          <div class="tt-row"><span class="tt-dot" style="background:#ffd700"></span>wpm <b id="ctt-wpm" style="color:#ffd700"></b></div>
+          <div class="tt-row"><span class="tt-dot" style="background:#00e6cc"></span>raw <b id="ctt-raw" style="color:#00e6cc"></b></div>
+          <div class="tt-row"><span class="tt-dot" style="background:#ff9900"></span>burst <b id="ctt-burst" style="color:#ff9900"></b></div>
+        </div>
+      </div>
+    </div>
+    <div class="result-bottom-row">
+      <div class="result-meta-box"><div class="rmb-label">TEST TYPE</div><div class="rmb-value" id="r-type">code</div><div class="rmb-sub" id="r-sub"></div></div>
+      <div class="result-buttons">
+        <button type="button" class="btn-gold" id="r-retry">RETRY</button>
+        <a class="btn-ghost" id="r-next" href="./" hidden>NEXT PROBLEM →</a>
+        <a class="btn-ghost" href="./#problems">ALL PROBLEMS</a>
+      </div>
+      <div class="result-meta-group">
+        <div class="result-meta-box"><div class="rmb-label">TIME</div><div class="rmb-value" id="r-time">00:00</div></div>
+        <div class="result-meta-box"><div class="rmb-label">ERRORS</div><div class="rmb-value" id="r-errors">0</div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script type="application/json" id="rp-data">{"id": 41, "title": "Days in a Month", "file": "days-in-a-month.html", "difficulty": "Easy", "topic": "Conditions", "sol": "sol/041.json?v=4"}</script>
+<script defer src="coding-core.js?v=4"></script>
+<script defer src="code-typing.js?v=5"></script>
+</body>
+</html>
