@@ -1,0 +1,17 @@
+// OPTIONAL — real server-side enforcement (see SECURITY.md, "The one honest limit").
+// Serves a problem's solutions only to a signed-in user whose premium/{uid}.until is in the future.
+// Store the solutions OUTSIDE the public site (e.g. Firestore collection "coding_solutions/{id}" or a private
+// Storage bucket), then change loadSolutions() in code-typing.js to call this function instead of fetching sol/NNN.json.
+const { onCall, HttpsError } = require('firebase-functions/v2/https');
+const admin = require('firebase-admin'); admin.initializeApp();
+exports.getSolutions = onCall({ enforceAppCheck: true, cors: ['https://www.rockettyping.com'] }, async (req) => {
+  const id = Number(req.data && req.data.id);
+  if (!Number.isInteger(id) || id < 1 || id > 100) throw new HttpsError('invalid-argument', 'bad id');
+  if (id !== 1) {
+    if (!req.auth) throw new HttpsError('unauthenticated', 'login required');
+    const p = await admin.firestore().doc('premium/' + req.auth.uid).get();
+    if (!p.exists || !(Number(p.data().until) > Date.now())) throw new HttpsError('permission-denied', 'premium required');
+  }
+  const s = await admin.firestore().doc('coding_solutions/' + String(id).padStart(3, '0')).get();
+  return s.data();
+});
