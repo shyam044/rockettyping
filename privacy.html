@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Privacy Policy – Rocket Typing</title>
-    <meta name="description" content="Privacy Policy for Rocket Typing. We respect your privacy — no data sold. Read how we use cookies, Google Analytics, and optional leaderboard registration.">
+    <meta name="description" content="Privacy Policy for Rocket Typing. We never sell your data. Read how we use cookies, analytics, Firebase accounts and Paddle payments for Premium.">
     <link rel="canonical" href="https://www.rockettyping.com/privacy.html">
     <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32.webp">
     <meta property="og:type" content="website">
@@ -111,6 +111,7 @@
             <a href="/coding">Coding</a>
             <a href="/test">Championship</a>
             <a href="/about">About</a>
+            <a href="/pricing">Pricing</a>
         </div>
     </nav>
 
@@ -118,12 +119,12 @@
         <div class="card">
             <img src="images/rocket-typing-logo.webp" alt="Rocket Typing">
             <h1>Privacy Policy</h1>
-            <p class="last-updated">Last updated: June 2026</p>
+            <p class="last-updated">Last updated: December 2026</p>
 
             <p>Welcome to <strong>Rocket Typing</strong>. We are committed to protecting your privacy. This policy explains what data we collect, how we use it, and your rights.</p>
 
             <div class="highlight-box">
-                🔒 <strong>Short version:</strong> We do not sell your data. We do not collect your IP address. Registration is 100% optional.
+                🔒 <strong>Short version:</strong> We do not sell your data. Registration is optional. If you buy Premium, payment is handled entirely by Paddle — we never see or store your card details. Notes you upload for typing and custom backgrounds are processed or stored only on your device.
             </div>
 
             <h2>📋 What We Collect</h2>
@@ -131,31 +132,45 @@
                 <li><strong>LocalStorage (browser):</strong> Your preferred test mode (Time/Words/Quotes), difficulty, custom duration, Musk Score, and Elon Score session data — stored only on your device until you log in.</li>
                 <li><strong>Coding Practice (browser only):</strong> Your saved code, solved-problem status, streaks, and per-language stats in Coding Practice are stored locally in your browser only. This data is not sent to or stored on our servers.</li>
                 <li><strong>Anonymous analytics:</strong> Page views and usage patterns via Google Analytics (no personal identifiers).</li>
-                <li><strong>Advertising cookies:</strong> Google AdSense uses cookies to show relevant ads.</li>
+                <li><strong>Advertising cookies:</strong> Our ad partners (including Mediavine and Google) use cookies and similar technologies to show relevant ads.</li>
                 <li><strong>Leaderboard registration (optional):</strong> If you choose to register, we collect your <em>display name</em>, <em>email address</em> (for login only), and <em>country</em> (displayed publicly as a flag on the leaderboard). You can use the full typing test without ever registering.</li>
                 <li><strong>Leaderboard scores:</strong> When you submit a score to the Time or Words leaderboard, your WPM, accuracy, score, username, country, and test mode are stored in our database.</li>
                 <li><strong>Elon Score (logged-in users):</strong> Your Elon Score (a composite skill score calculated per 60-minute session), username, and country are stored in our database to power the global Elon leaderboard. This sync only occurs when you are logged in.</li>
                 <li><strong>Musk Score (logged-in users):</strong> Your cumulative typing time (Musk Score) is synced to the cloud when you log in, so your progress is preserved across devices.</li>
+                <li><strong>Account sign-in:</strong> If you create an account we use Firebase Authentication (email &amp; password, Google or GitHub sign-in). We receive your email address, a unique user ID and, for Google/GitHub sign-in, your public profile name. Passwords are handled by Firebase and are never visible to us.</li>
+                <li><strong>Premium status:</strong> If you subscribe to Rocket Typing Premium, our payment provider Paddle notifies us of your subscription status. We store only a Premium flag linked to your user ID (for example active / cancelled and the renewal or end date) so we can unlock Premium features. We do <em>not</em> receive or store your card number or other payment details.</li>
+                <li><strong>Typing Review &amp; usage limits:</strong> To apply the free daily limit on Typing Review, a small usage counter is kept for your session. Your typing text used for the review is processed to generate the review.</li>
+                <li><strong>Notes mode (Own / Upload / Paste):</strong> Text you type, paste or load in Notes mode is used only in your browser. When you upload an image or PDF, text is extracted <em>on your device</em> using Tesseract.js (OCR); the file itself is not uploaded to our servers.</li>
+                <li><strong>Custom backgrounds (Premium):</strong> A photo or video you choose as a background is stored locally in your browser (IndexedDB) and is never uploaded to our servers.</li>
+                <li><strong>Appearance &amp; layout settings:</strong> Themes, fonts, line mode, HUD layout, Live WPM shape and similar preferences are saved in your browser's local storage.</li>
+                <li><strong>Certificates:</strong> If you generate a typing certificate, it is created in your browser from your result and the name you enter.</li>
                 <li><strong>Sunday Championship scores:</strong> If you compete, your WPM, accuracy, score, username, and country are stored in our database to determine the weekly winner.</li>
             </ul>
 
             <h2>🔧 Third-Party Services</h2>
             <ul>
                 <li><strong>Google Analytics</strong> — anonymous traffic analysis. <a href="https://policies.google.com/privacy" target="_blank">Google Privacy Policy →</a></li>
-                <li><strong>Google AdSense</strong> — non-intrusive advertising. <a href="https://adssettings.google.com" target="_blank">Opt out →</a></li>
-                <li><strong>Firebase (Google)</strong> — authentication and database for leaderboards, Elon Score, Musk Score sync, and championship scores. Data is stored in Firestore collections: <code>typing_test_scores</code> (Time mode), <code>typing_word_scores</code> (Words mode), <code>elon_scores</code> (Elon leaderboard), and <code>user_scores</code> (per-user Musk &amp; Elon sync). All Firestore writes require you to be logged in and only write to your own document.</li>
+                <li><strong>Advertising partners (Mediavine / Google)</strong> — non-intrusive advertising on free pages. <a href="https://adssettings.google.com" target="_blank">Opt out →</a></li>
+                <li><strong>Paddle</strong> — Paddle.com is our Merchant of Record for Premium subscriptions. Paddle processes your payment, handles taxes and invoicing, and manages subscription billing and cancellation. Paddle acts as an independent controller of the payment data you give it. <a href="https://www.paddle.com/legal/privacy" target="_blank" rel="noopener">Paddle Privacy Policy →</a></li>
+                <li><strong>Firebase App Check / reCAPTCHA Enterprise (Google)</strong> — protects our database and sign-in from abuse and bots. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy →</a></li>
+                <li><strong>Tesseract.js via jsDelivr CDN</strong> — the open-source OCR library used by Notes mode is loaded from the jsDelivr CDN; recognition itself runs in your browser.</li>
+                <li><strong>Google Fonts &amp; flagcdn</strong> — fonts and country-flag images are loaded from these services, which may receive your IP address as part of a normal web request.</li>
+                <li><strong>Amazon Associates</strong> — some keyboard recommendations are affiliate links. If you click one and buy, we may earn a commission at no extra cost to you. Amazon sets its own cookies once you reach its site.</li>
+
+                <li><strong>Firebase (Google)</strong> — authentication and database for leaderboards, Elon Score, Musk Score sync, championship scores and Premium status. Data is stored in Firestore collections: <code>typing_test_scores</code> (Time mode), <code>typing_word_scores</code> (Words mode), <code>elon_scores</code> (Elon leaderboard), and <code>user_scores</code> (per-user Musk &amp; Elon sync). Your Premium status is stored in a separate record that only our payment webhook can write; your browser can only read it. Leaderboard writes require you to be logged in and only write to your own document.</li>
             </ul>
 
             <h2>🗂️ Your Data Rights</h2>
-            <p>We do not collect your IP address or any sensitive personal information beyond what is described above.</p>
+            <p>We do not store your IP address in our databases or collect sensitive personal information beyond what is described above. Like any website, our hosting and third-party services (analytics, ads, fonts, payments) may process your IP address in their own logs.</p>
+            <p><strong>Payments:</strong> All Premium payments are processed by Paddle. We never see or store your full card number. Billing questions, invoices and payment-data requests can also be handled through <a href="https://www.paddle.com/help" target="_blank" rel="noopener">Paddle support</a>. See our <a href="/refunds">Refund Policy</a> for cancellation and refund terms.</p>
             <p>If you registered for the leaderboard, your display name and country are shown publicly. You may request deletion of your account and all associated data at any time by emailing <a href="mailto:support@rockettyping.com">support@rockettyping.com</a>.</p>
             <p>We do not sell any data to third parties — ever.</p>
 
             <h2>🍪 Cookies</h2>
-            <p>We use cookies through Google Analytics (traffic analysis) and Google AdSense (advertising). You can control cookie settings through your browser preferences or opt out via <a href="https://adssettings.google.com" target="_blank">Google Ads Settings</a>.</p>
+            <p>We use cookies through Google Analytics (traffic analysis) and our advertising partners (advertising). Paddle may also set cookies during checkout. You can control cookie settings through your browser preferences or opt out via <a href="https://adssettings.google.com" target="_blank">Google Ads Settings</a>.</p>
 
             <h2>👶 Children's Privacy</h2>
-            <p>Rocket Typing is not directed at children under 13. We do not knowingly collect personal information from children under 13. If you believe a child has submitted information through our platform, please contact us and we will remove it promptly.</p>
+            <p>Rocket Typing is not directed at children under 13, and Premium may only be purchased by adults or with a parent or guardian's permission. We do not knowingly collect personal information from children under 13. If you believe a child has submitted information through our platform, please contact us and we will remove it promptly.</p>
 
             <h2>🔄 Changes to This Policy</h2>
             <p>We may update this Privacy Policy from time to time. Any changes will be reflected on this page with an updated date at the top. Continued use of the site after changes constitutes acceptance.</p>
@@ -171,8 +186,10 @@
             <a href="/">Home</a> |
             <a href="/learn">Learn</a> |
             <a href="/about">About</a> |
+            <a href="/pricing">Pricing</a> |
             <a href="/privacy">Privacy Policy</a> |
             <a href="/terms">Terms of Service</a> |
+            <a href="/refunds">Refund Policy</a> |
             <a href="/contact">Contact</a>
         </p>
         <p style="margin:5px 0 0;font-size:12px;color:#555;">&copy; 2026 <strong style="color:#e2b714;">Rocket Typing</strong>. All rights reserved.</p>
