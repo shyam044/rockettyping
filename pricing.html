@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pricing – Rocket Typing</title>
+    <meta name="description" content="Rocket Typing is free to use. Upgrade to Premium for unlimited Typing Review, all Coding Practice problems and photo/video backgrounds. Cancel any time.">
+    <link rel="canonical" href="https://www.rockettyping.com/pricing.html">
+    <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32.webp">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Pricing – Rocket Typing">
+    <meta property="og:description" content="Rocket Typing is free to use. Upgrade to Premium for unlimited Typing Review, all Coding Practice problems and photo/video backgrounds. Cancel any time.">
+    <meta property="og:url" content="https://www.rockettyping.com/pricing.html">
+    <meta property="og:image" content="https://www.rockettyping.com/images/og-banner.webp">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Pricing – Rocket Typing">
+    <meta name="twitter:description" content="Rocket Typing is free to use. Upgrade to Premium for unlimited Typing Review, all Coding Practice problems and photo/video backgrounds. Cancel any time.">
+    <meta name="robots" content="index, follow">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #323437;
+            --bg2: #2b2d30;
+            --gold: #e2b714;
+            --orange: #ff9900;
+            --text: #d1d0c5;
+            --muted: #646669;
+            --border: #444;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            background: radial-gradient(circle at center, #3a3d41 0%, #2b2d30 100%);
+            color: var(--text);
+            font-family: 'Roboto Mono', monospace;
+            min-height: 100vh;
+            padding-bottom: 80px;
+        }
+        .site-nav {
+            display: flex; align-items: center; justify-content: space-between;
+            padding: 16px 32px;
+            border-bottom: 1px solid var(--border);
+            background: var(--bg2);
+        }
+        .site-nav a.logo img { width: 100px; }
+        .site-nav .nav-links { display: flex; gap: 20px; }
+        .site-nav .nav-links a {
+            color: var(--muted); text-decoration: none;
+            font-size: 13px; letter-spacing: 1px; transition: color .2s;
+        }
+        .site-nav .nav-links a:hover { color: var(--gold); }
+        .container { max-width: 820px; margin: 48px auto; padding: 0 20px; }
+        .card {
+            background: rgba(43,45,48,0.95);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 44px 48px;
+        }
+        .card img { width: 90px; display: block; margin-bottom: 24px; }
+        h1 { font-size: 24px; font-weight: 900; color: var(--gold); letter-spacing: 2px; margin-bottom: 6px; }
+        .last-updated { font-size: 12px; color: var(--muted); margin-bottom: 28px; }
+        h2 {
+            font-size: 15px; font-weight: 900;
+            color: var(--orange); letter-spacing: 1px;
+            margin: 28px 0 10px;
+            padding-bottom: 6px;
+            border-bottom: 1px solid #3a3a3a;
+        }
+        p { font-size: 13px; line-height: 1.85; color: var(--text); margin-bottom: 12px; }
+        ul { padding-left: 20px; margin-bottom: 12px; }
+        ul li { font-size: 13px; line-height: 1.85; color: #ccc; margin-bottom: 5px; }
+        ul li strong { color: var(--gold); }
+        a { color: var(--gold); text-decoration: none; }
+        a:hover { opacity: 0.8; text-decoration: underline; }
+        .highlight-box {
+            background: rgba(226,183,20,0.06);
+            border: 1px solid rgba(226,183,20,0.2);
+            border-radius: 8px; padding: 14px 18px;
+            font-size: 13px; color: var(--text);
+            margin: 16px 0;
+        }
+        .back-link {
+            display: inline-block; margin-top: 28px;
+            color: var(--gold); text-decoration: none;
+            font-size: 13px; letter-spacing: 1px;
+            opacity: 0.7; transition: opacity .2s;
+        }
+        .back-link:hover { opacity: 1; }
+        footer {
+            position: fixed; bottom: 0; left: 0; right: 0;
+            background: var(--bg2);
+            padding: 14px 20px;
+            text-align: center; color: var(--muted);
+            border-top: 1px solid var(--border);
+            font-size: 13px; z-index: 100;
+        }
+        footer a { color: var(--gold); text-decoration: none; margin: 0 8px; }
+        footer a:hover { opacity: 0.8; }
+        .plans { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin: 22px 0; }
+        .plan { border: 1px solid var(--border); border-radius: 12px; padding: 24px 22px; background: rgba(0,0,0,0.15); }
+        .plan.premium { border-color: rgba(226,183,20,0.55); background: rgba(226,183,20,0.06); }
+        .plan h3 { font-size: 15px; color: var(--gold); letter-spacing: 1px; margin-bottom: 8px; }
+        .plan .price { font-size: 26px; font-weight: 900; color: var(--text); margin-bottom: 4px; }
+        .plan .price small { font-size: 12px; color: var(--muted); font-weight: 400; }
+        .plan .sub { font-size: 12px; color: var(--muted); margin-bottom: 14px; }
+        .plan ul { list-style: none; padding: 0; }
+        .plan ul li::before { content: "✓ "; color: var(--gold); font-weight: 900; }
+        .btn { display: inline-block; margin-top: 12px; padding: 10px 18px; border-radius: 8px; font-size: 13px; font-weight: 700; letter-spacing: 1px; border: 1px solid var(--gold); color: var(--gold); }
+        .btn.primary { background: var(--gold); color: #1d1d1d; }
+        .btn:hover { text-decoration: none; opacity: .85; }
+        @media(max-width:600px) { .plans { grid-template-columns: 1fr; } }
+        @media(max-width:600px) { .card { padding: 28px 20px; } }
+    </style>    <script type="text/javascript" async="async" data-noptimize="1" data-cfasync="false" src="//scripts.scriptwrapper.com/tags/31b6b722-d3b7-49a8-acd3-2264f19c9dc5.js"></script>
+</head>
+<body>
+
+    <nav class="site-nav">
+        <a href="/" class="logo"><img src="images/rocket-typing-logo.webp" alt="Rocket Typing"></a>
+        <div class="nav-links">
+            <a href="/">Home</a>
+            <a href="/learn">Learn</a>
+            <a href="/game">Race</a>
+            <a href="/coding">Coding</a>
+            <a href="/test">Championship</a>
+            <a href="/about">About</a>
+            <a href="/pricing">Pricing</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="card">
+            <img src="images/rocket-typing-logo.webp" alt="Rocket Typing">
+            <h1>Pricing</h1>
+            <p class="last-updated">Last updated: December 2026</p>
+            <p>Rocket Typing is free to use. If you want a bit more, <strong>Rocket Typing Premium</strong> is an optional subscription that unlocks extra features and helps keep the site running and ad-light.</p>
+
+            <div class="plans">
+                <div class="plan">
+                    <h3>FREE</h3>
+                    <div class="price">$0 <small>forever</small></div>
+                    <div class="sub">No account needed to practice</div>
+                    <ul>
+                        <li>Typing tests: Time, Words, Quotes &amp; Notes mode</li>
+                        <li>Easy, Medium &amp; Hard word sets</li>
+                        <li>Rocket Race &amp; Learn to Type course</li>
+                        <li>Global leaderboard &amp; Sunday Championship</li>
+                        <li>Musk Score &amp; Elon Score</li>
+                        <li>Themes, fonts, HUD layout &amp; certificates</li>
+                        <li>1 Typing Review per day</li>
+                        <li>Coding Practice: problem 1 in 13 languages</li>
+                    </ul>
+                    <a class="btn" href="/">Start typing</a>
+                </div>
+                <div class="plan premium">
+                    <h3>💎 PREMIUM</h3>
+                    <div class="price">[PRICE] <small>/ [BILLING PERIOD]</small></div>
+                    <div class="sub">Billed by Paddle · cancel any time</div>
+                    <ul>
+                        <li>Everything in Free</li>
+                        <li>Unlimited Typing Review</li>
+                        <li>All Coding Practice problems (2+)</li>
+                        <li>Photo &amp; video backgrounds, including your own file (stored only on your device)</li>
+                        <li>Support the development of Rocket Typing</li>
+                    </ul>
+                    <a class="btn primary" href="/">Upgrade from the app</a>
+                </div>
+            </div>
+
+            <h2>💳 Billing &amp; Payments</h2>
+            <ul>
+                <li>Payments are processed securely by <strong>Paddle.com</strong>, our Merchant of Record. We never see or store your card details.</li>
+                <li>Prices are shown at checkout in your local currency where available and may include VAT, GST or sales tax depending on your location.</li>
+                <li>Subscriptions renew automatically at the end of each billing period until cancelled.</li>
+                <li>Premium is linked to the account you are signed in with when you subscribe. Sign in with the same account on any device to use it.</li>
+            </ul>
+
+            <h2>❌ Cancelling</h2>
+            <p>You can cancel at any time using the cancellation link in your Paddle receipt email, or by emailing <a href="mailto:support@rockettyping.com">support@rockettyping.com</a>. You keep Premium until the end of the period you have already paid for, and you will not be billed again.</p>
+
+            <h2>↩️ Refunds</h2>
+            <p>Subscription fees are non-refundable. Please read our <a href="/refunds">Refund Policy</a> before subscribing. Cancelling stops future charges but does not refund past payments.</p>
+
+            <h2>❓ Questions</h2>
+            <p>See our <a href="/terms">Terms of Service</a> and <a href="/privacy">Privacy Policy</a>, or email <a href="mailto:support@rockettyping.com">support@rockettyping.com</a>.</p>
+
+            <a href="/" class="back-link">← Back to Typing Test</a>
+        </div>
+    </div>
+
+    <footer>
+        <p style="margin:0;">
+            <a href="/">Home</a> |
+            <a href="/learn">Learn</a> |
+            <a href="/about">About</a> |
+            <a href="/pricing">Pricing</a> |
+            <a href="/privacy">Privacy Policy</a> |
+            <a href="/terms">Terms of Service</a> |
+            <a href="/refunds">Refund Policy</a> |
+            <a href="/contact">Contact</a>
+        </p>
+        <p style="margin:5px 0 0;font-size:12px;color:#555;">&copy; 2026 <strong style="color:#e2b714;">Rocket Typing</strong>. All rights reserved.</p>
+    </footer>
+
+   
+
+</body>
+</html>
