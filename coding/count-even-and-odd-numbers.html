@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Count Even and Odd Numbers in Python, Java, C++ &amp; More | Rocket Typing</title>
+<meta name="description" content="Count how many numbers in a list are even and how many are odd. Type it in 13 languages and track your WPM, accuracy and consistency.">
+<meta name="keywords" content="count even and odd numbers, count even and odd numbers in a list python, even odd count java, count even odd array c++, modulo operator practice, even or odd list">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<link rel="canonical" href="https://www.rockettyping.com/coding/count-even-and-odd-numbers">
+<meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Count Even and Odd Numbers in Python, Java, C++ &amp; More | Rocket Typing">
+<meta property="og:description" content="Count how many numbers in a list are even and how many are odd. Type it in 13 languages and track your WPM, accuracy and consistency.">
+<meta property="og:url" content="https://www.rockettyping.com/coding/count-even-and-odd-numbers">
+<meta property="og:image" content="https://www.rockettyping.com/images/og-banner.webp">
+<meta property="og:site_name" content="Rocket Typing">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Count Even and Odd Numbers in Python, Java, C++ &amp; More | Rocket Typing">
+<meta name="twitter:description" content="Count how many numbers in a list are even and how many are odd. Type it in 13 languages and track your WPM, accuracy and consistency.">
+<meta name="twitter:image" content="https://www.rockettyping.com/images/og-banner.webp">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Count Even and Odd Numbers — Typing Practice in 13 Languages",
+  "description": "Count how many numbers in a list are even and how many are odd. Type it in 13 languages and track your WPM, accuracy and consistency.",
+  "educationalLevel": "Beginner",
+  "learningResourceType": "Typing exercise",
+  "teaches": "Count Even and Odd Numbers in 13 programming languages",
+  "inLanguage": "en",
+  "isAccessibleForFree": false,
+  "isPartOf": {
+    "@type": "Course",
+    "name": "Coding Practice with Typing Speed Test",
+    "url": "https://www.rockettyping.com/coding/"
+  },
+  "provider": {
+    "@type": "Organization",
+    "name": "Rocket Typing",
+    "sameAs": "https://www.rockettyping.com"
+  },
+  "url": "https://www.rockettyping.com/coding/count-even-and-odd-numbers"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How do I check if a number is even?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Use the modulo operator: n % 2 == 0 means n is even. Anything else is odd."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is 0 even or odd?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Zero is even, because it is divisible by 2 with no remainder."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does modulo work with negative numbers?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "In some languages -3 % 2 gives -1 instead of 1, so test n % 2 == 0 for even and treat everything else as odd, rather than testing n % 2 == 1."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.rockettyping.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Coding Practice",
+      "item": "https://www.rockettyping.com/coding/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Count Even and Odd Numbers",
+      "item": "https://www.rockettyping.com/coding/count-even-and-odd-numbers"
+    }
+  ]
+}
+</script>
+<link rel="icon" type="image/png" sizes="32x32" href="../images/favicon-32.webp">
+<link rel="icon" type="image/png" sizes="16x16" href="../images/favicon-16.webp">
+<link rel="apple-touch-icon" href="../images/logo-192.webp">
+<meta name="theme-color" content="#0a0a23">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link id="font-css" rel="stylesheet" media="print" href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;500;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;500;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap"></noscript>
+<link rel="stylesheet" href="coding.css?v=5">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-136SVFZRDF"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-136SVFZRDF');</script>
+<script type="text/javascript" async="async" data-noptimize="1" data-cfasync="false" src="//scripts.scriptwrapper.com/tags/31b6b722-d3b7-49a8-acd3-2264f19c9dc5.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#seo-content">Skip to the article</a>
+<nav class="nav" aria-label="Main">
+  <a href="/" class="nav-logo"><span class="rocket" aria-hidden="true">🚀</span>Rocket<span>Typing</span></a>
+  <div class="nav-links">
+    <a href="/" class="nav-btn">⌨️ Typing Test</a>
+    <a href="./#dashboard" class="nav-btn">Dashboard</a>
+    <a href="./#problems" class="nav-btn active">Problems</a>
+    <a href="./#profile" class="nav-btn">Profile</a>
+  </div>
+</nav>
+
+<div id="app">
+  <div id="view-workspace" class="view active">
+    <!-- Left: problem description -->
+    <div class="workspace-sidebar">
+      <div class="sidebar-tabs" role="tablist">
+        <button type="button" class="sidebar-tab active" role="tab" aria-selected="true" data-tab="desc">Description</button>
+        <button type="button" class="sidebar-tab" role="tab" aria-selected="false" data-tab="notes">Notes</button>
+        <button type="button" class="sidebar-tab" role="tab" aria-selected="false" data-tab="hint">Hint</button>
+      </div>
+      <div class="sidebar-content" id="sidebar-desc">
+<div class="prob-meta"><h1>#83 Count Even and Odd Numbers</h1><span class="badge easy">Easy</span><span class="meta-pill">🏷 Lists</span><span class="meta-pill prem-pill">🔒 Premium</span><button type="button" class="bm-btn" id="bm-btn">🔖 Bookmark</button></div><div class="prob-section"><h2>Problem Statement</h2><div class="prob-text">You are given a list of integers (which may include negative numbers and zero). Count how many are <b>even</b> and how many are <b>odd</b>.<br><br>Print the counts in the format shown below.</div></div><div class="prob-section"><h2>Input Format</h2><div class="prob-text">One line of space-separated integers.</div></div><div class="prob-section"><h2>Output Format</h2><div class="prob-text">Two lines:<div class="io-box">Even: x
+Odd: y</div></div></div><div class="prob-section"><h2>Constraints</h2><div class="prob-text">• 1 ≤ number of elements ≤ 100<br>• -10,000 ≤ each element ≤ 10,000</div></div><div class="prob-section"><h2>Sample Input</h2><div class="io-box">1 2 3 4 5</div></div><div class="prob-section"><h2>Sample Output</h2><div class="io-box">Even: 2
+Odd: 3</div></div><div class="prob-section"><h2>Explanation</h2><div class="prob-text">The even numbers are 2 and 4, and the odd numbers are 1, 3 and 5.</div></div>
+      </div>
+      <div class="sidebar-content" id="sidebar-notes" hidden>
+        <textarea id="notes-area" class="notes-area" maxlength="5000" aria-label="Your notes" placeholder="Write your personal notes for this problem…"></textarea>
+      </div>
+      <div class="sidebar-content" id="sidebar-hint" hidden>
+        <div class="hint-box">A number is even when n % 2 == 0. Keep two counters.</div>
+      </div>
+      <div class="prob-nav">
+        <a id="nav-prev" href="./" hidden>← Prev</a>
+        <span id="nav-pos"></span>
+        <a id="nav-next" href="./" hidden>Next →</a>
+      </div>
+    </div>
+
+    <!-- Right: typing practice -->
+    <div class="workspace-main">
+      <div class="editor-toolbar" id="toolbar" hidden>
+        <div id="toolbar-controls" hidden>
+          <select class="lang-select" id="lang-select" aria-label="Programming language"></select>
+          <select class="lang-select method-select" id="method-select" aria-label="Solution method" hidden></select>
+          <button type="button" class="editor-btn" id="reset-btn" title="Back to the walkthrough">↺ Reset</button>
+          <span class="meta-line" id="meta-line"></span>
+        </div>
+        <div class="toolbar-spacer"></div>
+        <span class="wpm-live" id="wpm-live" aria-live="off">0 WPM</span>
+        <span class="timer-display" id="timer">00:00</span>
+      </div>
+
+      <div class="stage">
+        <!-- checking subscription -->
+        <div class="gate" id="gate-checking" hidden>
+          <div class="gate-card" role="status"><div class="gate-spin"></div><p>Checking your subscription…</p></div>
+        </div>
+
+        <!-- locked (problems 2+ without Premium) -->
+        <div class="gate" id="gate-locked" >
+          <div class="gate-card">
+            <div class="lock" aria-hidden="true">🔒</div>
+            <h2>Problem #83 is a Premium problem</h2>
+            <p>Problem #1 is free to try. Subscribe to unlock all 100 coding problems — every language, every solution, with line-by-line walkthroughs.</p>
+            <ul>
+              <li>✅ 100 problems in concept order</li>
+              <li>✅ 13 languages · 1,500+ solutions</li>
+              <li>✅ WPM, accuracy, consistency &amp; graph for every run</li>
+            </ul>
+            <div><button type="button" class="btn-gold" id="upgrade-btn">🚀 Subscribe to unlock</button></div>
+            <p class="small" id="gate-note">Already subscribed? <a class="seo-link" href="/">Log in on the main page</a> and come back.</p>
+          </div>
+        </div>
+
+        <!-- practice -->
+        <div id="practice" hidden>
+          <div class="pv-wrap" id="preview-wrap">
+            <div class="pv-body" id="preview-body" aria-label="Walkthrough">Loading…</div>
+            <div class="pv-actions">
+              <button type="button" class="btn-gold" id="start-btn">⌨️ Start typing</button>
+              <span class="pv-hint">Read the walkthrough, then start. Press <kbd>Enter</kbd> to begin.</span>
+            </div>
+          </div>
+          <div class="tp-wrap" id="typing-wrap" hidden>
+            <div class="tp-box" id="tp-box">
+              <div class="tp-bar-wrap"><div class="tp-bar" id="tp-bar"></div></div>
+              <div class="tp-text" id="tp-text" aria-label="Code to type"></div>
+              <textarea id="tp-input" class="tp-input" aria-label="Type the code shown" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" inputmode="text" enterkeyhint="enter"></textarea>
+              <div class="tp-focus-hint">Tap or click here and start typing</div>
+            </div>
+            <div class="tp-bottom">
+              <span class="tp-help">Indentation and blank lines are filled in for you. Wrong key? The cursor waits for the right one. <kbd>Esc</kbd> restarts.</span>
+              <button type="button" class="editor-btn" id="tp-restart">↻ Restart</button>
+              <button type="button" class="editor-btn" id="tp-new">☰ Walkthrough</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div><!-- #app -->
+
+<main class="seo-content" id="seo-content">
+  <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="./">Coding Practice</a> / Count Even and Odd Numbers</nav>
+
+  <h2>About this problem: Count Even and Odd Numbers</h2>
+  <p>Count how many numbers in a list are even and how many are odd. A number is even when dividing it by 2 leaves remainder 0, which you test with the modulo operator <code>%</code>.</p><p>Zero counts as even, and negative numbers work too: -4 is even and -3 is odd. Testing <code>n % 2 == 0</code> and treating everything else as odd is safe in every language.</p>
+  <div class="seo-facts">
+    <span class="badge easy">Easy</span>
+    <span class="meta-pill">🏷 Lists</span>
+    <span class="meta-pill">13 languages</span>
+    <span class="meta-pill">15 reference solutions</span>
+  </div>
+  <div class="lang-chips"><span class="meta-pill">Python</span><span class="meta-pill">JavaScript</span><span class="meta-pill">Java</span><span class="meta-pill">C++</span><span class="meta-pill">C</span><span class="meta-pill">TypeScript</span><span class="meta-pill">Go</span><span class="meta-pill">Rust</span><span class="meta-pill">Kotlin</span><span class="meta-pill">Swift</span><span class="meta-pill">PHP</span><span class="meta-pill">C#</span><span class="meta-pill">Ruby</span></div>
+
+  <h2>Count Even and Odd Numbers — solutions in 13 languages</h2>
+<details class="seo-lang" open>
+<summary><h3>Count Even and Odd Numbers in Python — 3 solutions</h3></summary>
+<h4>Loop and count</h4>
+<pre><code class="language-python">nums = list(map(int, input().split()))
+even = 0
+odd = 0
+for n in nums:
+    if n % 2 == 0:
+        even += 1
+    else:
+        odd += 1
+print(&quot;Even:&quot;, even)
+print(&quot;Odd:&quot;, odd)</code></pre>
+<ol class="seo-explain"><li>Reads the numbers into a list.</li><li>Counter for even numbers.</li><li>Counter for odd numbers.</li><li>Visits each number.</li><li>A number with remainder 0 is even.</li><li>Counts it as even.</li><li>Otherwise it is odd.</li><li>Counts it as odd.</li><li>Prints the even count.</li><li>Prints the odd count.</li></ol>
+<p class="seo-more">+ 2 more Python solutions to type with a Premium account.</p>
+</details>
+<details class="seo-lang">
+<summary><h3>Count Even and Odd Numbers in JavaScript — 1 solution</h3></summary>
+<h4>Loop and count</h4>
+<pre><code class="language-javascript">const nums = require(&quot;fs&quot;).readFileSync(0, &quot;utf8&quot;).trim().split(/\s+/).map(Number);
+let even = 0;
+let odd = 0;
+for (const n of nums) {
+    if (n % 2 === 0) {
+        even++;
+    } else {
+        odd++;
+    }
+}
+console.log(&quot;Even: &quot; + even);
+console.log(&quot;Odd: &quot; + odd);</code></pre>
+<ol class="seo-explain"><li>Reads all numbers from input into an array.</li><li>Counter for even numbers.</li><li>Counter for odd numbers.</li><li>Visits each number.</li><li>A number with remainder 0 is even.</li><li>Counts it as even.</li><li>Otherwise it is odd.</li><li>Counts it as odd.</li><li>Prints the even count.</li><li>Prints the odd count.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Count Even and Odd Numbers in Java — 1 solution</h3></summary>
+<h4>Loop and count</h4>
+<pre><code class="language-java">import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        List&lt;Integer&gt; nums = new ArrayList&lt;&gt;();
+        while (sc.hasNextInt()) {
+            nums.add(sc.nextInt());
+        }
+int even = 0;
+int odd = 0;
+for (int n : nums) {
+    if (n % 2 == 0) {
+        even++;
+    } else {
+        odd++;
+    }
+}
+System.out.println(&quot;Even: &quot; + even);
+System.out.println(&quot;Odd: &quot; + odd);
+    }
+}</code></pre>
+<ol class="seo-explain"><li>Imports the utility classes (Scanner, List).</li><li>Every Java program lives inside a class.</li><li>main is where the program starts running.</li><li>Creates a Scanner that reads standard input.</li><li>Creates an empty list for the numbers.</li><li>Keeps going while another integer is available.</li><li>Adds it to the list.</li><li>Counter for even numbers.</li><li>Counter for odd numbers.</li><li>Visits each number.</li><li>A number with remainder 0 is even.</li><li>Counts it as even.</li><li>Otherwise it is odd.</li><li>Counts it as odd.</li><li>Prints the even count.</li><li>Prints the odd count.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Count Even and Odd Numbers in C++ — 1 solution</h3></summary>
+<h4>Loop and count</h4>
+<pre><code class="language-cpp">#include &lt;iostream&gt;
+#include &lt;vector&gt;
+using namespace std;
+int main() {
+    vector&lt;int&gt; nums;
+    int x;
+    while (cin &gt;&gt; x) {
+        nums.push_back(x);
+    }
+int even = 0;
+int odd = 0;
+for (int n : nums) {
+    if (n % 2 == 0) {
+        even++;
+    } else {
+        odd++;
+    }
+}
+cout &lt;&lt; &quot;Even: &quot; &lt;&lt; even &lt;&lt; endl;
+cout &lt;&lt; &quot;Odd: &quot; &lt;&lt; odd &lt;&lt; endl;
+    return 0;
+}</code></pre>
+<ol class="seo-explain"><li>Includes a standard C++ header.</li><li>Includes the vector type.</li><li>Lets us write cin/cout/vector without the std:: prefix.</li><li>main is where the program starts running.</li><li>Creates an empty vector for the numbers.</li><li>Holds one number at a time.</li><li>Keeps reading while a number is available.</li><li>Adds it to the vector.</li><li>Counter for even numbers.</li><li>Counter for odd numbers.</li><li>Visits each number.</li><li>A number with remainder 0 is even.</li><li>Counts it as even.</li><li>Otherwise it is odd.</li><li>Counts it as odd.</li><li>Prints the even count.</li><li>Prints the odd count.</li><li>Tells the operating system the program finished successfully.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Count Even and Odd Numbers in C — 1 solution</h3></summary>
+<h4>Loop and count</h4>
+<pre><code class="language-c">#include &lt;stdio.h&gt;
+int main() {
+    int nums[105];
+    int n = 0;
+    while (n &lt; 105 &amp;&amp; scanf(&quot;%d&quot;, &amp;nums[n]) == 1) {
+        n++;
+    }
+int even = 0;
+int odd = 0;
+for (int i = 0; i &lt; n; i++) {
+    if (nums[i] % 2 == 0) {
+        even++;
+    } else {
+        odd++;
+    }
+}
+printf(&quot;Even: %d\n&quot;, even);
+printf(&quot;Odd: %d\n&quot;, odd);
+    return 0;
+}</code></pre>
+<ol class="seo-explain"><li>Includes a standard C header.</li><li>main is where the program starts running.</li><li>Array big enough for all numbers.</li><li>How many numbers were read.</li><li>Reads numbers until input ends.</li><li>Counts the number just read.</li><li>Counter for even numbers.</li><li>Counter for odd numbers.</li><li>Visits each number.</li><li>A number with remainder 0 is even.</li><li>Counts it as even.</li><li>Otherwise it is odd.</li><li>Counts it as odd.</li><li>Prints the even count.</li><li>Prints the odd count.</li><li>Tells the operating system the program finished successfully.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Count Even and Odd Numbers in TypeScript — 1 solution</h3></summary>
+<h4>Loop and count</h4>
+<pre><code class="language-typescript">const nums: number[] = require(&quot;fs&quot;).readFileSync(0, &quot;utf8&quot;).trim().split(/\s+/).map(Number);
+let even: number = 0;
+let odd: number = 0;
+for (const n of nums) {
+    if (n % 2 === 0) {
+        even++;
+    } else {
+        odd++;
+    }
+}
+console.log(&quot;Even: &quot; + even);
+console.log(&quot;Odd: &quot; + odd);</code></pre>
+<ol class="seo-explain"><li>Reads all numbers from input into an array.</li><li>Counter for even numbers.</li><li>Counter for odd numbers.</li><li>Visits each number.</li><li>A number with remainder 0 is even.</li><li>Counts it as even.</li><li>Otherwise it is odd.</li><li>Counts it as odd.</li><li>Prints the even count.</li><li>Prints the odd count.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Count Even and Odd Numbers in Go — 1 solution</h3></summary>
+<h4>Loop and count</h4>
+<pre><code class="language-go">package main
+import &quot;fmt&quot;
+func main() {
+    nums := []int{}
+    var x int
+    for {
+        _, err := fmt.Scan(&amp;x)
+        if err != nil {
+            break
+        }
+        nums = append(nums, x)
+    }
+even := 0
+odd := 0
+for _, n := range nums {
+    if n%2 == 0 {
+        even++
+    } else {
+        odd++
+    }
+}
+fmt.Println(&quot;Even:&quot;, even)
+fmt.Println(&quot;Odd:&quot;, odd)
+}</code></pre>
+<ol class="seo-explain"><li>Every Go program starts in package main.</li><li>Imports a standard-library package.</li><li>main is where the program starts running.</li><li>Creates an empty slice for the numbers.</li><li>Holds one number at a time.</li><li>Loops until input runs out.</li><li>Tries to read the next number.</li><li>No more numbers.</li><li>Leaves the loop.</li><li>Adds the number to the slice.</li><li>Counter for even numbers.</li><li>Counter for odd numbers.</li><li>Visits each number.</li><li>A number with remainder 0 is even.</li><li>Counts it as even.</li><li>Otherwise it is odd.</li><li>Counts it as odd.</li><li>Prints the even count.</li><li>Prints the odd count.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Count Even and Odd Numbers in Rust — 1 solution</h3></summary>
+<h4>Loop and count</h4>
+<pre><code class="language-rust">use std::io::{self, Read};
+fn main() {
+    let mut input = String::new();
+    io::stdin().read_to_string(&amp;mut input).unwrap();
+    let nums: Vec&lt;i32&gt; = input.split_whitespace().map(|x| x.parse().unwrap()).collect();
+let mut even = 0;
+let mut odd = 0;
+for &amp;n in &amp;nums {
+    if n % 2 == 0 {
+        even += 1;
+    } else {
+        odd += 1;
+    }
+}
+println!(&quot;Even: {}&quot;, even);
+println!(&quot;Odd: {}&quot;, odd);
+}</code></pre>
+<ol class="seo-explain"><li>Brings the input/output tools into scope.</li><li>main is where the program starts running.</li><li>Creates an empty String to hold the input.</li><li>Reads everything from standard input.</li><li>Parses every token into a vector of numbers.</li><li>Counter for even numbers.</li><li>Counter for odd numbers.</li><li>Visits each number.</li><li>A number with remainder 0 is even.</li><li>Counts it as even.</li><li>Otherwise it is odd.</li><li>Counts it as odd.</li><li>Prints the even count.</li><li>Prints the odd count.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Count Even and Odd Numbers in Kotlin — 1 solution</h3></summary>
+<h4>Loop and count</h4>
+<pre><code class="language-kotlin">fun main() {
+    val nums = readLine()!!.trim().split(&quot; &quot;).map { it.toInt() }
+var even = 0
+var odd = 0
+for (n in nums) {
+    if (n % 2 == 0) {
+        even++
+    } else {
+        odd++
+    }
+}
+println(&quot;Even: &quot; + even)
+println(&quot;Odd: &quot; + odd)
+}</code></pre>
+<ol class="seo-explain"><li>main is where the program starts running.</li><li>Reads the line and converts each piece to an integer.</li><li>Counter for even numbers.</li><li>Counter for odd numbers.</li><li>Visits each number.</li><li>A number with remainder 0 is even.</li><li>Counts it as even.</li><li>Otherwise it is odd.</li><li>Counts it as odd.</li><li>Prints the even count.</li><li>Prints the odd count.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Count Even and Odd Numbers in Swift — 1 solution</h3></summary>
+<h4>Loop and count</h4>
+<pre><code class="language-swift">let nums = readLine()!.split(separator: &quot; &quot;).map { Int($0)! }
+var even = 0
+var odd = 0
+for n in nums {
+    if n % 2 == 0 {
+        even += 1
+    } else {
+        odd += 1
+    }
+}
+print(&quot;Even: \(even)&quot;)
+print(&quot;Odd: \(odd)&quot;)</code></pre>
+<ol class="seo-explain"><li>Reads the line and converts each piece to an integer.</li><li>Counter for even numbers.</li><li>Counter for odd numbers.</li><li>Visits each number.</li><li>A number with remainder 0 is even.</li><li>Counts it as even.</li><li>Otherwise it is odd.</li><li>Counts it as odd.</li><li>Prints the even count.</li><li>Prints the odd count.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Count Even and Odd Numbers in PHP — 1 solution</h3></summary>
+<h4>Loop and count</h4>
+<pre><code class="language-php">&lt;?php
+$nums = array_map(&quot;intval&quot;, explode(&quot; &quot;, trim(fgets(STDIN))));
+$even = 0;
+$odd = 0;
+foreach ($nums as $n) {
+    if ($n % 2 == 0) {
+        $even++;
+    } else {
+        $odd++;
+    }
+}
+echo &quot;Even: $even\n&quot;;
+echo &quot;Odd: $odd\n&quot;;</code></pre>
+<ol class="seo-explain"><li>Opens PHP mode.</li><li>Reads the line and converts each piece to an integer.</li><li>Counter for even numbers.</li><li>Counter for odd numbers.</li><li>Visits each number.</li><li>A number with remainder 0 is even.</li><li>Counts it as even.</li><li>Otherwise it is odd.</li><li>Counts it as odd.</li><li>Prints the even count.</li><li>Prints the odd count.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Count Even and Odd Numbers in C# — 1 solution</h3></summary>
+<h4>Loop and count</h4>
+<pre><code class="language-csharp">using System;
+using System.Linq;
+class Program {
+    static void Main() {
+        int[] nums = Console.ReadLine().Trim().Split(&#x27; &#x27;).Select(int.Parse).ToArray();
+int even = 0;
+int odd = 0;
+foreach (int n in nums) {
+    if (n % 2 == 0) {
+        even++;
+    } else {
+        odd++;
+    }
+}
+Console.WriteLine(&quot;Even: &quot; + even);
+Console.WriteLine(&quot;Odd: &quot; + odd);
+    }
+}</code></pre>
+<ol class="seo-explain"><li>Imports the System namespace.</li><li>Imports LINQ helpers such as Select and Max.</li><li>Every C# program lives inside a class.</li><li>Main is where the program starts running.</li><li>Reads the line and converts each piece to an integer.</li><li>Counter for even numbers.</li><li>Counter for odd numbers.</li><li>Visits each number.</li><li>A number with remainder 0 is even.</li><li>Counts it as even.</li><li>Otherwise it is odd.</li><li>Counts it as odd.</li><li>Prints the even count.</li><li>Prints the odd count.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Count Even and Odd Numbers in Ruby — 1 solution</h3></summary>
+<h4>Loop and count</h4>
+<pre><code class="language-ruby">nums = gets.split.map(&amp;:to_i)
+even = 0
+odd = 0
+nums.each do |n|
+  if n % 2 == 0
+    even += 1
+  else
+    odd += 1
+  end
+end
+puts &quot;Even: #{even}&quot;
+puts &quot;Odd: #{odd}&quot;</code></pre>
+<ol class="seo-explain"><li>Reads the line and converts each piece to an integer.</li><li>Counter for even numbers.</li><li>Counter for odd numbers.</li><li>Visits each number.</li><li>A number with remainder 0 is even.</li><li>Counts it as even.</li><li>Otherwise it is odd.</li><li>Counts it as odd.</li><li>Prints the even count.</li><li>Prints the odd count.</li></ol>
+</details>
+
+  <h2>How to practise this problem</h2>
+  <p>Rocket Typing turns every coding problem into typing practice. Pick your language and method above the editor, read the line-by-line walkthrough, then type the solution. Nothing is compiled or run — when you finish, you get your <b>WPM, raw speed, accuracy and consistency</b> plus the rocket graph, just like the main typing test.</p>
+
+  <h2>Frequently asked questions</h2>
+  <div class="seo-faq-q">How do I check if a number is even?</div><p>Use the modulo operator: n % 2 == 0 means n is even. Anything else is odd.</p><div class="seo-faq-q">Is 0 even or odd?</div><p>Zero is even, because it is divisible by 2 with no remainder.</p><div class="seo-faq-q">Does modulo work with negative numbers?</div><p>In some languages -3 % 2 gives -1 instead of 1, so test n % 2 == 0 for even and treat everything else as odd, rather than testing n % 2 == 1.</p>
+
+  <h2>More coding problems</h2>
+  <ul class="related-list"><li><a href="second-largest-element.html">#82 Second Largest Element</a><span class="badge medium">Medium</span></li><li><a href="remove-duplicates-from-a-list.html">#84 Remove Duplicates from a List</a><span class="badge medium">Medium</span></li><li><a href="increment-second-element-of-a-list.html">#20 Increment Second List Element</a><span class="badge easy">Easy</span></li><li><a href="sum-of-list-elements.html">#77 Sum of List Elements</a><span class="badge easy">Easy</span></li><li><a href="largest-element-in-a-list.html">#78 Largest Element in a List</a><span class="badge easy">Easy</span></li><li><a href="smallest-element-in-a-list.html">#79 Smallest Element in a List</a><span class="badge easy">Easy</span></li><li><a href="reverse-a-list.html">#80 Reverse a List</a><span class="badge easy">Easy</span></li><li><a href="sort-a-list.html">#81 Sort a List</a><span class="badge easy">Easy</span></li></ul>
+  <p><a class="seo-btn" href="./#problems">All coding problems →</a></p>
+</main>
+
+<!-- ══ RESULT (same look as the main typing test) ══ -->
+<div class="result-overlay" id="result-overlay" hidden>
+  <div id="result" role="dialog" aria-modal="true" aria-label="Your typing result">
+    <button type="button" class="result-x" id="r-close" aria-label="Close result">✕</button>
+    <div class="result-layout">
+      <div class="result-stats-panel">
+        <div class="main-stat" id="r-wpm"></div>
+        <div class="stat" id="r-raw"></div>
+        <div class="stat" id="r-acc"></div>
+        <div class="stat" id="r-cons"></div>
+      </div>
+      <div class="result-chart-panel">
+        <div class="tip-box"><strong>MISSION TIP:</strong> <span id="tip-text"></span></div>
+        <canvas id="rocket-chart" role="img" aria-label="Graph of your WPM, raw speed and burst speed per second"></canvas>
+        <div class="chart-tooltip" id="chart-tooltip" hidden>
+          <div class="tt-sec" id="ctt-sec"></div>
+          <div class="tt-row"><span class="tt-dot" style="background:#ff2244"></span>errors <b id="ctt-errors" style="color:#ff2244"></b></div>
+          <div class="tt-row"><span class="tt-dot" style="background:#ffd700"></span>wpm <b id="ctt-wpm" style="color:#ffd700"></b></div>
+          <div class="tt-row"><span class="tt-dot" style="background:#00e6cc"></span>raw <b id="ctt-raw" style="color:#00e6cc"></b></div>
+          <div class="tt-row"><span class="tt-dot" style="background:#ff9900"></span>burst <b id="ctt-burst" style="color:#ff9900"></b></div>
+        </div>
+      </div>
+    </div>
+    <div class="result-bottom-row">
+      <div class="result-meta-box"><div class="rmb-label">TEST TYPE</div><div class="rmb-value" id="r-type">code</div><div class="rmb-sub" id="r-sub"></div></div>
+      <div class="result-buttons">
+        <button type="button" class="btn-gold" id="r-retry">RETRY</button>
+        <a class="btn-ghost" id="r-next" href="./" hidden>NEXT PROBLEM →</a>
+        <a class="btn-ghost" href="./#problems">ALL PROBLEMS</a>
+      </div>
+      <div class="result-meta-group">
+        <div class="result-meta-box"><div class="rmb-label">TIME</div><div class="rmb-value" id="r-time">00:00</div></div>
+        <div class="result-meta-box"><div class="rmb-label">ERRORS</div><div class="rmb-value" id="r-errors">0</div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script type="application/json" id="rp-data">{"id": 83, "title": "Count Even and Odd Numbers", "file": "count-even-and-odd-numbers.html", "difficulty": "Easy", "topic": "Lists", "sol": "sol/083.json?v=4"}</script>
+<script defer src="coding-core.js?v=4"></script>
+<script defer src="code-typing.js?v=5"></script>
+</body>
+</html>

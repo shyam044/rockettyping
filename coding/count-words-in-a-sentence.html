@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Count Words in a Sentence in Python, Java, C++ &amp; More | Rocket Typing</title>
+<meta name="description" content="Read one sentence and print how many words it contains. Type it in 13 languages and track your WPM, accuracy and consistency.">
+<meta name="keywords" content="count words in a sentence, count words in python, count words in a string java, word count program c++, split string by spaces, count words javascript, string practice problems">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<link rel="canonical" href="https://www.rockettyping.com/coding/count-words-in-a-sentence">
+<meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Count Words in a Sentence in Python, Java, C++ &amp; More | Rocket Typing">
+<meta property="og:description" content="Read one sentence and print how many words it contains. Type it in 13 languages and track your WPM, accuracy and consistency.">
+<meta property="og:url" content="https://www.rockettyping.com/coding/count-words-in-a-sentence">
+<meta property="og:image" content="https://www.rockettyping.com/images/og-banner.webp">
+<meta property="og:site_name" content="Rocket Typing">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Count Words in a Sentence in Python, Java, C++ &amp; More | Rocket Typing">
+<meta name="twitter:description" content="Read one sentence and print how many words it contains. Type it in 13 languages and track your WPM, accuracy and consistency.">
+<meta name="twitter:image" content="https://www.rockettyping.com/images/og-banner.webp">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Count Words in a Sentence — Typing Practice in 13 Languages",
+  "description": "Read one sentence and print how many words it contains. Type it in 13 languages and track your WPM, accuracy and consistency.",
+  "educationalLevel": "Beginner",
+  "learningResourceType": "Typing exercise",
+  "teaches": "Count Words in a Sentence in 13 programming languages",
+  "inLanguage": "en",
+  "isAccessibleForFree": false,
+  "isPartOf": {
+    "@type": "Course",
+    "name": "Coding Practice with Typing Speed Test",
+    "url": "https://www.rockettyping.com/coding/"
+  },
+  "provider": {
+    "@type": "Organization",
+    "name": "Rocket Typing",
+    "sameAs": "https://www.rockettyping.com"
+  },
+  "url": "https://www.rockettyping.com/coding/count-words-in-a-sentence"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How do you count words in a sentence in Python?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Call split() with no arguments, which splits on any run of whitespace, then take len() of the resulting list."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why not just count the spaces and add one?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "That only works when words are separated by exactly one space. With double spaces it overcounts, so use a split that ignores repeated separators or detect word starts."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What does split(\" \") do with double spaces?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It produces empty strings between the spaces. You must filter those out, or use the no-argument split that skips them."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.rockettyping.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Coding Practice",
+      "item": "https://www.rockettyping.com/coding/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Count Words in a Sentence",
+      "item": "https://www.rockettyping.com/coding/count-words-in-a-sentence"
+    }
+  ]
+}
+</script>
+<link rel="icon" type="image/png" sizes="32x32" href="../images/favicon-32.webp">
+<link rel="icon" type="image/png" sizes="16x16" href="../images/favicon-16.webp">
+<link rel="apple-touch-icon" href="../images/logo-192.webp">
+<meta name="theme-color" content="#0a0a23">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link id="font-css" rel="stylesheet" media="print" href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;500;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;500;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap"></noscript>
+<link rel="stylesheet" href="coding.css?v=5">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-136SVFZRDF"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-136SVFZRDF');</script>
+<script type="text/javascript" async="async" data-noptimize="1" data-cfasync="false" src="//scripts.scriptwrapper.com/tags/31b6b722-d3b7-49a8-acd3-2264f19c9dc5.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#seo-content">Skip to the article</a>
+<nav class="nav" aria-label="Main">
+  <a href="/" class="nav-logo"><span class="rocket" aria-hidden="true">🚀</span>Rocket<span>Typing</span></a>
+  <div class="nav-links">
+    <a href="/" class="nav-btn">⌨️ Typing Test</a>
+    <a href="./#dashboard" class="nav-btn">Dashboard</a>
+    <a href="./#problems" class="nav-btn active">Problems</a>
+    <a href="./#profile" class="nav-btn">Profile</a>
+  </div>
+</nav>
+
+<div id="app">
+  <div id="view-workspace" class="view active">
+    <!-- Left: problem description -->
+    <div class="workspace-sidebar">
+      <div class="sidebar-tabs" role="tablist">
+        <button type="button" class="sidebar-tab active" role="tab" aria-selected="true" data-tab="desc">Description</button>
+        <button type="button" class="sidebar-tab" role="tab" aria-selected="false" data-tab="notes">Notes</button>
+        <button type="button" class="sidebar-tab" role="tab" aria-selected="false" data-tab="hint">Hint</button>
+      </div>
+      <div class="sidebar-content" id="sidebar-desc">
+<div class="prob-meta"><h1>#68 Count Words in a Sentence</h1><span class="badge easy">Easy</span><span class="meta-pill">🏷 Strings</span><span class="meta-pill prem-pill">🔒 Premium</span><button type="button" class="bm-btn" id="bm-btn">🔖 Bookmark</button></div><div class="prob-section"><h2>Problem Statement</h2><div class="prob-text">You are given one line of text. Words are separated by <b>one or more spaces</b>. Print the number of words in the line.</div></div><div class="prob-section"><h2>Input Format</h2><div class="prob-text">A single non-empty line containing at least one word.<br>• Words are made of letters and digits<br>• Neighbouring words may be separated by more than one space</div></div><div class="prob-section"><h2>Output Format</h2><div class="prob-text">A single integer: the number of words.</div></div><div class="prob-section"><h2>Constraints</h2><div class="prob-text">• 1 ≤ length of the line ≤ 200<br>• The line contains at least one word</div></div><div class="prob-section"><h2>Sample Input</h2><div class="io-box">the quick  brown fox</div></div><div class="prob-section"><h2>Sample Output</h2><div class="io-box">4</div></div><div class="prob-section"><h2>Explanation</h2><div class="prob-text">The line has the words <code>the</code>, <code>quick</code>, <code>brown</code> and <code>fox</code>. The double space between <code>quick</code> and <code>brown</code> still separates just two words, so the answer is 4.</div></div>
+      </div>
+      <div class="sidebar-content" id="sidebar-notes" hidden>
+        <textarea id="notes-area" class="notes-area" maxlength="5000" aria-label="Your notes" placeholder="Write your personal notes for this problem…"></textarea>
+      </div>
+      <div class="sidebar-content" id="sidebar-hint" hidden>
+        <div class="hint-box">Split the line so that runs of spaces count as a single separator, then count the pieces.</div>
+      </div>
+      <div class="prob-nav">
+        <a id="nav-prev" href="./" hidden>← Prev</a>
+        <span id="nav-pos"></span>
+        <a id="nav-next" href="./" hidden>Next →</a>
+      </div>
+    </div>
+
+    <!-- Right: typing practice -->
+    <div class="workspace-main">
+      <div class="editor-toolbar" id="toolbar" hidden>
+        <div id="toolbar-controls" hidden>
+          <select class="lang-select" id="lang-select" aria-label="Programming language"></select>
+          <select class="lang-select method-select" id="method-select" aria-label="Solution method" hidden></select>
+          <button type="button" class="editor-btn" id="reset-btn" title="Back to the walkthrough">↺ Reset</button>
+          <span class="meta-line" id="meta-line"></span>
+        </div>
+        <div class="toolbar-spacer"></div>
+        <span class="wpm-live" id="wpm-live" aria-live="off">0 WPM</span>
+        <span class="timer-display" id="timer">00:00</span>
+      </div>
+
+      <div class="stage">
+        <!-- checking subscription -->
+        <div class="gate" id="gate-checking" hidden>
+          <div class="gate-card" role="status"><div class="gate-spin"></div><p>Checking your subscription…</p></div>
+        </div>
+
+        <!-- locked (problems 2+ without Premium) -->
+        <div class="gate" id="gate-locked" >
+          <div class="gate-card">
+            <div class="lock" aria-hidden="true">🔒</div>
+            <h2>Problem #68 is a Premium problem</h2>
+            <p>Problem #1 is free to try. Subscribe to unlock all 100 coding problems — every language, every solution, with line-by-line walkthroughs.</p>
+            <ul>
+              <li>✅ 100 problems in concept order</li>
+              <li>✅ 13 languages · 1,500+ solutions</li>
+              <li>✅ WPM, accuracy, consistency &amp; graph for every run</li>
+            </ul>
+            <div><button type="button" class="btn-gold" id="upgrade-btn">🚀 Subscribe to unlock</button></div>
+            <p class="small" id="gate-note">Already subscribed? <a class="seo-link" href="/">Log in on the main page</a> and come back.</p>
+          </div>
+        </div>
+
+        <!-- practice -->
+        <div id="practice" hidden>
+          <div class="pv-wrap" id="preview-wrap">
+            <div class="pv-body" id="preview-body" aria-label="Walkthrough">Loading…</div>
+            <div class="pv-actions">
+              <button type="button" class="btn-gold" id="start-btn">⌨️ Start typing</button>
+              <span class="pv-hint">Read the walkthrough, then start. Press <kbd>Enter</kbd> to begin.</span>
+            </div>
+          </div>
+          <div class="tp-wrap" id="typing-wrap" hidden>
+            <div class="tp-box" id="tp-box">
+              <div class="tp-bar-wrap"><div class="tp-bar" id="tp-bar"></div></div>
+              <div class="tp-text" id="tp-text" aria-label="Code to type"></div>
+              <textarea id="tp-input" class="tp-input" aria-label="Type the code shown" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" inputmode="text" enterkeyhint="enter"></textarea>
+              <div class="tp-focus-hint">Tap or click here and start typing</div>
+            </div>
+            <div class="tp-bottom">
+              <span class="tp-help">Indentation and blank lines are filled in for you. Wrong key? The cursor waits for the right one. <kbd>Esc</kbd> restarts.</span>
+              <button type="button" class="editor-btn" id="tp-restart">↻ Restart</button>
+              <button type="button" class="editor-btn" id="tp-new">☰ Walkthrough</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div><!-- #app -->
+
+<main class="seo-content" id="seo-content">
+  <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="./">Coding Practice</a> / Count Words in a Sentence</nav>
+
+  <h2>About this problem: Count Words in a Sentence</h2>
+  <p>Read one sentence and print how many words it contains. Words are separated by one or more spaces, so simply counting the spaces would give the wrong answer when the gaps are uneven.</p><p>Most languages offer a split that treats a run of spaces as a single separator, which makes the task a one-liner. Doing it by hand with a loop shows how to detect where each word begins.</p>
+  <div class="seo-facts">
+    <span class="badge easy">Easy</span>
+    <span class="meta-pill">🏷 Strings</span>
+    <span class="meta-pill">13 languages</span>
+    <span class="meta-pill">16 reference solutions</span>
+  </div>
+  <div class="lang-chips"><span class="meta-pill">Python</span><span class="meta-pill">JavaScript</span><span class="meta-pill">Java</span><span class="meta-pill">C++</span><span class="meta-pill">C</span><span class="meta-pill">TypeScript</span><span class="meta-pill">Go</span><span class="meta-pill">Rust</span><span class="meta-pill">Kotlin</span><span class="meta-pill">Swift</span><span class="meta-pill">PHP</span><span class="meta-pill">C#</span><span class="meta-pill">Ruby</span></div>
+
+  <h2>Count Words in a Sentence — solutions in 13 languages</h2>
+<details class="seo-lang" open>
+<summary><h3>Count Words in a Sentence in Python — 3 solutions</h3></summary>
+<h4>split()</h4>
+<pre><code class="language-python">s = input()
+words = s.split()
+print(len(words))</code></pre>
+<ol class="seo-explain"><li>Read the sentence.</li><li>Split on any run of spaces.</li><li>The number of pieces is the word count.</li></ol>
+<p class="seo-more">+ 2 more Python solutions to type with a Premium account.</p>
+</details>
+<details class="seo-lang">
+<summary><h3>Count Words in a Sentence in JavaScript — 1 solution</h3></summary>
+<h4>split on whitespace</h4>
+<pre><code class="language-javascript">const s = require(&quot;fs&quot;).readFileSync(0, &quot;utf8&quot;).split(&quot;\n&quot;)[0].trim();
+console.log(s.split(/\s+/).length);</code></pre>
+<ol class="seo-explain"><li>Read the first line and trim it.</li><li>Split on runs of spaces and print the piece count.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Count Words in a Sentence in Java — 2 solutions</h3></summary>
+<h4>Scan for word starts</h4>
+<pre><code class="language-java">import java.util.Scanner;
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String s = sc.nextLine();
+        int count = 0;
+        for (int i = 0; i &lt; s.length(); i++) {
+            if (s.charAt(i) != &#x27; &#x27; &amp;&amp; (i == 0 || s.charAt(i - 1) == &#x27; &#x27;)) {
+                count++;
+            }
+        }
+        System.out.println(count);
+    }
+}</code></pre>
+<ol class="seo-explain"><li>Import the Scanner class for input.</li><li>Create a scanner on standard input.</li><li>Read the sentence.</li><li>Start the word counter at zero.</li><li>Visit every position.</li><li>A word starts after a space or at the beginning.</li><li>Count the new word.</li><li>Print the total.</li></ol>
+<p class="seo-more">+ 1 more Java solution to type with a Premium account.</p>
+</details>
+<details class="seo-lang">
+<summary><h3>Count Words in a Sentence in C++ — 1 solution</h3></summary>
+<h4>Read words with cin</h4>
+<pre><code class="language-cpp">#include &lt;iostream&gt;
+#include &lt;string&gt;
+using namespace std;
+int main() {
+    string word;
+    int count = 0;
+    while (cin &gt;&gt; word) {
+        count++;
+    }
+    cout &lt;&lt; count &lt;&lt; endl;
+    return 0;
+}</code></pre>
+<ol class="seo-explain"><li>Include the input/output library.</li><li>Include the string type.</li><li>Holds one word at a time.</li><li>Start the word counter at zero.</li><li>cin skips spaces and reads one word per step.</li><li>Count the word.</li><li>Print the total.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Count Words in a Sentence in C — 1 solution</h3></summary>
+<h4>Scan for word starts</h4>
+<pre><code class="language-c">#include &lt;stdio.h&gt;
+int main() {
+    char s[1000];
+    fgets(s, 1000, stdin);
+    int count = 0;
+    for (int i = 0; s[i] != &#x27;\0&#x27;; i++) {
+        if (s[i] != &#x27; &#x27; &amp;&amp; s[i] != &#x27;\n&#x27; &amp;&amp; (i == 0 || s[i - 1] == &#x27; &#x27;)) {
+            count++;
+        }
+    }
+    printf(&quot;%d\n&quot;, count);
+    return 0;
+}</code></pre>
+<ol class="seo-explain"><li>Include the standard I/O library.</li><li>Buffer for the input line.</li><li>Read the line.</li><li>Start the word counter at zero.</li><li>Walk until the end of the string.</li><li>A word starts after a space or at the beginning.</li><li>Count the new word.</li><li>Print the total.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Count Words in a Sentence in TypeScript — 1 solution</h3></summary>
+<h4>split on whitespace</h4>
+<pre><code class="language-typescript">const s: string = require(&quot;fs&quot;).readFileSync(0, &quot;utf8&quot;).split(&quot;\n&quot;)[0].trim();
+console.log(s.split(/\s+/).length);</code></pre>
+<ol class="seo-explain"><li>Read the first line and trim it.</li><li>Split on runs of spaces and print the piece count.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Count Words in a Sentence in Go — 1 solution</h3></summary>
+<h4>strings.Fields</h4>
+<pre><code class="language-go">package main
+import (
+    &quot;bufio&quot;
+    &quot;fmt&quot;
+    &quot;os&quot;
+    &quot;strings&quot;
+)
+func main() {
+    sc := bufio.NewScanner(os.Stdin)
+    sc.Scan()
+    fmt.Println(len(strings.Fields(sc.Text())))
+}</code></pre>
+<ol class="seo-explain"><li>For reading a line.</li><li>For printing.</li><li>For standard input.</li><li>For Fields.</li><li>Scanner over standard input.</li><li>Read one line.</li><li>Fields splits on runs of spaces; print how many words.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Count Words in a Sentence in Rust — 1 solution</h3></summary>
+<h4>split_whitespace</h4>
+<pre><code class="language-rust">use std::io::{self, Read};
+fn main() {
+    let mut text = String::new();
+    io::stdin().read_to_string(&amp;mut text).unwrap();
+    println!(&quot;{}&quot;, text.split_whitespace().count());
+}</code></pre>
+<ol class="seo-explain"><li>Buffer for the input.</li><li>Read all of standard input.</li><li>Count the pieces between runs of whitespace.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Count Words in a Sentence in Kotlin — 1 solution</h3></summary>
+<h4>split with regex</h4>
+<pre><code class="language-kotlin">fun main() {
+    val s = readLine()!!.trim()
+    val words = s.split(Regex(&quot;\\s+&quot;))
+    println(words.size)
+}</code></pre>
+<ol class="seo-explain"><li>Read the sentence and trim it.</li><li>Split on runs of spaces.</li><li>Print the number of words.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Count Words in a Sentence in Swift — 1 solution</h3></summary>
+<h4>split(separator:)</h4>
+<pre><code class="language-swift">let s = readLine()!
+let words = s.split(separator: &quot; &quot;)
+print(words.count)</code></pre>
+<ol class="seo-explain"><li>Read the sentence.</li><li>split drops empty pieces by default.</li><li>Print the number of words.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Count Words in a Sentence in PHP — 1 solution</h3></summary>
+<h4>preg_split</h4>
+<pre><code class="language-php">&lt;?php
+$s = trim(fgets(STDIN));
+$words = preg_split(&quot;/\s+/&quot;, $s);
+echo count($words), &quot;\n&quot;;</code></pre>
+<ol class="seo-explain"><li>Read the sentence and trim it.</li><li>Split on runs of spaces.</li><li>Print the number of words.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Count Words in a Sentence in C# — 1 solution</h3></summary>
+<h4>Split with RemoveEmptyEntries</h4>
+<pre><code class="language-csharp">using System;
+class Program {
+    static void Main() {
+        string s = Console.ReadLine();
+        string[] words = s.Split(new char[] { &#x27; &#x27; }, StringSplitOptions.RemoveEmptyEntries);
+        Console.WriteLine(words.Length);
+    }
+}</code></pre>
+<ol class="seo-explain"><li>Read the sentence.</li><li>Split on spaces and drop empty pieces.</li><li>Print the number of words.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Count Words in a Sentence in Ruby — 1 solution</h3></summary>
+<h4>split</h4>
+<pre><code class="language-ruby">puts gets.split.length</code></pre>
+<ol class="seo-explain"><li>split with no argument handles runs of spaces; print the word count.</li></ol>
+</details>
+
+  <h2>How to practise this problem</h2>
+  <p>Rocket Typing turns every coding problem into typing practice. Pick your language and method above the editor, read the line-by-line walkthrough, then type the solution. Nothing is compiled or run — when you finish, you get your <b>WPM, raw speed, accuracy and consistency</b> plus the rocket graph, just like the main typing test.</p>
+
+  <h2>Frequently asked questions</h2>
+  <div class="seo-faq-q">How do you count words in a sentence in Python?</div><p>Call split() with no arguments, which splits on any run of whitespace, then take len() of the resulting list.</p><div class="seo-faq-q">Why not just count the spaces and add one?</div><p>That only works when words are separated by exactly one space. With double spaces it overcounts, so use a split that ignores repeated separators or detect word starts.</p><div class="seo-faq-q">What does split(&quot; &quot;) do with double spaces?</div><p>It produces empty strings between the spaces. You must filter those out, or use the no-argument split that skips them.</p>
+
+  <h2>More coding problems</h2>
+  <ul class="related-list"><li><a href="count-vowels-in-a-string.html">#67 Count Vowels in a String</a><span class="badge easy">Easy</span></li><li><a href="swap-case-of-a-string.html">#69 Swap Case of a String</a><span class="badge easy">Easy</span></li><li><a href="concatenate-two-strings.html">#3 Concatenate Two Strings</a><span class="badge easy">Easy</span></li><li><a href="repeat-a-word-n-times.html">#4 Repeat a Word N Times</a><span class="badge easy">Easy</span></li><li><a href="find-length-of-a-string.html">#5 Find the Length of a String</a><span class="badge easy">Easy</span></li><li><a href="print-first-character-of-a-string.html">#6 Print the First Character of a String</a><span class="badge easy">Easy</span></li><li><a href="remove-last-character-of-a-string.html">#7 Remove the Last Character of a String</a><span class="badge easy">Easy</span></li><li><a href="alternate-characters-of-a-string.html">#12 Alternate Letters From Second Character</a><span class="badge easy">Easy</span></li></ul>
+  <p><a class="seo-btn" href="./#problems">All coding problems →</a></p>
+</main>
+
+<!-- ══ RESULT (same look as the main typing test) ══ -->
+<div class="result-overlay" id="result-overlay" hidden>
+  <div id="result" role="dialog" aria-modal="true" aria-label="Your typing result">
+    <button type="button" class="result-x" id="r-close" aria-label="Close result">✕</button>
+    <div class="result-layout">
+      <div class="result-stats-panel">
+        <div class="main-stat" id="r-wpm"></div>
+        <div class="stat" id="r-raw"></div>
+        <div class="stat" id="r-acc"></div>
+        <div class="stat" id="r-cons"></div>
+      </div>
+      <div class="result-chart-panel">
+        <div class="tip-box"><strong>MISSION TIP:</strong> <span id="tip-text"></span></div>
+        <canvas id="rocket-chart" role="img" aria-label="Graph of your WPM, raw speed and burst speed per second"></canvas>
+        <div class="chart-tooltip" id="chart-tooltip" hidden>
+          <div class="tt-sec" id="ctt-sec"></div>
+          <div class="tt-row"><span class="tt-dot" style="background:#ff2244"></span>errors <b id="ctt-errors" style="color:#ff2244"></b></div>
+          <div class="tt-row"><span class="tt-dot" style="background:#ffd700"></span>wpm <b id="ctt-wpm" style="color:#ffd700"></b></div>
+          <div class="tt-row"><span class="tt-dot" style="background:#00e6cc"></span>raw <b id="ctt-raw" style="color:#00e6cc"></b></div>
+          <div class="tt-row"><span class="tt-dot" style="background:#ff9900"></span>burst <b id="ctt-burst" style="color:#ff9900"></b></div>
+        </div>
+      </div>
+    </div>
+    <div class="result-bottom-row">
+      <div class="result-meta-box"><div class="rmb-label">TEST TYPE</div><div class="rmb-value" id="r-type">code</div><div class="rmb-sub" id="r-sub"></div></div>
+      <div class="result-buttons">
+        <button type="button" class="btn-gold" id="r-retry">RETRY</button>
+        <a class="btn-ghost" id="r-next" href="./" hidden>NEXT PROBLEM →</a>
+        <a class="btn-ghost" href="./#problems">ALL PROBLEMS</a>
+      </div>
+      <div class="result-meta-group">
+        <div class="result-meta-box"><div class="rmb-label">TIME</div><div class="rmb-value" id="r-time">00:00</div></div>
+        <div class="result-meta-box"><div class="rmb-label">ERRORS</div><div class="rmb-value" id="r-errors">0</div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script type="application/json" id="rp-data">{"id": 68, "title": "Count Words in a Sentence", "file": "count-words-in-a-sentence.html", "difficulty": "Easy", "topic": "Strings", "sol": "sol/068.json?v=4"}</script>
+<script defer src="coding-core.js?v=4"></script>
+<script defer src="code-typing.js?v=5"></script>
+</body>
+</html>

@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arithmetic Operations in Python, Java, C++ &amp; More | Rocket Typing</title>
+<meta name="description" content="Read two integers and print sum, difference, product, integer division, remainder and power in 13 languages – Python, Java, C++, JavaScript, Go and more.">
+<meta name="keywords" content="basic arithmetic operations, arithmetic operators in python, java arithmetic program, c++ arithmetic operators, integer division, modulo operator, power operator, add subtract multiply divide program">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<link rel="canonical" href="https://www.rockettyping.com/coding/basic-arithmetic-operations">
+<meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Arithmetic Operations in Python, Java, C++ &amp; More | Rocket Typing">
+<meta property="og:description" content="Read two integers and print sum, difference, product, integer division, remainder and power in 13 languages – Python, Java, C++, JavaScript, Go and more.">
+<meta property="og:url" content="https://www.rockettyping.com/coding/basic-arithmetic-operations">
+<meta property="og:image" content="https://www.rockettyping.com/images/og-banner.webp">
+<meta property="og:site_name" content="Rocket Typing">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Arithmetic Operations in Python, Java, C++ &amp; More | Rocket Typing">
+<meta name="twitter:description" content="Read two integers and print sum, difference, product, integer division, remainder and power in 13 languages – Python, Java, C++, JavaScript, Go and more.">
+<meta name="twitter:image" content="https://www.rockettyping.com/images/og-banner.webp">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LearningResource",
+  "name": "Basic Arithmetic Operations — Typing Practice in 13 Languages",
+  "description": "Read two integers and print sum, difference, product, integer division, remainder and power in 13 languages – Python, Java, C++, JavaScript, Go and more.",
+  "educationalLevel": "Beginner",
+  "learningResourceType": "Typing exercise",
+  "teaches": "Basic Arithmetic Operations in 13 programming languages",
+  "inLanguage": "en",
+  "isAccessibleForFree": false,
+  "isPartOf": {
+    "@type": "Course",
+    "name": "Coding Practice with Typing Speed Test",
+    "url": "https://www.rockettyping.com/coding/"
+  },
+  "provider": {
+    "@type": "Organization",
+    "name": "Rocket Typing",
+    "sameAs": "https://www.rockettyping.com"
+  },
+  "url": "https://www.rockettyping.com/coding/basic-arithmetic-operations"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How do you do integer division in Python, Java and C++?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Python uses the // operator. In Java, C, C++, Go, C#, Kotlin and Swift, dividing two integers with / already drops the fraction. JavaScript has no integer type, so Math.floor(a / b) is used. For positive numbers these all give the same result."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do you calculate a power in different languages?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Python, Ruby, JavaScript, TypeScript and PHP have the ** operator. Java uses Math.pow, C and C++ use pow(), Go uses math.Pow, C# uses Math.Pow and Rust integers have a .pow() method."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why do some solutions print the power with %.0f?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "100 to the power of 10 is 100000000000000000000, which does not fit in a 64-bit integer. Languages that compute powers as floating-point numbers print it in full when formatted with no decimals, Rust uses a 128-bit integer, and Python and Ruby integers grow automatically."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.rockettyping.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Coding Practice",
+      "item": "https://www.rockettyping.com/coding/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Basic Arithmetic Operations",
+      "item": "https://www.rockettyping.com/coding/basic-arithmetic-operations"
+    }
+  ]
+}
+</script>
+<link rel="icon" type="image/png" sizes="32x32" href="../images/favicon-32.webp">
+<link rel="icon" type="image/png" sizes="16x16" href="../images/favicon-16.webp">
+<link rel="apple-touch-icon" href="../images/logo-192.webp">
+<meta name="theme-color" content="#0a0a23">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link id="font-css" rel="stylesheet" media="print" href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;500;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;500;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap"></noscript>
+<link rel="stylesheet" href="coding.css?v=5">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-136SVFZRDF"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-136SVFZRDF');</script>
+<script type="text/javascript" async="async" data-noptimize="1" data-cfasync="false" src="//scripts.scriptwrapper.com/tags/31b6b722-d3b7-49a8-acd3-2264f19c9dc5.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#seo-content">Skip to the article</a>
+<nav class="nav" aria-label="Main">
+  <a href="/" class="nav-logo"><span class="rocket" aria-hidden="true">🚀</span>Rocket<span>Typing</span></a>
+  <div class="nav-links">
+    <a href="/" class="nav-btn">⌨️ Typing Test</a>
+    <a href="./#dashboard" class="nav-btn">Dashboard</a>
+    <a href="./#problems" class="nav-btn active">Problems</a>
+    <a href="./#profile" class="nav-btn">Profile</a>
+  </div>
+</nav>
+
+<div id="app">
+  <div id="view-workspace" class="view active">
+    <!-- Left: problem description -->
+    <div class="workspace-sidebar">
+      <div class="sidebar-tabs" role="tablist">
+        <button type="button" class="sidebar-tab active" role="tab" aria-selected="true" data-tab="desc">Description</button>
+        <button type="button" class="sidebar-tab" role="tab" aria-selected="false" data-tab="notes">Notes</button>
+        <button type="button" class="sidebar-tab" role="tab" aria-selected="false" data-tab="hint">Hint</button>
+      </div>
+      <div class="sidebar-content" id="sidebar-desc">
+<div class="prob-meta"><h1>#2 Basic Arithmetic Operations</h1><span class="badge easy">Easy</span><span class="meta-pill">🏷 Math</span><span class="meta-pill prem-pill">🔒 Premium</span><button type="button" class="bm-btn" id="bm-btn">🔖 Bookmark</button></div><div class="prob-section"><h2>Problem Statement</h2><div class="prob-text">You are given two integers. Perform the following six arithmetic operations on them and print each result on a separate line, in the exact order listed:<br><br>1. <b>Addition</b> — the sum of the two numbers<br>2. <b>Subtraction</b> — the first number minus the second<br>3. <b>Multiplication</b> — the product of the two numbers<br>4. <b>Division</b> — the first number divided by the second (integer division — discard any remainder)<br>5. <b>Modulo</b> — the remainder when the first number is divided by the second<br>6. <b>Power</b> — the result of raising the first number to the power of the second</div></div><div class="prob-section"><h2>Input Format</h2><div class="prob-text">Two integers <code>a</code> and <code>b</code> are given on two separate lines.</div></div><div class="prob-section"><h2>Output Format</h2><div class="prob-text">Print exactly six lines, one result per operation, in the order:<div class="io-box">a + b
+a - b
+a * b
+a / b   (integer division)
+a % b
+a ^ b</div></div></div><div class="prob-section"><h2>Constraints</h2><div class="prob-text">• 1 ≤ a, b ≤ 100<br>• b ≠ 0 (division by zero will not be tested)<br>• For the Power operation, the result fits within a standard integer.</div></div><div class="prob-section"><h2>Sample Input</h2><div class="io-box">10
+3</div></div><div class="prob-section"><h2>Sample Output</h2><div class="io-box">13
+7
+30
+3
+1
+1000</div></div><div class="prob-section"><h2>Explanation</h2><div class="prob-text">With a = 10 and b = 3:<br>• 10 + 3 = 13<br>• 10 − 3 = 7<br>• 10 × 3 = 30<br>• 10 ÷ 3 = 3  (integer division; remainder is dropped)<br>• 10 mod 3 = 1  (10 = 3×3 + 1)<br>• 10³ = 1000</div></div>
+      </div>
+      <div class="sidebar-content" id="sidebar-notes" hidden>
+        <textarea id="notes-area" class="notes-area" maxlength="5000" aria-label="Your notes" placeholder="Write your personal notes for this problem…"></textarea>
+      </div>
+      <div class="sidebar-content" id="sidebar-hint" hidden>
+        <div class="hint-box">In Python, integer division uses <code>//</code> and power uses <code>**</code>.</div>
+      </div>
+      <div class="prob-nav">
+        <a id="nav-prev" href="./" hidden>← Prev</a>
+        <span id="nav-pos"></span>
+        <a id="nav-next" href="./" hidden>Next →</a>
+      </div>
+    </div>
+
+    <!-- Right: typing practice -->
+    <div class="workspace-main">
+      <div class="editor-toolbar" id="toolbar" hidden>
+        <div id="toolbar-controls" hidden>
+          <select class="lang-select" id="lang-select" aria-label="Programming language"></select>
+          <select class="lang-select method-select" id="method-select" aria-label="Solution method" hidden></select>
+          <button type="button" class="editor-btn" id="reset-btn" title="Back to the walkthrough">↺ Reset</button>
+          <span class="meta-line" id="meta-line"></span>
+        </div>
+        <div class="toolbar-spacer"></div>
+        <span class="wpm-live" id="wpm-live" aria-live="off">0 WPM</span>
+        <span class="timer-display" id="timer">00:00</span>
+      </div>
+
+      <div class="stage">
+        <!-- checking subscription -->
+        <div class="gate" id="gate-checking" hidden>
+          <div class="gate-card" role="status"><div class="gate-spin"></div><p>Checking your subscription…</p></div>
+        </div>
+
+        <!-- locked (problems 2+ without Premium) -->
+        <div class="gate" id="gate-locked" >
+          <div class="gate-card">
+            <div class="lock" aria-hidden="true">🔒</div>
+            <h2>Problem #2 is a Premium problem</h2>
+            <p>Problem #1 is free to try. Subscribe to unlock all 100 coding problems — every language, every solution, with line-by-line walkthroughs.</p>
+            <ul>
+              <li>✅ 100 problems in concept order</li>
+              <li>✅ 13 languages · 1,500+ solutions</li>
+              <li>✅ WPM, accuracy, consistency &amp; graph for every run</li>
+            </ul>
+            <div><button type="button" class="btn-gold" id="upgrade-btn">🚀 Subscribe to unlock</button></div>
+            <p class="small" id="gate-note">Already subscribed? <a class="seo-link" href="/">Log in on the main page</a> and come back.</p>
+          </div>
+        </div>
+
+        <!-- practice -->
+        <div id="practice" hidden>
+          <div class="pv-wrap" id="preview-wrap">
+            <div class="pv-body" id="preview-body" aria-label="Walkthrough">Loading…</div>
+            <div class="pv-actions">
+              <button type="button" class="btn-gold" id="start-btn">⌨️ Start typing</button>
+              <span class="pv-hint">Read the walkthrough, then start. Press <kbd>Enter</kbd> to begin.</span>
+            </div>
+          </div>
+          <div class="tp-wrap" id="typing-wrap" hidden>
+            <div class="tp-box" id="tp-box">
+              <div class="tp-bar-wrap"><div class="tp-bar" id="tp-bar"></div></div>
+              <div class="tp-text" id="tp-text" aria-label="Code to type"></div>
+              <textarea id="tp-input" class="tp-input" aria-label="Type the code shown" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" inputmode="text" enterkeyhint="enter"></textarea>
+              <div class="tp-focus-hint">Tap or click here and start typing</div>
+            </div>
+            <div class="tp-bottom">
+              <span class="tp-help">Indentation and blank lines are filled in for you. Wrong key? The cursor waits for the right one. <kbd>Esc</kbd> restarts.</span>
+              <button type="button" class="editor-btn" id="tp-restart">↻ Restart</button>
+              <button type="button" class="editor-btn" id="tp-new">☰ Walkthrough</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div><!-- #app -->
+
+<main class="seo-content" id="seo-content">
+  <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="./">Coding Practice</a> / Basic Arithmetic Operations</nav>
+
+  <h2>About this problem: Basic Arithmetic Operations</h2>
+  <p>This exercise covers the six core arithmetic operations in one program: addition, subtraction, multiplication, integer division, remainder (modulo) and power. You read two integers, then print each result on its own line in the required order.</p><p>It is a compact way to compare how languages handle operators — for example Python&#x27;s <code>//</code> and <code>**</code> against Java&#x27;s <code>Math.pow</code> or C&#x27;s <code>pow()</code>. Reference solutions are provided in all 13 languages.</p>
+  <div class="seo-facts">
+    <span class="badge easy">Easy</span>
+    <span class="meta-pill">🏷 Math</span>
+    <span class="meta-pill">13 languages</span>
+    <span class="meta-pill">16 reference solutions</span>
+  </div>
+  <div class="lang-chips"><span class="meta-pill">Python</span><span class="meta-pill">JavaScript</span><span class="meta-pill">Java</span><span class="meta-pill">C++</span><span class="meta-pill">C</span><span class="meta-pill">TypeScript</span><span class="meta-pill">Go</span><span class="meta-pill">Rust</span><span class="meta-pill">Kotlin</span><span class="meta-pill">Swift</span><span class="meta-pill">PHP</span><span class="meta-pill">C#</span><span class="meta-pill">Ruby</span></div>
+
+  <h2>Basic Arithmetic Operations — solutions in 13 languages</h2>
+<details class="seo-lang" open>
+<summary><h3>Basic Arithmetic Operations in Python — 4 solutions</h3></summary>
+<h4>Sequential print statements</h4>
+<pre><code class="language-python">a = int(input())
+b = int(input())
+print(a + b)
+print(a - b)
+print(a * b)
+print(a // b)
+print(a % b)
+print(a ** b)</code></pre>
+<ol class="seo-explain"><li>Reads the first number from input and stores it as `a`.</li><li>Reads the second number from input and stores it as `b`.</li><li>Prints the sum of a and b.</li><li>Prints the first number minus the second.</li><li>Prints the product of a and b.</li><li>Prints integer division: a divided by b, remainder dropped.</li><li>Prints the remainder when a is divided by b.</li><li>Prints a raised to the power of b.</li></ol>
+<p class="seo-more">+ 3 more Python solutions to type with a Premium account.</p>
+</details>
+<details class="seo-lang">
+<summary><h3>Basic Arithmetic Operations in JavaScript — 1 solution</h3></summary>
+<h4>Math operators</h4>
+<pre><code class="language-javascript">const lines = require(&quot;fs&quot;).readFileSync(0, &quot;utf8&quot;).split(&quot;\n&quot;);
+const a = parseInt(lines[0]);
+const b = parseInt(lines[1]);
+console.log(a + b);
+console.log(a - b);
+console.log(a * b);
+console.log(Math.floor(a / b));
+console.log(a % b);
+console.log(a ** b);</code></pre>
+<ol class="seo-explain"><li>Reads all input and splits it into lines.</li><li>Converts the first line to an integer.</li><li>Converts the second line to an integer.</li><li>Prints the sum.</li><li>Prints the difference.</li><li>Prints the product.</li><li>Divides, then rounds down to get integer division.</li><li>Prints the remainder.</li><li>Prints a raised to the power b.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Basic Arithmetic Operations in Java — 1 solution</h3></summary>
+<h4>Scanner + Math.pow</h4>
+<pre><code class="language-java">import java.util.Scanner;
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+        int b = sc.nextInt();
+        System.out.println(a + b);
+        System.out.println(a - b);
+        System.out.println(a * b);
+        System.out.println(a / b);
+        System.out.println(a % b);
+        System.out.printf(&quot;%.0f%n&quot;, Math.pow(a, b));
+    }
+}</code></pre>
+<ol class="seo-explain"><li>Imports a class from Java&#x27;s standard library.</li><li>Every Java program lives inside a class.</li><li>main is where the program starts running.</li><li>Creates a Scanner that reads standard input.</li><li>Reads the first integer.</li><li>Reads the second integer.</li><li>Prints the sum.</li><li>Prints the difference.</li><li>Prints the product.</li><li>int / int is integer division in Java.</li><li>Prints the remainder.</li><li>Math.pow returns a double; %.0f prints it with no decimals.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Basic Arithmetic Operations in C++ — 1 solution</h3></summary>
+<h4>cin + pow</h4>
+<pre><code class="language-cpp">#include &lt;iostream&gt;
+#include &lt;cmath&gt;
+#include &lt;iomanip&gt;
+using namespace std;
+int main() {
+    int a, b;
+    cin &gt;&gt; a &gt;&gt; b;
+    cout &lt;&lt; a + b &lt;&lt; endl;
+    cout &lt;&lt; a - b &lt;&lt; endl;
+    cout &lt;&lt; a * b &lt;&lt; endl;
+    cout &lt;&lt; a / b &lt;&lt; endl;
+    cout &lt;&lt; a % b &lt;&lt; endl;
+    cout &lt;&lt; fixed &lt;&lt; setprecision(0) &lt;&lt; pow(a, b) &lt;&lt; endl;
+    return 0;
+}</code></pre>
+<ol class="seo-explain"><li>Includes a standard C++ header.</li><li>Includes a standard C++ header.</li><li>Includes a standard C++ header.</li><li>Lets us write cin/cout/string without the std:: prefix.</li><li>main is where the program starts running.</li><li>Declares two integers.</li><li>Reads both numbers from input.</li><li>Prints the sum.</li><li>Prints the difference.</li><li>Prints the product.</li><li>int / int is integer division in C++.</li><li>Prints the remainder.</li><li>pow returns a double; fixed + setprecision(0) prints it in full.</li><li>Tells the operating system the program finished successfully.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Basic Arithmetic Operations in C — 1 solution</h3></summary>
+<h4>scanf + pow</h4>
+<pre><code class="language-c">#include &lt;stdio.h&gt;
+#include &lt;math.h&gt;
+int main() {
+    int a, b;
+    scanf(&quot;%d %d&quot;, &amp;a, &amp;b);
+    printf(&quot;%d\n&quot;, a + b);
+    printf(&quot;%d\n&quot;, a - b);
+    printf(&quot;%d\n&quot;, a * b);
+    printf(&quot;%d\n&quot;, a / b);
+    printf(&quot;%d\n&quot;, a % b);
+    printf(&quot;%.0f\n&quot;, pow(a, b));
+    return 0;
+}</code></pre>
+<ol class="seo-explain"><li>Includes a standard C header.</li><li>Includes a standard C header.</li><li>main is where the program starts running.</li><li>Declares two integers.</li><li>Reads both numbers from input.</li><li>Prints the sum.</li><li>Prints the difference.</li><li>Prints the product.</li><li>int / int is integer division in C.</li><li>Prints the remainder.</li><li>pow returns a double; %.0f prints it with no decimals.</li><li>Tells the operating system the program finished successfully.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Basic Arithmetic Operations in TypeScript — 1 solution</h3></summary>
+<h4>Math operators</h4>
+<pre><code class="language-typescript">const lines: string[] = require(&quot;fs&quot;).readFileSync(0, &quot;utf8&quot;).split(&quot;\n&quot;);
+const a: number = parseInt(lines[0]);
+const b: number = parseInt(lines[1]);
+console.log(a + b);
+console.log(a - b);
+console.log(a * b);
+console.log(Math.floor(a / b));
+console.log(a % b);
+console.log(a ** b);</code></pre>
+<ol class="seo-explain"><li>Reads all input and splits it into an array of line strings.</li><li>Converts the first line to a number.</li><li>Converts the second line to a number.</li><li>Prints the sum.</li><li>Prints the difference.</li><li>Prints the product.</li><li>Divides, then rounds down to get integer division.</li><li>Prints the remainder.</li><li>Prints a raised to the power b.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Basic Arithmetic Operations in Go — 1 solution</h3></summary>
+<h4>fmt.Scan + math.Pow</h4>
+<pre><code class="language-go">package main
+import (
+    &quot;fmt&quot;
+    &quot;math&quot;
+)
+func main() {
+    var a, b int
+    fmt.Scan(&amp;a, &amp;b)
+    fmt.Println(a + b)
+    fmt.Println(a - b)
+    fmt.Println(a * b)
+    fmt.Println(a / b)
+    fmt.Println(a % b)
+    fmt.Printf(&quot;%.0f\n&quot;, math.Pow(float64(a), float64(b)))
+}</code></pre>
+<ol class="seo-explain"><li>Every Go program starts in package main.</li><li>Imports the standard-library packages we need.</li><li>main is where the program starts running.</li><li>Declares two integers.</li><li>Reads both numbers from input.</li><li>Prints the sum.</li><li>Prints the difference.</li><li>Prints the product.</li><li>Integer division in Go.</li><li>Prints the remainder.</li><li>math.Pow works on float64; %.0f prints it in full.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Basic Arithmetic Operations in Rust — 1 solution</h3></summary>
+<h4>i128 + pow</h4>
+<pre><code class="language-rust">use std::io::{self, Read};
+fn main() {
+    let mut text = String::new();
+    io::stdin().read_to_string(&amp;mut text).unwrap();
+    let mut it = text.split_whitespace();
+    let a: i128 = it.next().unwrap().parse().unwrap();
+    let b: i128 = it.next().unwrap().parse().unwrap();
+    println!(&quot;{}&quot;, a + b);
+    println!(&quot;{}&quot;, a - b);
+    println!(&quot;{}&quot;, a * b);
+    println!(&quot;{}&quot;, a / b);
+    println!(&quot;{}&quot;, a % b);
+    println!(&quot;{}&quot;, a.pow(b as u32));
+}</code></pre>
+<ol class="seo-explain"><li>Brings the input/output tools into scope.</li><li>main is where the program starts running.</li><li>Creates an empty String to hold the input.</li><li>Reads everything from standard input.</li><li>Splits the input into whitespace-separated tokens.</li><li>Parses the first token as a 128-bit integer.</li><li>Parses the second token as a 128-bit integer.</li><li>Prints the sum.</li><li>Prints the difference.</li><li>Prints the product.</li><li>Integer division.</li><li>Prints the remainder.</li><li>pow raises a to the power b; i128 is big enough for 100^10.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Basic Arithmetic Operations in Kotlin — 1 solution</h3></summary>
+<h4>readLine + Math.pow</h4>
+<pre><code class="language-kotlin">fun main() {
+    val a = readLine()!!.trim().toInt()
+    val b = readLine()!!.trim().toInt()
+    println(a + b)
+    println(a - b)
+    println(a * b)
+    println(a / b)
+    println(a % b)
+    println(&quot;%.0f&quot;.format(Math.pow(a.toDouble(), b.toDouble())))
+}</code></pre>
+<ol class="seo-explain"><li>main is where the program starts running.</li><li>Reads the first line and converts it to Int.</li><li>Reads the second line and converts it to Int.</li><li>Prints the sum.</li><li>Prints the difference.</li><li>Prints the product.</li><li>Int / Int is integer division in Kotlin.</li><li>Prints the remainder.</li><li>Math.pow needs doubles; format prints the result with no decimals.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Basic Arithmetic Operations in Swift — 1 solution</h3></summary>
+<h4>readLine + pow</h4>
+<pre><code class="language-swift">import Foundation
+let a = Int(readLine()!)!
+let b = Int(readLine()!)!
+print(a + b)
+print(a - b)
+print(a * b)
+print(a / b)
+print(a % b)
+print(String(format: &quot;%.0f&quot;, pow(Double(a), Double(b))))</code></pre>
+<ol class="seo-explain"><li>Foundation provides pow and String(format:).</li><li>Reads the first line and converts it to Int.</li><li>Reads the second line and converts it to Int.</li><li>Prints the sum.</li><li>Prints the difference.</li><li>Prints the product.</li><li>Int / Int is integer division in Swift.</li><li>Prints the remainder.</li><li>pow works on Double; the format prints it with no decimals.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Basic Arithmetic Operations in PHP — 1 solution</h3></summary>
+<h4>intdiv + **</h4>
+<pre><code class="language-php">&lt;?php
+$a = (int) trim(fgets(STDIN));
+$b = (int) trim(fgets(STDIN));
+echo $a + $b, &quot;\n&quot;;
+echo $a - $b, &quot;\n&quot;;
+echo $a * $b, &quot;\n&quot;;
+echo intdiv($a, $b), &quot;\n&quot;;
+echo $a % $b, &quot;\n&quot;;
+printf(&quot;%.0f\n&quot;, $a ** $b);</code></pre>
+<ol class="seo-explain"><li>Opens PHP mode.</li><li>Reads the first line and casts it to an integer.</li><li>Reads the second line and casts it to an integer.</li><li>Prints the sum.</li><li>Prints the difference.</li><li>Prints the product.</li><li>intdiv gives integer division.</li><li>Prints the remainder.</li><li>** raises to a power; %.0f prints large results in full.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Basic Arithmetic Operations in C# — 1 solution</h3></summary>
+<h4>Console + Math.Pow</h4>
+<pre><code class="language-csharp">using System;
+class Program {
+    static void Main() {
+        int a = int.Parse(Console.ReadLine());
+        int b = int.Parse(Console.ReadLine());
+        Console.WriteLine(a + b);
+        Console.WriteLine(a - b);
+        Console.WriteLine(a * b);
+        Console.WriteLine(a / b);
+        Console.WriteLine(a % b);
+        Console.WriteLine(Math.Pow(a, b).ToString(&quot;F0&quot;));
+    }
+}</code></pre>
+<ol class="seo-explain"><li>Imports the System namespace (Console, Math, ...).</li><li>Every C# program lives inside a class.</li><li>Main is where the program starts running.</li><li>Reads the first line and parses it as an int.</li><li>Reads the second line and parses it as an int.</li><li>Prints the sum.</li><li>Prints the difference.</li><li>Prints the product.</li><li>int / int is integer division in C#.</li><li>Prints the remainder.</li><li>Math.Pow returns a double; &quot;F0&quot; prints it with no decimals.</li></ol>
+</details>
+<details class="seo-lang">
+<summary><h3>Basic Arithmetic Operations in Ruby — 1 solution</h3></summary>
+<h4>gets + **</h4>
+<pre><code class="language-ruby">a = gets.to_i
+b = gets.to_i
+puts a + b
+puts a - b
+puts a * b
+puts a / b
+puts a % b
+puts a ** b</code></pre>
+<ol class="seo-explain"><li>Reads the first line and converts it to an integer.</li><li>Reads the second line and converts it to an integer.</li><li>Prints the sum.</li><li>Prints the difference.</li><li>Prints the product.</li><li>Integer / integer is integer division in Ruby.</li><li>Prints the remainder.</li><li>Prints a raised to the power b (Ruby integers never overflow).</li></ol>
+</details>
+
+  <h2>How to practise this problem</h2>
+  <p>Rocket Typing turns every coding problem into typing practice. Pick your language and method above the editor, read the line-by-line walkthrough, then type the solution. Nothing is compiled or run — when you finish, you get your <b>WPM, raw speed, accuracy and consistency</b> plus the rocket graph, just like the main typing test.</p>
+
+  <h2>Frequently asked questions</h2>
+  <div class="seo-faq-q">How do you do integer division in Python, Java and C++?</div><p>Python uses the // operator. In Java, C, C++, Go, C#, Kotlin and Swift, dividing two integers with / already drops the fraction. JavaScript has no integer type, so Math.floor(a / b) is used. For positive numbers these all give the same result.</p><div class="seo-faq-q">How do you calculate a power in different languages?</div><p>Python, Ruby, JavaScript, TypeScript and PHP have the ** operator. Java uses Math.pow, C and C++ use pow(), Go uses math.Pow, C# uses Math.Pow and Rust integers have a .pow() method.</p><div class="seo-faq-q">Why do some solutions print the power with %.0f?</div><p>100 to the power of 10 is 100000000000000000000, which does not fit in a 64-bit integer. Languages that compute powers as floating-point numbers print it in full when formatted with no decimals, Rust uses a 128-bit integer, and Python and Ruby integers grow automatically.</p>
+
+  <h2>More coding problems</h2>
+  <ul class="related-list"><li><a href="print-hello-world-program.html">#1 Print Hello World</a><span class="badge easy">Easy</span></li><li><a href="concatenate-two-strings.html">#3 Concatenate Two Strings</a><span class="badge easy">Easy</span></li><li><a href="add-two-numbers-given-as-strings.html">#8 Add Two Numbers Given as Strings</a><span class="badge easy">Easy</span></li><li><a href="print-prime-numbers-up-to-n.html">#19 Prime Numbers Up To N</a><span class="badge medium">Medium</span></li><li><a href="area-of-a-rectangle.html">#22 Area of a Rectangle</a><span class="badge easy">Easy</span></li><li><a href="area-of-a-circle.html">#23 Area of a Circle</a><span class="badge easy">Easy</span></li><li><a href="simple-interest.html">#24 Simple Interest</a><span class="badge easy">Easy</span></li><li><a href="celsius-to-fahrenheit.html">#25 Celsius to Fahrenheit</a><span class="badge easy">Easy</span></li></ul>
+  <p><a class="seo-btn" href="./#problems">All coding problems →</a></p>
+</main>
+
+<!-- ══ RESULT (same look as the main typing test) ══ -->
+<div class="result-overlay" id="result-overlay" hidden>
+  <div id="result" role="dialog" aria-modal="true" aria-label="Your typing result">
+    <button type="button" class="result-x" id="r-close" aria-label="Close result">✕</button>
+    <div class="result-layout">
+      <div class="result-stats-panel">
+        <div class="main-stat" id="r-wpm"></div>
+        <div class="stat" id="r-raw"></div>
+        <div class="stat" id="r-acc"></div>
+        <div class="stat" id="r-cons"></div>
+      </div>
+      <div class="result-chart-panel">
+        <div class="tip-box"><strong>MISSION TIP:</strong> <span id="tip-text"></span></div>
+        <canvas id="rocket-chart" role="img" aria-label="Graph of your WPM, raw speed and burst speed per second"></canvas>
+        <div class="chart-tooltip" id="chart-tooltip" hidden>
+          <div class="tt-sec" id="ctt-sec"></div>
+          <div class="tt-row"><span class="tt-dot" style="background:#ff2244"></span>errors <b id="ctt-errors" style="color:#ff2244"></b></div>
+          <div class="tt-row"><span class="tt-dot" style="background:#ffd700"></span>wpm <b id="ctt-wpm" style="color:#ffd700"></b></div>
+          <div class="tt-row"><span class="tt-dot" style="background:#00e6cc"></span>raw <b id="ctt-raw" style="color:#00e6cc"></b></div>
+          <div class="tt-row"><span class="tt-dot" style="background:#ff9900"></span>burst <b id="ctt-burst" style="color:#ff9900"></b></div>
+        </div>
+      </div>
+    </div>
+    <div class="result-bottom-row">
+      <div class="result-meta-box"><div class="rmb-label">TEST TYPE</div><div class="rmb-value" id="r-type">code</div><div class="rmb-sub" id="r-sub"></div></div>
+      <div class="result-buttons">
+        <button type="button" class="btn-gold" id="r-retry">RETRY</button>
+        <a class="btn-ghost" id="r-next" href="./" hidden>NEXT PROBLEM →</a>
+        <a class="btn-ghost" href="./#problems">ALL PROBLEMS</a>
+      </div>
+      <div class="result-meta-group">
+        <div class="result-meta-box"><div class="rmb-label">TIME</div><div class="rmb-value" id="r-time">00:00</div></div>
+        <div class="result-meta-box"><div class="rmb-label">ERRORS</div><div class="rmb-value" id="r-errors">0</div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script type="application/json" id="rp-data">{"id": 2, "title": "Basic Arithmetic Operations", "file": "basic-arithmetic-operations.html", "difficulty": "Easy", "topic": "Math", "sol": "sol/002.json?v=4"}</script>
+<script defer src="coding-core.js?v=4"></script>
+<script defer src="code-typing.js?v=5"></script>
+</body>
+</html>
